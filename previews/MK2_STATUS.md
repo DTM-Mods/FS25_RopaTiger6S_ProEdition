@@ -14,6 +14,17 @@ Goal: a wider RR-XL header for the Tiger 6S, built from the base-game rrXL9 (cop
 - Checked through the whole fold: wing clears the centre (8 cm L / 14 cm R), hoop >= 10.7 cm, ram clear of hoop + centre.
 - Folded width 6.32 m; with the header lifted the wings lean 5 deg forward (away from the cab).
 
+## Additions after the cleanup (2026-11-21, user approved: "that's how we're going to go with it")
+- CURRENT DESIGN FILE: `mk2_build_v1\mk2_gooseneck_arch_v15.blend` (v4..v14 are the steps before it).
+- Wings: outer end = copy of the main header's own end section (closed); inner end open. Loose front pegs removed.
+- Wing-side bracket for the hoop (`wing_bracket.py`): clamps the wing's main beam (cheeks + 4 bolts), top plate bridges
+  the pipes, hoop end welded 1.5 cm into it; front goes up then runs parallel (48 deg) to the topper arm below it,
+  9 cm above it; rear block solid to the beam (no gap).
+- Centre section ends opened up for the crop coming in from the wings: everything under the side plates above the
+  bottom rail/pipes (z > 0.355) between the cleaning wheel and the rear frame removed on both ends (guard plates,
+  grilles, posts, flanges, small box + its wires, a loose plate). Bottom rail, rods, side plates, wheels kept.
+  A thin sensor wire at the right rear frame is still there (user didn't ask for it).
+
 ## Files (everything else was deleted on the user's request)
 - `mk2_build_v1\mk2_gooseneck_arch_v3.blend` = THE DESIGN. `mk2_wings_build_v3.blend` = its base (centre + wings).
 - Rebuild chain: `split_obj.py` (OBJ by material) -> `build_wings.py` -> `remove_cylinder.py` (`cylinder_remove_ids.txt`,
@@ -23,7 +34,7 @@ Goal: a wider RR-XL header for the Tiger 6S, built from the base-game rrXL9 (cop
 - `mk2_source\`: GIANTS Editor OBJ exports of the base header and the Tiger (not in git).
 
 ## Next: build it in the game
-1. Decide: quick test with the Blender parts first (flat colours, frozen wing topper arms) then the proper build from
-   the game i3d (real materials + bones), or the proper build straight away. Shop name.
+1. DECIDED 2026-11-21: proper build straight away from the game i3d (real materials, shop colours, topper-arm bones),
+   no quick test build. Shop name: "RRXL9 MK2" (exactly that, no ProEdition).
 2. i3d: centre, wings, hoops, flanges, rams, pin brackets as moving parts; fold animation; remove the old tip-up.
 3. XML: work area +/-4.7 m, fold limits, moving parts, AI markers, size, store data. Test in game, version + changelog.
