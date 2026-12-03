@@ -4,6 +4,43 @@
 
 # Patch notes
 
+## 1.3.1.0 - 2026-11-21 - MK2 hydraulics and inward crop flow
+
+- Changed both wing crop effects to carry the crop inward to the centre header, while the centre continues feeding into the harvester. Crop fade and travel direction follow that path; structural header parts are unchanged. Untested in game.
+- Fixed both folding hydraulic cylinders separating from their mounts: barrels and rods now follow the pin-to-pin axis and stay joined through folding and lifting.
+- Kept cylinder sizes, hinge placement, other header parts and saved vehicle paths. Existing MK2 headers can use the fix after reloading.
+- Reproduced the old visible barrel error in GIANTS Editor; 1,704 actual barrel/rod checks passed after the fix, including rotated/translated attachment poses. Untested in game.
+
+## 1.3.0.0 — 2026-11-21 — RRXL9 MK2 shop integration
+
+- Added **RRXL9 MK2** as a separate Ropa header in the same shop category as the regular header: **$139,000**, **9.45 m** working width, **15 kph**, 21 rows and folding wings.
+- Uses the regular Pro Edition header's ten crops, topping support and crop belt materials. Includes its own shop image, paint options, attachment, lights and working configuration.
+- Keeps the original tractor, regular header and trailer available, with renamed-ZIP save compatibility. Mod-selection title is **Ropa Tiger S PRX**.
+- XML, references, native motion/physics/work-area/material and package-registration checks passed. **Untested in game**; Step 6 gameplay validation remains.
+
+## 1.2.3.0 — 2026-11-21 — Display name correction
+
+- Changed the mod-selection name to **Ropa Tiger S PRX**. Kept the ZIP filename and existing-save compatibility. Untested in game.
+
+## 1.2.2.0 — 2026-11-21 — Renamed ZIP compatibility (Unreleased)
+
+- The next ZIP is named `FS25_Ropa_Tiger6S_PRX.zip`. Enable this renamed mod when loading an existing save.
+- Added compatibility for tractors, regular headers and header trailers previously bought from `FS25_RopaTiger6S_ProEdition`. Their saved vehicle data stays intact while the old mod paths redirect to the renamed mod; regular headers remain regular headers.
+- Passed 32 offline load/save checks, including eight existing Ropa save entries. Untested in game. No save files were edited.
+
+## Unreleased RRXL9 MK2 — 2026-11-21
+
+- Added 9.45 m harvesting/topping coverage, crop effects across the centre and wings, and wider AI markers. Harvesting requires the header to be lowered and fully unfolded. Untested in game.
+- Matched the regular Pro Edition header's crop support exactly: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane, with its existing topping setup and crop belt materials. Untested in game.
+- Added the Tiger attachment and header physics: 15 convex collision shapes follow the centre, wings and support frames. Set an estimated 6,200 kg mass with the centre of gravity moving as the wings fold. Raise the header before folding; unfold before detaching. Native collision/motion and file checks passed; handling and attachment remain untested in game.
+- Added the native wing-folding and moving-part rig: both wings fold together, the hydraulic rods follow their pins, and the original topper-arm and cleaning-roller bindings are restored. Engine motion checks passed; untested in game.
+- Corrected the finish on a few small metal faces using the original model's material subsets.
+- Completed the game-model asset: approved centre and wings exported as a compiled I3D, with original metal, rubber and paint materials restored. Added UV mapping for the rebuilt tube assembly and fabricated hinge parts, with paint, dirt and wear shader controls. Untested in game; full vehicle/shop integration remains pending.
+- Removed the small loose piece and nearby short plate above the centre section's seven-tube bracket. Preview model only; untested in game.
+- Current centre-section preview: mirrored the right-hand seven-tube assembly and its bracket onto the left. Kept the cut-out area. Untested in game.
+- Added a matching bracket at the opposite end of the left wing's seven lower tubes. Preview model only; untested in game.
+- Centred the seventh lower tube in the left wing's end brackets to match the other six. Updated preview model only; untested in game.
+
 ## 1.2.1.4
 
 - Description in GIANTS' ModHub layout (category, price, upkeep or hotkeys at the top).

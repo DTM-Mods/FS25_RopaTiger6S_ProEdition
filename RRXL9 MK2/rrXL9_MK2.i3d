@@ -1,0 +1,1521 @@
+<?xml version='1.0' encoding='utf-8'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="rrXL9_MK2" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0" />
+  </Asset>
+  <Files>
+    <File fileId="4" filename="$data/shaders/vehicleShader.xml" />
+    <File fileId="29" filename="$data/shared/default_normal.dds" />
+    <File fileId="30" filename="$data/shared/default_vmask.dds" />
+    <File fileId="14" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_diffuse.dds" />
+    <File fileId="13" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_normal.dds" />
+    <File fileId="12" filename="$data/shared/detailLibrary/calibrated/calibratedPaint_specular.dds" />
+    <File fileId="6" filename="$data/shared/detailLibrary/flat_normal.dds" />
+    <File fileId="20" filename="$data/shared/detailLibrary/metallic/clear_diffuse.dds" />
+    <File fileId="25" filename="$data/shared/detailLibrary/metallic/clear_specular.dds" />
+    <File fileId="19" filename="$data/shared/detailLibrary/metallic/rough_specular.dds" />
+    <File fileId="22" filename="$data/shared/detailLibrary/metallic/scratched_diffuse.dds" />
+    <File fileId="21" filename="$data/shared/detailLibrary/metallic/scratched_specular.dds" />
+    <File fileId="16" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.dds" />
+    <File fileId="15" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.dds" />
+    <File fileId="7" filename="$data/shared/detailLibrary/nonMetallic/metal/metalPainted_diffuse.dds" />
+    <File fileId="5" filename="$data/shared/detailLibrary/nonMetallic/metal/metalPainted_specular.dds" />
+    <File fileId="24" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_diffuse.dds" />
+    <File fileId="23" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_specular.dds" />
+    <File fileId="28" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubberBlack_diffuse.dds" />
+    <File fileId="27" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_normal.dds" />
+    <File fileId="26" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_specular.dds" />
+    <File fileId="1" filename="$data/shared/white_diffuse.dds" />
+    <File fileId="2" filename="$data/vehicles/ropa/rrXL9/rrXL9Additional_normal.dds" />
+    <File fileId="3" filename="$data/vehicles/ropa/rrXL9/rrXL9Additional_vmask.dds" />
+    <File fileId="17" filename="$data/vehicles/ropa/rrXL9/rrXL9_normal.dds" />
+    <File fileId="18" filename="$data/vehicles/ropa/rrXL9/rrXL9_vmask.dds" />
+  </Files>
+  <Materials>
+    <Material name="mk2CropBeltCarrier" materialId="18" diffuseColor="0.501961 0.501961 0.501961 1">
+      <Normalmap fileId="29" />
+    </Material>
+    <Material name="mk2EmitterCarrier" materialId="17" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="mk2FabricatedChrome" materialId="1" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="29" />
+      <Glossmap fileId="30" />
+      <Custommap name="detailSpecular" fileId="25" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="20" />
+    </Material>
+    <Material name="mk2FabricatedPaint" materialId="2" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="29" />
+      <Glossmap fileId="30" />
+      <Custommap name="detailSpecular" fileId="12" />
+      <Custommap name="detailNormal" fileId="13" />
+      <Custommap name="detailDiffuse" fileId="14" />
+      <CustomParameter name="colorScale" value="1.11 0.616 0" />
+      <CustomParameter name="smoothnessScale" value="0.85" />
+      <CustomParameter name="clearCoatIntensity" value="0.1" />
+      <CustomParameter name="clearCoatSmoothness" value="0.2" />
+    </Material>
+    <Material name="rrXL9_calibratedPaint_ROPA_YELLOW_mat" materialId="3" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="12" />
+      <Custommap name="detailNormal" fileId="13" />
+      <Custommap name="detailDiffuse" fileId="14" />
+      <CustomParameter name="colorScale" value="1.11 0.616 0" />
+      <CustomParameter name="smoothnessScale" value="0.85" />
+      <CustomParameter name="clearCoatIntensity" value="0.1" />
+      <CustomParameter name="clearCoatSmoothness" value="0.2" />
+    </Material>
+    <Material name="rrXL9_chrome_mat" materialId="4" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="25" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="20" />
+    </Material>
+    <Material name="rrXL9_copperScratched_mat" materialId="5" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="21" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="22" />
+      <CustomParameter name="colorScale" value="0.9559 0.3467 0.2384" />
+    </Material>
+    <Material name="rrXL9_metalPainted_01_mat" materialId="6" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="5" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="7" />
+      <CustomParameter name="colorScale" value="0.7379 0.7913 0.8388" />
+    </Material>
+    <Material name="rrXL9_metalPaintedGray_01_mat" materialId="7" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="5" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="7" />
+      <CustomParameter name="colorScale" value="0.285 0.285 0.285" />
+    </Material>
+    <Material name="rrXL9_plasticPainted_mat" materialId="8" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="23" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="24" />
+      <CustomParameter name="colorScale" value="0.7379 0.7913 0.8388" />
+    </Material>
+    <Material name="rrXL9_plasticPaintedBlack_mat" materialId="9" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="23" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="24" />
+      <CustomParameter name="colorScale" value="0.012 0.012 0.012" />
+    </Material>
+    <Material name="rrXL9_ROPA_BLACK2_mat" materialId="10" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="12" />
+      <Custommap name="detailNormal" fileId="13" />
+      <Custommap name="detailDiffuse" fileId="14" />
+      <CustomParameter name="colorScale" value="0.0316 0.0356 0.0461" />
+      <CustomParameter name="smoothnessScale" value="0.85" />
+      <CustomParameter name="clearCoatIntensity" value="0.1" />
+      <CustomParameter name="clearCoatSmoothness" value="0.2" />
+    </Material>
+    <Material name="rrXL9_rubberBlackHoses_mat" materialId="11" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="26" />
+      <Custommap name="detailNormal" fileId="27" />
+      <Custommap name="detailDiffuse" fileId="28" />
+      <CustomParameter name="colorScale" value="0.01 0.01 0.01" />
+      <CustomParameter name="porosity" value="0.5" />
+    </Material>
+    <Material name="rrXL9_silverRough_mat" materialId="12" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="19" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="20" />
+      <CustomParameter name="colorScale" value="0.7379 0.7454 0.7529" />
+    </Material>
+    <Material name="rrXL9_silverScratched_mat" materialId="13" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="17" />
+      <Glossmap fileId="18" />
+      <Custommap name="detailSpecular" fileId="15" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="16" />
+    </Material>
+    <Material name="rrXL9Additional_metalPainted_mat" materialId="14" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="2" />
+      <Glossmap fileId="3" />
+      <Custommap name="detailSpecular" fileId="5" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="7" />
+    </Material>
+    <Material name="rrXL9Additional_ROPA_YELLOW_mat" materialId="15" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="2" />
+      <Glossmap fileId="3" />
+      <Custommap name="detailSpecular" fileId="12" />
+      <Custommap name="detailNormal" fileId="13" />
+      <Custommap name="detailDiffuse" fileId="14" />
+      <CustomParameter name="colorScale" value="1.11 0.616 0" />
+      <CustomParameter name="smoothnessScale" value="0.85" />
+      <CustomParameter name="clearCoatIntensity" value="0.1" />
+      <CustomParameter name="clearCoatSmoothness" value="0.2" />
+    </Material>
+    <Material name="rrXL9Additional_silverScratched_mat" materialId="16" customShaderId="4">
+      <Texture fileId="1" />
+      <Normalmap fileId="2" />
+      <Glossmap fileId="3" />
+      <Custommap name="detailSpecular" fileId="15" />
+      <Custommap name="detailNormal" fileId="6" />
+      <Custommap name="detailDiffuse" fileId="16" />
+    </Material>
+  </Materials>
+  <Shapes externalShapesFile="rrXL9_MK2.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <Shape name="rrXL9MK2_main_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" clipDistance="300" nodeId="99" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14">
+      <TransformGroup name="centre" nodeId="100">
+        <Shape name="centre_skin0" shapeId="2" clipDistance="300" nodeId="101" castsShadows="true" receiveShadows="true" skinBindNodeIds="903 909 910 911 913 914 915 917 918 921 922 923 925 926 929 930 931 933 934 937 938 939 941 942 945 946 947 949 950 963 964 965 968 970 971 973 993 995 996 997 998 999 1000 1002 1003 1004 1006 1010 1011 1012 1016 1017 1029 1039 1040 1041 1042 1043 1044 1045" materialIds="15,14,16,12,3" />
+        <Shape name="centre_skin1" shapeId="3" clipDistance="300" nodeId="102" castsShadows="true" receiveShadows="true" skinBindNodeIds="903 909 910 911 913 914 915 917 918 921 922 923 925 926 929 930 931 933 934 937 938 939 941 942 945 946 947 949 950 963 964 965 968 970 971 973 974 993 995 996 997 998 999 1002 1003 1006 1010 1011 1016 1017 1018 1029 1039 1040 1041 1042 1043 1044 1045" materialIds="3,13,5,9" />
+        <Shape name="centre_skin2" shapeId="4" clipDistance="300" nodeId="103" castsShadows="true" receiveShadows="true" skinBindNodeIds="903 909 911 963 964 965 968 973 974 976 991 993 997 998 1002 1006 1007 1008 1010 1014 1017 1027 1045 1077" materialIds="9,4,11,10,7,8,6" />
+      </TransformGroup>
+      <Shape name="centre_seven_tubes_mirrored" shapeId="5" clipDistance="300" nodeId="104" castsShadows="true" receiveShadows="true" skinBindNodeIds="903 909 1032 1033 1034 1035 1036 1037 1038" materialIds="3" />
+      <Shape name="gmAnchorCheekL-1" translation="-0.343289 1.16644 -0.482435" rotation="-0 -180 -0" shapeId="6" clipDistance="300" nodeId="105" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmAnchorCheekL1" translation="-0.357234 1.19412 -0.639405" rotation="-0 -180 -0" shapeId="6" clipDistance="300" nodeId="106" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmAnchorCheekR-1" translation="0.291189 1.31418 -0.461014" rotation="-0 -180 -0" shapeId="6" clipDistance="300" nodeId="107" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmAnchorCheekR1" translation="0.305134 1.34185 -0.617983" rotation="-0 -180 -0" shapeId="6" clipDistance="300" nodeId="108" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmAnchorPinL" translation="-0.350261 1.25528 -0.56092" rotation="80.0384 -174.923 -1.43555e-06" shapeId="7" clipDistance="300" nodeId="109" castsShadows="true" receiveShadows="true" materialIds="1" />
+      <Shape name="gmAnchorPinR" translation="0.298161 1.40302 -0.539498" rotation="80.0384 174.923 1.43555e-06" shapeId="7" clipDistance="300" nodeId="110" castsShadows="true" receiveShadows="true" materialIds="1" />
+      <Shape name="gmPinCheekL-1" translation="-1.5778 1.47078 -0.252652" rotation="-0 -180 -0" shapeId="8" clipDistance="300" nodeId="111" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmPinCheekL1" translation="-1.6022 1.51922 -0.527348" rotation="-0 -180 -0" shapeId="8" clipDistance="300" nodeId="112" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmPinCheekR-1" translation="1.5778 1.47078 -0.252652" rotation="-0 -180 -0" shapeId="8" clipDistance="300" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmPinCheekR1" translation="1.6022 1.51922 -0.527348" rotation="-0 -180 -0" shapeId="8" clipDistance="300" nodeId="114" castsShadows="true" receiveShadows="true" materialIds="2" />
+      <Shape name="gmPinL" translation="-1.59 1.6 -0.39" rotation="80.0384 -174.923 4.23936e-06" shapeId="9" clipDistance="300" nodeId="115" castsShadows="true" receiveShadows="true" materialIds="1" />
+      <Shape name="gmPinR" translation="1.59 1.6 -0.39" rotation="80.0384 174.923 -4.23936e-06" shapeId="9" clipDistance="300" nodeId="116" castsShadows="true" receiveShadows="true" materialIds="1" />
+      <TransformGroup name="mk2FoldFrameL" translation="-1.59 1.6 -0.39" rotation="-170 -5 -7.82717e-08" nodeId="117">
+        <TransformGroup name="mk2FoldJointL" nodeId="118">
+          <TransformGroup name="gmHingeL" translation="1.04308e-07 -5.21541e-08 0" rotation="169.963 -4.92385 -0.870384" nodeId="119">
+            <Shape name="gmFlangeL" translation="1.61021 -1.60822 0.377819" shapeId="10" clipDistance="300" nodeId="120" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmHoopEyeL" rotation="80.0385 -174.923 7.81331e-09" shapeId="11" clipDistance="300" nodeId="121" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmHoopL" translation="1.59 -1.6 0.39" shapeId="12" clipDistance="300" nodeId="122" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmRodLugL" translation="-0.0372649 0.398994 0.0736639" rotation="80.0384 -174.923 4.65116e-06" shapeId="13" clipDistance="300" nodeId="123" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <TransformGroup name="gmRodPinL" translation="-0.0372649 0.398994 0.0736639" nodeId="124" />
+            <Shape name="wbBoltL" translation="-0.97 -0.28 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltL.001" translation="-0.97 -0.35 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="126" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltL.002" translation="-0.79 -0.28 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="127" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltL.003" translation="-0.79 -0.35 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="128" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbCheekRL" translation="1.59 -1.6 0.39" shapeId="15" clipDistance="300" nodeId="129" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbFrontAngleL" translation="-0.88 -0.119434 0.629336" rotation="-132 -0 0" scale="0.3 0.03 0.38549" shapeId="16" clipDistance="300" nodeId="130" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbFrontLowL" translation="1.59 -1.6 0.39" shapeId="17" clipDistance="300" nodeId="131" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbGussetL" translation="1.59 -1.6 0.39" shapeId="18" clipDistance="300" nodeId="132" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbTopL" translation="1.59 -1.6 0.39" shapeId="19" clipDistance="300" nodeId="133" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbWeldL" translation="-0.88 0.03984 0.0167162" shapeId="20" clipDistance="300" nodeId="134" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <TransformGroup name="wingL_body" translation="1.59 -1.6 0.39" nodeId="135">
+              <Shape name="wingL_body_skin0" shapeId="21" clipDistance="300" nodeId="136" castsShadows="true" receiveShadows="true" skinBindNodeIds="147 149 167 168 169 171 172 175 176 177 179 180 214 235 236 237 240 241 244 249 256 270 271 272 322 328 329 330 348 349 350 352 353 356 357 358 360 361 364 365 366 368 369 395 412 415 416 417 418 421 422 425 429 430 437 447 448 451 452 453" materialIds="3" />
+              <Shape name="wingL_body_skin1" shapeId="22" clipDistance="300" nodeId="137" castsShadows="true" receiveShadows="true" skinBindNodeIds="147 149 168 169 171 172 175 176 177 179 180 214 235 236 237 238 240 241 242 244 245 250 322 328 329 330 352 356 357 360 368 395 410 412 414 415 416 417 418 419 421 422 423 425 426 427 429 430 431 433 435 436 437 446 447 448 451 452 453 496" materialIds="3,15,9,11,6,13" />
+              <Shape name="wingL_body_skin2" shapeId="23" clipDistance="300" nodeId="138" castsShadows="true" receiveShadows="true" skinBindNodeIds="147 149 176 179 235 244 245 250 322 328 330 349 350 352 353 356 357 358 360 361 364 365 366 368 369 412 416 418 422 425 426 429 431 436 448" materialIds="13,5,10,14,16,12,4,7,8" />
+            </TransformGroup>
+            <Shape name="wingL_strip" translation="1.59 -1.6 0.39" shapeId="24" clipDistance="300" nodeId="139" castsShadows="true" receiveShadows="true" skinBindNodeIds="141 272 273 274 275 276 277 278 315 322 447 453 454 455 456 457 458 459 496" materialIds="3,5,11,12,10,13,9,7,8" />
+            <TransformGroup name="L1_rrXL9_main_component1" translation="-0.21 -1.6 0.39" rotation="6.05979e-06 -5.88343e-06 3.62988e-07" nodeId="140">
+              <TransformGroup name="L1_rrXL9_vis" nodeId="141">
+                <TransformGroup name="L1_attacherJoints" nodeId="142">
+                  <TransformGroup name="L1_attacherJoint" translation="-0.0007 0.863289 -1.6622" rotation="91.307 -74.5135 -91.3889" nodeId="143">
+                    <TransformGroup name="L1_bottomArmLeftRef" translation="0 0 -0.41061" nodeId="144" />
+                    <TransformGroup name="L1_bottomArmRightRef" translation="0 0 0.41061" nodeId="145" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="L1_hydraulics" nodeId="146">
+                  <TransformGroup name="L1_liftingUnit" translation="0 1.42271 -0.138904" nodeId="147">
+                    <TransformGroup name="L1_defoliatorArm1" translation="0 -0.362263 0.265011" rotation="-51.9248 0 0" nodeId="148">
+                      <TransformGroup name="L1_defoliator" translation="0 -0.554701 0.170358" rotation="51.9248 0 -0" nodeId="149">
+                        <TransformGroup name="L1_cutters" rotation="0 180 0" nodeId="150">
+                          <TransformGroup name="L1_cutter12" translation="-1.77099 -0.417258 -0.212064" nodeId="151">
+                            <TransformGroup name="L1_cutter12SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="152">
+                              <TransformGroup name="L1_cutter12OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="153" />
+                              <TransformGroup name="L1_bolt_decals_15" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="154" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_cutter12CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="155">
+                              <TransformGroup name="L1_cutter12OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="156" />
+                              <TransformGroup name="L1_bolt_decals_18" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="157" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_bolt_decals_19" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="158" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter34" translation="-0.870985 -0.417258 -0.212064" nodeId="159">
+                            <TransformGroup name="L1_cutter34SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="160">
+                              <TransformGroup name="L1_cutter34OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="161" />
+                              <TransformGroup name="L1_bolt_decals_23" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="162" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_cutter34CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="163">
+                              <TransformGroup name="L1_cutter34OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="164" />
+                              <TransformGroup name="L1_bolt_decals_26" translation="0.276423 -0.142589 0.037426" rotation="0 180 0" nodeId="165" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_bolt_decals_27" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="166" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter56" translation="0.029015 -0.417258 -0.212064" nodeId="167">
+                            <TransformGroup name="L1_cutter56SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="168">
+                              <TransformGroup name="L1_cutter56OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="169" />
+                              <TransformGroup name="L1_bolt_decals_31" translation="0.247674 -0.02671 -0.016061" rotation="0 180 0" nodeId="170" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_cutter56CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="171">
+                              <TransformGroup name="L1_cutter56OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="172" />
+                              <TransformGroup name="L1_bolt_decals_34" translation="0.276643 -0.142589 0.037426" rotation="0 180 0" nodeId="173" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_bolt_decals13" translation="0.179432 -0.038486 0.08209" rotation="0 180 0" nodeId="174" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter78" translation="0.928568 -0.417258 -0.212064" nodeId="175">
+                            <TransformGroup name="L1_cutter78SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="176">
+                              <TransformGroup name="L1_cutter78OrientationArm1" translation="0.140098 0.120754 -0.007437" nodeId="177" />
+                              <TransformGroup name="L1_bolt_decals_39" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="178" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_cutter78CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="179">
+                              <TransformGroup name="L1_cutter78OrientationArm2" translation="-0.041068 0.117749 0.025703" nodeId="180" />
+                              <TransformGroup name="L1_bolt_decals_42" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="181" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_bolt_decals_43" translation="0.179433 -0.038486 0.08209" rotation="0 180 0" nodeId="182" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter09" translation="1.82857 -0.417258 -0.212064" nodeId="183">
+                            <TransformGroup name="L1_cutter09SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="184">
+                              <TransformGroup name="L1_cutter09OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="185" />
+                              <TransformGroup name="L1_bolt_decals_47" translation="0.022676 -0.02671 -0.016061" rotation="0 180 0" nodeId="186" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_cutter09CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="187">
+                              <TransformGroup name="L1_cutter09OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="188" />
+                              <TransformGroup name="L1_bolt_decals_50" translation="0.051645 -0.142589 0.037426" rotation="0 180 0" nodeId="189" />
+                            </TransformGroup>
+                            <TransformGroup name="L1_bolt_decals_51" translation="-0.045566 -0.038486 0.08209" rotation="0 180 0" nodeId="190" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter12RefRot" translation="-1.77099 -0.316901 0.16961" nodeId="191">
+                            <TransformGroup name="L1_cutter12Ref" translation="0 0.07 0" nodeId="192" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter34RefRot" translation="-0.870985 -0.316901 0.16961" nodeId="193">
+                            <TransformGroup name="L1_cutter34Ref" translation="0 0.07 0" nodeId="194" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter56RefRot" translation="0.029015 -0.316901 0.16961" nodeId="195">
+                            <TransformGroup name="L1_cutter56Ref" translation="0 0.07 0" nodeId="196" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter78RefRot" translation="0.928568 -0.316901 0.16961" nodeId="197">
+                            <TransformGroup name="L1_cutter78Ref" translation="0 0.07 0" nodeId="198" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_cutter09RefRot" translation="1.82857 -0.316901 0.16961" nodeId="199">
+                            <TransformGroup name="L1_cutter09Ref" translation="0 0.07 0" nodeId="200" />
+                          </TransformGroup>
+                        </TransformGroup>
+                        <TransformGroup name="L1_rowDetectorArm1" translation="0 0.13153 0.967873" nodeId="201">
+                          <TransformGroup name="L1_rowDetectorArm2" translation="0 -0.415 0.2868" nodeId="202">
+                            <TransformGroup name="L1_rowDetectors" translation="0 0.0496 0.4472" nodeId="203">
+                              <TransformGroup name="L1_bolt_decals_65" translation="0 0.0655 0.0913" nodeId="204" />
+                              <TransformGroup name="L1_colPart_66" translation="0.004363 0.181417 -0.061044" nodeId="205" />
+                            </TransformGroup>
+                          </TransformGroup>
+                          <TransformGroup name="L1_rowDetectorArm3" translation="0 -0.2858 0.2724" nodeId="206" />
+                          <TransformGroup name="L1_referencePoint" translation="0 -0.072686 0.065747" rotation="156.709 0 -0" nodeId="207" />
+                        </TransformGroup>
+                        <TransformGroup name="L1_rowDetectorLiftingArm1" translation="0 0.21023 0.818873" rotation="-5.02408 0 0" nodeId="208">
+                          <TransformGroup name="L1_rowDetectorLiftingArm1OriArm" translation="0 -3.1e-05 0.215023" rotation="94.8398 0 -0" nodeId="209" />
+                          <TransformGroup name="L1_rowDetectionHydraulicsRef" translation="0 0.082753 0.147455" rotation="52.3344 0 -0" nodeId="210" />
+                        </TransformGroup>
+                        <TransformGroup name="L1_rowDetectionHydraulics" translation="0 0.30573 0.490573" rotation="0.014521 0 -0" nodeId="211">
+                          <TransformGroup name="L1_rowDetectionHydraulicsPunch" translation="0 -8.1e-05 0.4679" nodeId="212" />
+                          <TransformGroup name="L1_bolt_decals_74" translation="-0.175489 0.02984 -0.039306" rotation="-0.014521 0 0" nodeId="213" />
+                        </TransformGroup>
+                        <TransformGroup name="L1_defoliatorRotator" translation="0 -0.177861 0.701613" nodeId="214" />
+                        <TransformGroup name="L1_rowDetectorLiftingArm1RefFrame" translation="0 0.210184 0.818875" rotation="-68.3919 0 0" nodeId="215" />
+                        <TransformGroup name="L1_effects_77" translation="0 -0.85247 -0.667827" nodeId="216">
+                          <Shape name="L1_chaffEmitter" translation="0 0.328271 1.11974" rotation="-5.41488 0 0" shapeId="25" clipDistance="100" nodeId="217" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+                        </TransformGroup>
+                        <TransformGroup name="L1_lights_79" translation="0 -0.85247 -5.40491" nodeId="218">
+                          <TransformGroup name="L1_defaultLights" translation="0 0 6.83361" nodeId="219" />
+                          <TransformGroup name="L1_turnLights" nodeId="220">
+                            <TransformGroup name="L1_turnLeft" nodeId="221" />
+                            <TransformGroup name="L1_turnRight" nodeId="222" />
+                          </TransformGroup>
+                          <TransformGroup name="L1_frontLight04_left" translation="2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="223" />
+                          <TransformGroup name="L1_frontLight04_right" translation="-2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="224" />
+                        </TransformGroup>
+                        <TransformGroup name="L1_sticker_decals_91" translation="0 -0.007802 0.597776" nodeId="225" />
+                        <TransformGroup name="L1_bolt_decals_92" translation="0 -0.173688 0.453619" nodeId="226" />
+                        <TransformGroup name="L1_ropa_decals_93" translation="-0.11618 0.019068 0.951261" nodeId="227" />
+                        <TransformGroup name="L1_colPart_94" translation="0 -0.026193 0.597052" nodeId="228" />
+                        <TransformGroup name="L1_defoliatorJoint" translation="0 0.682256 0.603242" nodeId="229" />
+                        <Shape name="mk2CollisionTopperL1" shapeId="26" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="230" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="L1_defoliatorArm2" translation="0 0.015476 0.223694" rotation="21.029 0 -0" nodeId="231">
+                      <TransformGroup name="L1_bolt_decals_97" translation="0 0.034197 0.158583" rotation="-21.029 0 0" nodeId="232" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_defoliatorArm2Hydraulics" translation="0 -0.227737 0.424093" nodeId="233">
+                      <TransformGroup name="L1_exteriorMesh15" translation="0 0.021839 0.096765" nodeId="234" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_liftingArmFrame" translation="0 -0.069909 0.078204" nodeId="235">
+                      <TransformGroup name="L1_leftLiftingParts" translation="0 -0.2616 -0.2756" rotation="59.4345 0 -0" nodeId="236">
+                        <TransformGroup name="L1_leftLiftingPartsOriArm" translation="0 0 0.360259" rotation="-92.2529 0 -0" nodeId="237" />
+                        <TransformGroup name="L1_blades_103" translation="0.001652 -0.243611 0.890473" rotation="-59.4345 0 0" nodeId="238" />
+                        <TransformGroup name="L1_bolt_decals_104" translation="8.2e-05 -0.159708 0.642464" rotation="-59.4345 0 0" nodeId="239" />
+                      </TransformGroup>
+                      <TransformGroup name="L1_rightLiftingParts" translation="0 -0.2763 -0.271" rotation="58.8513 0 -0" nodeId="240">
+                        <TransformGroup name="L1_rightLiftingPartsOriArm" translation="0 0 0.34528" rotation="-92.9649 0 -0" nodeId="241" />
+                        <TransformGroup name="L1_blades_107" translation="0.001652 -0.248995 0.872988" rotation="-58.8513 0 0" nodeId="242" />
+                        <TransformGroup name="L1_bolt_decals_108" translation="-0.129982 -0.162331 0.623349" rotation="-58.8513 0 0" nodeId="243" />
+                      </TransformGroup>
+                      <TransformGroup name="L1_liftingArmFrameHydraulic" translation="0 0.2171 0.0759" rotation="45.291 0 -0" nodeId="244">
+                        <TransformGroup name="L1_liftingArmFrameHydraulicPunch" translation="0 0 0.417623" nodeId="245" />
+                        <TransformGroup name="L1_liftingArmFrameHydraulicJoint" nodeId="246" />
+                      </TransformGroup>
+                      <Shape name="mk2CollisionSkidL1" shapeId="27" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="247" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_grabbingWheelMounting" translation="0 -0.673709 0.595004" nodeId="248">
+                      <TransformGroup name="L1_grabbingWheel" translation="0 -0.292249 -0.452753" nodeId="249">
+                        <TransformGroup name="L1_rotationElements" translation="-0.002869 0.001551 -0.000419" nodeId="250" />
+                      </TransformGroup>
+                      <TransformGroup name="L1_grabbingWheelHydraulicsRef" translation="0 -0.105155 -0.499458" rotation="75.1601 0 -0" nodeId="251" />
+                      <TransformGroup name="L1_wheelMountingBoneJoint" translation="2.47766 -0.220062 -0.456912" nodeId="252" />
+                      <TransformGroup name="L1_bolt_decals_117" translation="0 0.108207 -0.473279" nodeId="253" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_grabbingWheelHydraulics" translation="0 -0.220988 -0.052266" rotation="75.1601 0 -0" nodeId="254">
+                      <TransformGroup name="L1_grabbingWheelHydraulicsPunch" translation="0 0 0.577126" nodeId="255" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_shakeRotatingPart" translation="-0.000484 -0.329196 0.448594" nodeId="256">
+                      <TransformGroup name="L1_leftLiftingPartsRef" translation="0.000484 -0.008928 0.00795" rotation="-32.8185 0 0" nodeId="257" />
+                      <TransformGroup name="L1_rightLiftingPartsRef" translation="0.000484 0.009 -0.008" rotation="-34.1136 0 0" nodeId="258" />
+                    </TransformGroup>
+                    <TransformGroup name="L1_liftingArmFrameHydraulicRef" translation="0 -0.149609 0.447904" rotation="45.291 0 -0" nodeId="259" />
+                    <TransformGroup name="L1_liftingPartsRefFrame" translation="0 -0.331509 -0.197396" rotation="28.6476 0 -0" nodeId="260" />
+                    <TransformGroup name="L1_liftingUnitHydraulicsRef" translation="0 0.34362 0.122109" rotation="24.4797 0 -0" nodeId="261" />
+                    <TransformGroup name="L1_bolt_decals_126" nodeId="262" />
+                    <TransformGroup name="L1_sticker_decals_127" nodeId="263" />
+                    <TransformGroup name="L1_colPart_128" translation="0 -0.892324 0.138904" nodeId="264" />
+                    <TransformGroup name="L1_liftingUnitBoneJoint" translation="0 0.445709 -0.138182" nodeId="265" />
+                  </TransformGroup>
+                  <TransformGroup name="L1_liftingUnitHydraulics" translation="0 1.4583 -1.54051" rotation="-11.4285 0 0" nodeId="266">
+                    <TransformGroup name="L1_liftingUnitHydraulicsPunch" translation="0 0 1.55454" nodeId="267" />
+                    <TransformGroup name="L1_sticker_decals_132" translation="3e-06 -0.001079 0.459497" nodeId="268" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="L1_rotationNodes" nodeId="269">
+                  <TransformGroup name="L1_rotationNode01" translation="0.005239 0.270909 -0.50406" nodeId="270" />
+                  <TransformGroup name="L1_rotationNode02" translation="0.005239 0.267894 -0.676798" nodeId="271" />
+                  <TransformGroup name="L1_rotationNode03" translation="0.005239 0.264879 -0.849537" nodeId="272" />
+                  <TransformGroup name="L1_rotationNode04" translation="0.005239 0.261863 -1.02227" nodeId="273" />
+                  <TransformGroup name="L1_rotationNode05" translation="0.005239 0.258848 -1.19501" nodeId="274" />
+                  <TransformGroup name="L1_rotationNode06" translation="0.005239 0.255833 -1.36775" nodeId="275" />
+                  <TransformGroup name="L1_rotationNode07" translation="-0.008416 0.217521 -1.51272" nodeId="276" />
+                  <TransformGroup name="L1_rotationNode08" translation="-1.30949 0.347267 -1.62928" nodeId="277" />
+                  <TransformGroup name="L1_rotationNode09" translation="-1.30949 0.507697 -1.62699" nodeId="278" />
+                  <TransformGroup name="L1_rotationNode12" translation="1.30972 0.347267 -1.62928" nodeId="279" />
+                  <TransformGroup name="L1_rotationNode13" translation="1.30972 0.507697 -1.62699" nodeId="280" />
+                  <TransformGroup name="L1_rotationNode14" translation="1.3065 0.516959 -1.25688" nodeId="281" />
+                  <TransformGroup name="L1_rotationNode15" translation="1.3065 0.672114 -1.25688" nodeId="282" />
+                  <TransformGroup name="L1_rotationNode16" translation="0.064671 0.698351 -1.1347" nodeId="283" />
+                </TransformGroup>
+                <TransformGroup name="L1_workArea" nodeId="284">
+                  <TransformGroup name="L1_workAreaStart" translation="2 0 1.26874" nodeId="285" />
+                  <TransformGroup name="L1_workAreaWidth" translation="-2 0 1.26874" nodeId="286" />
+                  <TransformGroup name="L1_workAreaHeight" translation="2 0 -0.494267" nodeId="287" />
+                </TransformGroup>
+                <TransformGroup name="L1_ai" nodeId="288">
+                  <TransformGroup name="L1_areaMarker" nodeId="289">
+                    <TransformGroup name="L1_areaMarkerLeft" translation="2 0 1.26874" nodeId="290" />
+                    <TransformGroup name="L1_areaMarkerRight" translation="-2 0 1.26874" nodeId="291" />
+                    <TransformGroup name="L1_areaMarkerBack" translation="0 0 -0.494267" nodeId="292" />
+                  </TransformGroup>
+                  <TransformGroup name="L1_sizeMarker" nodeId="293">
+                    <TransformGroup name="L1_sizeMarkerLeft" translation="2 0 3" nodeId="294" />
+                    <TransformGroup name="L1_sizeMarkerRight" translation="-2 0 3" nodeId="295" />
+                    <TransformGroup name="L1_sizeMarkerBack" translation="0 0 -1.6" nodeId="296" />
+                  </TransformGroup>
+                  <TransformGroup name="L1_aiCollisionNode" translation="0 0 2.76866" nodeId="297" />
+                </TransformGroup>
+                <TransformGroup name="L1_effects_162" nodeId="298">
+                  <Shape name="L1_soilEmitter" translation="0 -0.016692 -0.003677" rotation="1.1335 0 -0" shapeId="28" clipDistance="100" nodeId="299" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+                  <Shape name="L1_morphMesh" translation="0 -0.083724 -0.34376" rotation="-9.67992 0 0" shapeId="29" clipDistance="300" nodeId="300" castsShadows="false" receiveShadows="false" materialIds="18" />
+                </TransformGroup>
+                <TransformGroup name="L1_connectionHoses" nodeId="301">
+                  <TransformGroup name="L1_hydraulicIn01" translation="-2.04622 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="302" />
+                  <TransformGroup name="L1_hydraulicOut01" translation="-1.925 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="303" />
+                  <TransformGroup name="L1_hydraulicIn02" translation="-1.79756 1.46043 -1.87081" rotation="-51.0016 167.264 -15.2305" nodeId="304" />
+                </TransformGroup>
+                <TransformGroup name="L1_lights_169" nodeId="305">
+                  <TransformGroup name="L1_workingLightSquare_02_01" translation="-1.66298 1.35622 -1.46829" rotation="-66.0443 -83.93 66.6479" nodeId="306" />
+                  <TransformGroup name="L1_workingLightSquare_02_02" translation="1.66266 1.35632 -1.46722" rotation="-48.2717 82.5603 -47.3078" nodeId="307" />
+                  <TransformGroup name="L1_workingLightSquare_02_03" translation="-1.09963 1.37408 -1.30729" rotation="-8.76225 23.5154 -3.17811" nodeId="308" />
+                  <TransformGroup name="L1_workingLightSquare_02_04" translation="-1.38824 1.40772 -1.06746" rotation="-9.32799 39.5477 -6.97201" nodeId="309" />
+                  <TransformGroup name="L1_workingLightSquare_02_05" translation="1.09995 1.37429 -1.30577" rotation="-6.02014 -22.8692 3.07022" nodeId="310" />
+                  <TransformGroup name="L1_workingLightSquare_02_06" translation="1.38821 1.4075 -1.06712" rotation="-7.21954 -39.7411 5.35337" nodeId="311" />
+                </TransformGroup>
+                <TransformGroup name="L1_visuals" nodeId="312">
+                  <TransformGroup name="L1_ropa_decals_177" nodeId="313" />
+                  <TransformGroup name="L1_bolt_decals_178" translation="0 0.836357 -1.15642" nodeId="314" />
+                </TransformGroup>
+                <TransformGroup name="L1_rootJoint" translation="0 1.86842 -1.50024" nodeId="315" />
+              </TransformGroup>
+              <TransformGroup name="L1_skinnedMeshes" nodeId="316">
+                <TransformGroup name="L1_hoses" nodeId="317" />
+              </TransformGroup>
+              <TransformGroup name="L1_collisions" nodeId="318">
+                <TransformGroup name="L1_colPart01" translation="0 1.03045 -0.03961" rotation="21.5098 0 -0" nodeId="319" />
+              </TransformGroup>
+              <Shape name="mk2CollisionRearL1" shapeId="30" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="320" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+            </TransformGroup>
+            <TransformGroup name="L2_rrXL9_main_component1" translation="-1.11 -1.6 0.39" rotation="6.05979e-06 -5.88343e-06 3.62988e-07" nodeId="321">
+              <TransformGroup name="L2_rrXL9_vis" nodeId="322">
+                <TransformGroup name="L2_attacherJoints" nodeId="323">
+                  <TransformGroup name="L2_attacherJoint" translation="-0.0007 0.863289 -1.6622" rotation="91.307 -74.5135 -91.3889" nodeId="324">
+                    <TransformGroup name="L2_bottomArmLeftRef" translation="0 0 -0.41061" nodeId="325" />
+                    <TransformGroup name="L2_bottomArmRightRef" translation="0 0 0.41061" nodeId="326" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="L2_hydraulics" nodeId="327">
+                  <TransformGroup name="L2_liftingUnit" translation="0 1.42271 -0.138904" nodeId="328">
+                    <TransformGroup name="L2_defoliatorArm1" translation="0 -0.362263 0.265011" rotation="-51.9248 0 0" nodeId="329">
+                      <TransformGroup name="L2_defoliator" translation="0 -0.554701 0.170358" rotation="51.9248 0 -0" nodeId="330">
+                        <TransformGroup name="L2_cutters" rotation="0 180 0" nodeId="331">
+                          <TransformGroup name="L2_cutter12" translation="-1.77099 -0.417258 -0.212064" nodeId="332">
+                            <TransformGroup name="L2_cutter12SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="333">
+                              <TransformGroup name="L2_cutter12OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="334" />
+                              <TransformGroup name="L2_bolt_decals_15" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="335" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_cutter12CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="336">
+                              <TransformGroup name="L2_cutter12OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="337" />
+                              <TransformGroup name="L2_bolt_decals_18" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="338" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_bolt_decals_19" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="339" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter34" translation="-0.870985 -0.417258 -0.212064" nodeId="340">
+                            <TransformGroup name="L2_cutter34SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="341">
+                              <TransformGroup name="L2_cutter34OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="342" />
+                              <TransformGroup name="L2_bolt_decals_23" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="343" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_cutter34CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="344">
+                              <TransformGroup name="L2_cutter34OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="345" />
+                              <TransformGroup name="L2_bolt_decals_26" translation="0.276423 -0.142589 0.037426" rotation="0 180 0" nodeId="346" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_bolt_decals_27" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="347" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter56" translation="0.029015 -0.417258 -0.212064" nodeId="348">
+                            <TransformGroup name="L2_cutter56SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="349">
+                              <TransformGroup name="L2_cutter56OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="350" />
+                              <TransformGroup name="L2_bolt_decals_31" translation="0.247674 -0.02671 -0.016061" rotation="0 180 0" nodeId="351" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_cutter56CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="352">
+                              <TransformGroup name="L2_cutter56OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="353" />
+                              <TransformGroup name="L2_bolt_decals_34" translation="0.276643 -0.142589 0.037426" rotation="0 180 0" nodeId="354" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_bolt_decals13" translation="0.179432 -0.038486 0.08209" rotation="0 180 0" nodeId="355" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter78" translation="0.928568 -0.417258 -0.212064" nodeId="356">
+                            <TransformGroup name="L2_cutter78SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="357">
+                              <TransformGroup name="L2_cutter78OrientationArm1" translation="0.140098 0.120754 -0.007437" nodeId="358" />
+                              <TransformGroup name="L2_bolt_decals_39" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="359" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_cutter78CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="360">
+                              <TransformGroup name="L2_cutter78OrientationArm2" translation="-0.041068 0.117749 0.025703" nodeId="361" />
+                              <TransformGroup name="L2_bolt_decals_42" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="362" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_bolt_decals_43" translation="0.179433 -0.038486 0.08209" rotation="0 180 0" nodeId="363" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter09" translation="1.82857 -0.417258 -0.212064" nodeId="364">
+                            <TransformGroup name="L2_cutter09SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="365">
+                              <TransformGroup name="L2_cutter09OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="366" />
+                              <TransformGroup name="L2_bolt_decals_47" translation="0.022676 -0.02671 -0.016061" rotation="0 180 0" nodeId="367" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_cutter09CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="368">
+                              <TransformGroup name="L2_cutter09OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="369" />
+                              <TransformGroup name="L2_bolt_decals_50" translation="0.051645 -0.142589 0.037426" rotation="0 180 0" nodeId="370" />
+                            </TransformGroup>
+                            <TransformGroup name="L2_bolt_decals_51" translation="-0.045566 -0.038486 0.08209" rotation="0 180 0" nodeId="371" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter12RefRot" translation="-1.77099 -0.316901 0.16961" nodeId="372">
+                            <TransformGroup name="L2_cutter12Ref" translation="0 0.07 0" nodeId="373" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter34RefRot" translation="-0.870985 -0.316901 0.16961" nodeId="374">
+                            <TransformGroup name="L2_cutter34Ref" translation="0 0.07 0" nodeId="375" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter56RefRot" translation="0.029015 -0.316901 0.16961" nodeId="376">
+                            <TransformGroup name="L2_cutter56Ref" translation="0 0.07 0" nodeId="377" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter78RefRot" translation="0.928568 -0.316901 0.16961" nodeId="378">
+                            <TransformGroup name="L2_cutter78Ref" translation="0 0.07 0" nodeId="379" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_cutter09RefRot" translation="1.82857 -0.316901 0.16961" nodeId="380">
+                            <TransformGroup name="L2_cutter09Ref" translation="0 0.07 0" nodeId="381" />
+                          </TransformGroup>
+                        </TransformGroup>
+                        <TransformGroup name="L2_rowDetectorArm1" translation="0 0.13153 0.967873" nodeId="382">
+                          <TransformGroup name="L2_rowDetectorArm2" translation="0 -0.415 0.2868" nodeId="383">
+                            <TransformGroup name="L2_rowDetectors" translation="0 0.0496 0.4472" nodeId="384">
+                              <TransformGroup name="L2_bolt_decals_65" translation="0 0.0655 0.0913" nodeId="385" />
+                              <TransformGroup name="L2_colPart_66" translation="0.004363 0.181417 -0.061044" nodeId="386" />
+                            </TransformGroup>
+                          </TransformGroup>
+                          <TransformGroup name="L2_rowDetectorArm3" translation="0 -0.2858 0.2724" nodeId="387" />
+                          <TransformGroup name="L2_referencePoint" translation="0 -0.072686 0.065747" rotation="156.709 0 -0" nodeId="388" />
+                        </TransformGroup>
+                        <TransformGroup name="L2_rowDetectorLiftingArm1" translation="0 0.21023 0.818873" rotation="-5.02408 0 0" nodeId="389">
+                          <TransformGroup name="L2_rowDetectorLiftingArm1OriArm" translation="0 -3.1e-05 0.215023" rotation="94.8398 0 -0" nodeId="390" />
+                          <TransformGroup name="L2_rowDetectionHydraulicsRef" translation="0 0.082753 0.147455" rotation="52.3344 0 -0" nodeId="391" />
+                        </TransformGroup>
+                        <TransformGroup name="L2_rowDetectionHydraulics" translation="0 0.30573 0.490573" rotation="0.014521 0 -0" nodeId="392">
+                          <TransformGroup name="L2_rowDetectionHydraulicsPunch" translation="0 -8.1e-05 0.4679" nodeId="393" />
+                          <TransformGroup name="L2_bolt_decals_74" translation="-0.175489 0.02984 -0.039306" rotation="-0.014521 0 0" nodeId="394" />
+                        </TransformGroup>
+                        <TransformGroup name="L2_defoliatorRotator" translation="0 -0.177861 0.701613" nodeId="395" />
+                        <TransformGroup name="L2_rowDetectorLiftingArm1RefFrame" translation="0 0.210184 0.818875" rotation="-68.3919 0 0" nodeId="396" />
+                        <TransformGroup name="L2_effects_77" translation="0 -0.85247 -0.667827" nodeId="397">
+                          <TransformGroup name="L2_chaffEmitter" translation="0 0.328271 1.11974" rotation="-5.41488 0 0" nodeId="398" />
+                        </TransformGroup>
+                        <TransformGroup name="L2_lights_79" translation="0 -0.85247 -5.40491" nodeId="399">
+                          <TransformGroup name="L2_defaultLights" translation="0 0 6.83361" nodeId="400" />
+                          <TransformGroup name="L2_turnLights" nodeId="401">
+                            <TransformGroup name="L2_turnLeft" nodeId="402" />
+                            <TransformGroup name="L2_turnRight" nodeId="403" />
+                          </TransformGroup>
+                          <TransformGroup name="L2_frontLight04_left" translation="2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="404" />
+                          <TransformGroup name="L2_frontLight04_right" translation="-2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="405" />
+                        </TransformGroup>
+                        <TransformGroup name="L2_sticker_decals_91" translation="0 -0.007802 0.597776" nodeId="406" />
+                        <TransformGroup name="L2_bolt_decals_92" translation="0 -0.173688 0.453619" nodeId="407" />
+                        <TransformGroup name="L2_ropa_decals_93" translation="-0.11618 0.019068 0.951261" nodeId="408" />
+                        <TransformGroup name="L2_colPart_94" translation="0 -0.026193 0.597052" nodeId="409" />
+                        <TransformGroup name="L2_defoliatorJoint" translation="0 0.682256 0.603242" nodeId="410" />
+                        <Shape name="mk2CollisionTopperL2" shapeId="31" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="411" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="L2_defoliatorArm2" translation="0 0.015476 0.223694" rotation="21.029 0 -0" nodeId="412">
+                      <TransformGroup name="L2_bolt_decals_97" translation="0 0.034197 0.158583" rotation="-21.029 0 0" nodeId="413" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_defoliatorArm2Hydraulics" translation="0 -0.227737 0.424093" nodeId="414">
+                      <TransformGroup name="L2_exteriorMesh15" translation="0 0.021839 0.096765" nodeId="415" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_liftingArmFrame" translation="0 -0.069909 0.078204" nodeId="416">
+                      <TransformGroup name="L2_leftLiftingParts" translation="0 -0.2616 -0.2756" rotation="59.4345 0 -0" nodeId="417">
+                        <TransformGroup name="L2_leftLiftingPartsOriArm" translation="0 0 0.360259" rotation="-92.2529 0 -0" nodeId="418" />
+                        <TransformGroup name="L2_blades_103" translation="0.001652 -0.243611 0.890473" rotation="-59.4345 0 0" nodeId="419" />
+                        <TransformGroup name="L2_bolt_decals_104" translation="8.2e-05 -0.159708 0.642464" rotation="-59.4345 0 0" nodeId="420" />
+                      </TransformGroup>
+                      <TransformGroup name="L2_rightLiftingParts" translation="0 -0.2763 -0.271" rotation="58.8513 0 -0" nodeId="421">
+                        <TransformGroup name="L2_rightLiftingPartsOriArm" translation="0 0 0.34528" rotation="-92.9649 0 -0" nodeId="422" />
+                        <TransformGroup name="L2_blades_107" translation="0.001652 -0.248995 0.872988" rotation="-58.8513 0 0" nodeId="423" />
+                        <TransformGroup name="L2_bolt_decals_108" translation="-0.129982 -0.162331 0.623349" rotation="-58.8513 0 0" nodeId="424" />
+                      </TransformGroup>
+                      <TransformGroup name="L2_liftingArmFrameHydraulic" translation="0 0.2171 0.0759" rotation="45.291 0 -0" nodeId="425">
+                        <TransformGroup name="L2_liftingArmFrameHydraulicPunch" translation="0 0 0.417623" nodeId="426" />
+                        <TransformGroup name="L2_liftingArmFrameHydraulicJoint" nodeId="427" />
+                      </TransformGroup>
+                      <Shape name="mk2CollisionSkidL2" shapeId="32" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="428" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_grabbingWheelMounting" translation="0 -0.673709 0.595004" nodeId="429">
+                      <TransformGroup name="L2_grabbingWheel" translation="0 -0.292249 -0.452753" nodeId="430">
+                        <TransformGroup name="L2_rotationElements" translation="-0.002869 0.001551 -0.000419" nodeId="431" />
+                      </TransformGroup>
+                      <TransformGroup name="L2_grabbingWheelHydraulicsRef" translation="0 -0.105155 -0.499458" rotation="75.1601 0 -0" nodeId="432" />
+                      <TransformGroup name="L2_wheelMountingBoneJoint" translation="2.47766 -0.220062 -0.456912" nodeId="433" />
+                      <TransformGroup name="L2_bolt_decals_117" translation="0 0.108207 -0.473279" nodeId="434" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_grabbingWheelHydraulics" translation="0 -0.220988 -0.052266" rotation="75.1601 0 -0" nodeId="435">
+                      <TransformGroup name="L2_grabbingWheelHydraulicsPunch" translation="0 0 0.577126" nodeId="436" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_shakeRotatingPart" translation="-0.000484 -0.329196 0.448594" nodeId="437">
+                      <TransformGroup name="L2_leftLiftingPartsRef" translation="0.000484 -0.008928 0.00795" rotation="-32.8185 0 0" nodeId="438" />
+                      <TransformGroup name="L2_rightLiftingPartsRef" translation="0.000484 0.009 -0.008" rotation="-34.1136 0 0" nodeId="439" />
+                    </TransformGroup>
+                    <TransformGroup name="L2_liftingArmFrameHydraulicRef" translation="0 -0.149609 0.447904" rotation="45.291 0 -0" nodeId="440" />
+                    <TransformGroup name="L2_liftingPartsRefFrame" translation="0 -0.331509 -0.197396" rotation="28.6476 0 -0" nodeId="441" />
+                    <TransformGroup name="L2_liftingUnitHydraulicsRef" translation="0 0.34362 0.122109" rotation="24.4797 0 -0" nodeId="442" />
+                    <TransformGroup name="L2_bolt_decals_126" nodeId="443" />
+                    <TransformGroup name="L2_sticker_decals_127" nodeId="444" />
+                    <TransformGroup name="L2_colPart_128" translation="0 -0.892324 0.138904" nodeId="445" />
+                    <TransformGroup name="L2_liftingUnitBoneJoint" translation="0 0.445709 -0.138182" nodeId="446" />
+                  </TransformGroup>
+                  <TransformGroup name="L2_liftingUnitHydraulics" translation="0 1.4583 -1.54051" rotation="-11.4285 0 0" nodeId="447">
+                    <TransformGroup name="L2_liftingUnitHydraulicsPunch" translation="0 0 1.55454" nodeId="448" />
+                    <TransformGroup name="L2_sticker_decals_132" translation="3e-06 -0.001079 0.459497" nodeId="449" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="L2_rotationNodes" nodeId="450">
+                  <TransformGroup name="L2_rotationNode01" translation="0.005239 0.270909 -0.50406" nodeId="451" />
+                  <TransformGroup name="L2_rotationNode02" translation="0.005239 0.267894 -0.676798" nodeId="452" />
+                  <TransformGroup name="L2_rotationNode03" translation="0.005239 0.264879 -0.849537" nodeId="453" />
+                  <TransformGroup name="L2_rotationNode04" translation="0.005239 0.261863 -1.02227" nodeId="454" />
+                  <TransformGroup name="L2_rotationNode05" translation="0.005239 0.258848 -1.19501" nodeId="455" />
+                  <TransformGroup name="L2_rotationNode06" translation="0.005239 0.255833 -1.36775" nodeId="456" />
+                  <TransformGroup name="L2_rotationNode07" translation="-0.008416 0.217521 -1.51272" nodeId="457" />
+                  <TransformGroup name="L2_rotationNode08" translation="-1.30949 0.347267 -1.62928" nodeId="458" />
+                  <TransformGroup name="L2_rotationNode09" translation="-1.30949 0.507697 -1.62699" nodeId="459" />
+                  <TransformGroup name="L2_rotationNode12" translation="1.30972 0.347267 -1.62928" nodeId="460" />
+                  <TransformGroup name="L2_rotationNode13" translation="1.30972 0.507697 -1.62699" nodeId="461" />
+                  <TransformGroup name="L2_rotationNode14" translation="1.3065 0.516959 -1.25688" nodeId="462" />
+                  <TransformGroup name="L2_rotationNode15" translation="1.3065 0.672114 -1.25688" nodeId="463" />
+                  <TransformGroup name="L2_rotationNode16" translation="0.064671 0.698351 -1.1347" nodeId="464" />
+                </TransformGroup>
+                <TransformGroup name="L2_workArea" nodeId="465">
+                  <TransformGroup name="L2_workAreaStart" translation="2 0 1.26874" nodeId="466" />
+                  <TransformGroup name="L2_workAreaWidth" translation="-2 0 1.26874" nodeId="467" />
+                  <TransformGroup name="L2_workAreaHeight" translation="2 0 -0.494267" nodeId="468" />
+                </TransformGroup>
+                <TransformGroup name="L2_ai" nodeId="469">
+                  <TransformGroup name="L2_areaMarker" nodeId="470">
+                    <TransformGroup name="L2_areaMarkerLeft" translation="2 0 1.26874" nodeId="471" />
+                    <TransformGroup name="L2_areaMarkerRight" translation="-2 0 1.26874" nodeId="472" />
+                    <TransformGroup name="L2_areaMarkerBack" translation="0 0 -0.494267" nodeId="473" />
+                  </TransformGroup>
+                  <TransformGroup name="L2_sizeMarker" nodeId="474">
+                    <TransformGroup name="L2_sizeMarkerLeft" translation="2 0 3" nodeId="475" />
+                    <TransformGroup name="L2_sizeMarkerRight" translation="-2 0 3" nodeId="476" />
+                    <TransformGroup name="L2_sizeMarkerBack" translation="0 0 -1.6" nodeId="477" />
+                  </TransformGroup>
+                  <TransformGroup name="L2_aiCollisionNode" translation="0 0 2.76866" nodeId="478" />
+                </TransformGroup>
+                <TransformGroup name="L2_effects_162" nodeId="479">
+                  <TransformGroup name="L2_soilEmitter" translation="0 -0.016692 -0.003677" rotation="1.1335 0 -0" nodeId="480" />
+                  <TransformGroup name="L2_morphMesh" translation="0 -0.083724 -0.34376" rotation="-9.67992 0 0" nodeId="481" />
+                </TransformGroup>
+                <TransformGroup name="L2_connectionHoses" nodeId="482">
+                  <TransformGroup name="L2_hydraulicIn01" translation="-2.04622 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="483" />
+                  <TransformGroup name="L2_hydraulicOut01" translation="-1.925 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="484" />
+                  <TransformGroup name="L2_hydraulicIn02" translation="-1.79756 1.46043 -1.87081" rotation="-51.0016 167.264 -15.2305" nodeId="485" />
+                </TransformGroup>
+                <TransformGroup name="L2_lights_169" nodeId="486">
+                  <TransformGroup name="L2_workingLightSquare_02_01" translation="-1.66298 1.35622 -1.46829" rotation="-66.0443 -83.93 66.6479" nodeId="487" />
+                  <TransformGroup name="L2_workingLightSquare_02_02" translation="1.66266 1.35632 -1.46722" rotation="-48.2717 82.5603 -47.3078" nodeId="488" />
+                  <TransformGroup name="L2_workingLightSquare_02_03" translation="-1.09963 1.37408 -1.30729" rotation="-8.76225 23.5154 -3.17811" nodeId="489" />
+                  <TransformGroup name="L2_workingLightSquare_02_04" translation="-1.38824 1.40772 -1.06746" rotation="-9.32799 39.5477 -6.97201" nodeId="490" />
+                  <TransformGroup name="L2_workingLightSquare_02_05" translation="1.09995 1.37429 -1.30577" rotation="-6.02014 -22.8692 3.07022" nodeId="491" />
+                  <TransformGroup name="L2_workingLightSquare_02_06" translation="1.38821 1.4075 -1.06712" rotation="-7.21954 -39.7411 5.35337" nodeId="492" />
+                </TransformGroup>
+                <TransformGroup name="L2_visuals" nodeId="493">
+                  <TransformGroup name="L2_ropa_decals_177" nodeId="494" />
+                  <TransformGroup name="L2_bolt_decals_178" translation="0 0.836357 -1.15642" nodeId="495" />
+                </TransformGroup>
+                <TransformGroup name="L2_rootJoint" translation="0 1.86842 -1.50024" nodeId="496" />
+              </TransformGroup>
+              <TransformGroup name="L2_skinnedMeshes" nodeId="497">
+                <TransformGroup name="L2_hoses" nodeId="498" />
+              </TransformGroup>
+              <TransformGroup name="L2_collisions" nodeId="499">
+                <TransformGroup name="L2_colPart01" translation="0 1.03045 -0.03961" rotation="21.5098 0 -0" nodeId="500" />
+              </TransformGroup>
+              <Shape name="mk2CollisionRearL2" shapeId="33" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="501" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+            </TransformGroup>
+            <TransformGroup name="mk2WorkStartL" translation="-0.443824 -1.59167 1.65681" nodeId="502" />
+            <TransformGroup name="mk2WorkWidthL" translation="-3.14259 -1.51123 1.67116" nodeId="503" />
+            <TransformGroup name="mk2WorkHeightL" translation="-0.453055 -1.58694 -0.106159" nodeId="504" />
+            <TransformGroup name="mk2GroundL" translation="-1.79985 -1.54804 0.395273" nodeId="505" />
+            <TransformGroup name="mk2SugarcaneCutterEffectLeftL" translation="-1.1199 -1.57085 1.39567" nodeId="506" />
+            <TransformGroup name="mk2SugarcaneCutterEffectRightL" translation="-2.46928 -1.53063 1.40284" nodeId="507" />
+            <TransformGroup name="mk2SugarcanePrepareEffectLeftL" translation="-1.12129 -1.57014 1.13067" rotation="89.2517 -0.096861 0.078347" nodeId="508" />
+            <TransformGroup name="mk2SugarcanePrepareEffectRightL" translation="-2.47067 -1.52991 1.13785" rotation="89.2517 -0.096861 0.078347" nodeId="509" />
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="mk2FoldFrameR" translation="1.59 1.6 -0.39" rotation="-170 5 7.82717e-08" nodeId="510">
+        <TransformGroup name="mk2FoldJointR" nodeId="511">
+          <TransformGroup name="gmHingeR" translation="-1.04308e-07 -5.21541e-08 0" rotation="169.963 4.92385 0.870384" nodeId="512">
+            <Shape name="gmFlangeR" translation="-1.61021 -1.60822 0.377819" shapeId="34" clipDistance="300" nodeId="513" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmHoopEyeR" rotation="80.0385 174.923 -7.81331e-09" shapeId="11" clipDistance="300" nodeId="514" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmHoopR" translation="-1.59 -1.6 0.39" shapeId="35" clipDistance="300" nodeId="515" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="gmRodLugR" translation="0.0372645 0.398994 0.0736639" rotation="80.0385 174.923 -4.92468e-06" shapeId="36" clipDistance="300" nodeId="516" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <TransformGroup name="gmRodPinR" translation="0.0372645 0.398994 0.0736639" nodeId="517" />
+            <Shape name="wbBoltR" translation="0.79 -0.28 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="518" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltR.001" translation="0.79 -0.35 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="519" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltR.002" translation="0.97 -0.28 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="520" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbBoltR.003" translation="0.97 -0.35 0.332409" rotation="90 -0 0" shapeId="14" clipDistance="300" nodeId="521" castsShadows="true" receiveShadows="true" materialIds="1" />
+            <Shape name="wbCheekRR" translation="-1.59 -1.6 0.39" shapeId="37" clipDistance="300" nodeId="522" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbFrontAngleR" translation="0.88 -0.119434 0.629336" rotation="-132 -0 0" scale="0.3 0.03 0.38549" shapeId="16" clipDistance="300" nodeId="523" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbFrontLowR" translation="-1.59 -1.6 0.39" shapeId="38" clipDistance="300" nodeId="524" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbGussetR" translation="-1.59 -1.6 0.39" shapeId="39" clipDistance="300" nodeId="525" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbTopR" translation="-1.59 -1.6 0.39" shapeId="40" clipDistance="300" nodeId="526" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <Shape name="wbWeldR" translation="0.88 0.03984 0.016716" shapeId="20" clipDistance="300" nodeId="527" castsShadows="true" receiveShadows="true" materialIds="2" />
+            <TransformGroup name="wingR_body" translation="-1.59 -1.6 0.39" nodeId="528">
+              <Shape name="wingR_body_skin0" shapeId="41" clipDistance="300" nodeId="529" castsShadows="true" receiveShadows="true" skinBindNodeIds="539 541 543 544 545 547 548 551 552 553 555 556 606 627 628 629 630 632 633 634 636 641 648 662 663 664 714 720 721 722 724 725 726 728 729 732 733 734 736 737 787 804 806 807 808 809 810 813 814 817 821 822 827 828 829 839 840 843 844 845" materialIds="3,15" />
+              <Shape name="wingR_body_skin1" shapeId="42" clipDistance="300" nodeId="530" castsShadows="true" receiveShadows="true" skinBindNodeIds="539 541 544 545 547 548 551 552 553 555 556 606 627 628 629 630 632 633 634 636 637 642 714 720 722 724 725 726 728 729 732 733 734 736 737 787 802 804 808 809 810 811 813 814 815 817 818 819 821 823 825 828 838 840 888" materialIds="15,9,11,6,13,5,14,16,12,4,10,7" />
+            </TransformGroup>
+            <Shape name="wingR_strip" translation="-1.59 -1.6 0.39" shapeId="43" clipDistance="300" nodeId="531" castsShadows="true" receiveShadows="true" skinBindNodeIds="533 664 665 666 667 668 671 672 673 674 675 714 839 845 846 847 848 849 852 853 854 855 856 888" materialIds="3,5,12,10,9,13,11" />
+            <TransformGroup name="R1_rrXL9_main_component1" translation="0.21 -1.6 0.39" rotation="6.05979e-06 5.88343e-06 -3.62988e-07" nodeId="532">
+              <TransformGroup name="R1_rrXL9_vis" nodeId="533">
+                <TransformGroup name="R1_attacherJoints" nodeId="534">
+                  <TransformGroup name="R1_attacherJoint" translation="-0.0007 0.863289 -1.6622" rotation="91.307 -74.5135 -91.3889" nodeId="535">
+                    <TransformGroup name="R1_bottomArmLeftRef" translation="0 0 -0.41061" nodeId="536" />
+                    <TransformGroup name="R1_bottomArmRightRef" translation="0 0 0.41061" nodeId="537" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="R1_hydraulics" nodeId="538">
+                  <TransformGroup name="R1_liftingUnit" translation="0 1.42271 -0.138904" nodeId="539">
+                    <TransformGroup name="R1_defoliatorArm1" translation="0 -0.362263 0.265011" rotation="-51.9248 0 0" nodeId="540">
+                      <TransformGroup name="R1_defoliator" translation="0 -0.554701 0.170358" rotation="51.9248 0 -0" nodeId="541">
+                        <TransformGroup name="R1_cutters" rotation="0 180 0" nodeId="542">
+                          <TransformGroup name="R1_cutter12" translation="-1.77099 -0.417258 -0.212064" nodeId="543">
+                            <TransformGroup name="R1_cutter12SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="544">
+                              <TransformGroup name="R1_cutter12OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="545" />
+                              <TransformGroup name="R1_bolt_decals_15" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="546" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_cutter12CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="547">
+                              <TransformGroup name="R1_cutter12OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="548" />
+                              <TransformGroup name="R1_bolt_decals_18" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="549" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_bolt_decals_19" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="550" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter34" translation="-0.870985 -0.417258 -0.212064" nodeId="551">
+                            <TransformGroup name="R1_cutter34SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="552">
+                              <TransformGroup name="R1_cutter34OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="553" />
+                              <TransformGroup name="R1_bolt_decals_23" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="554" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_cutter34CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="555">
+                              <TransformGroup name="R1_cutter34OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="556" />
+                              <TransformGroup name="R1_bolt_decals_26" translation="0.276423 -0.142589 0.037426" rotation="0 180 0" nodeId="557" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_bolt_decals_27" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="558" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter56" translation="0.029015 -0.417258 -0.212064" nodeId="559">
+                            <TransformGroup name="R1_cutter56SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="560">
+                              <TransformGroup name="R1_cutter56OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="561" />
+                              <TransformGroup name="R1_bolt_decals_31" translation="0.247674 -0.02671 -0.016061" rotation="0 180 0" nodeId="562" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_cutter56CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="563">
+                              <TransformGroup name="R1_cutter56OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="564" />
+                              <TransformGroup name="R1_bolt_decals_34" translation="0.276643 -0.142589 0.037426" rotation="0 180 0" nodeId="565" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_bolt_decals13" translation="0.179432 -0.038486 0.08209" rotation="0 180 0" nodeId="566" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter78" translation="0.928568 -0.417258 -0.212064" nodeId="567">
+                            <TransformGroup name="R1_cutter78SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="568">
+                              <TransformGroup name="R1_cutter78OrientationArm1" translation="0.140098 0.120754 -0.007437" nodeId="569" />
+                              <TransformGroup name="R1_bolt_decals_39" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="570" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_cutter78CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="571">
+                              <TransformGroup name="R1_cutter78OrientationArm2" translation="-0.041068 0.117749 0.025703" nodeId="572" />
+                              <TransformGroup name="R1_bolt_decals_42" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="573" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_bolt_decals_43" translation="0.179433 -0.038486 0.08209" rotation="0 180 0" nodeId="574" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter09" translation="1.82857 -0.417258 -0.212064" nodeId="575">
+                            <TransformGroup name="R1_cutter09SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="576">
+                              <TransformGroup name="R1_cutter09OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="577" />
+                              <TransformGroup name="R1_bolt_decals_47" translation="0.022676 -0.02671 -0.016061" rotation="0 180 0" nodeId="578" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_cutter09CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="579">
+                              <TransformGroup name="R1_cutter09OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="580" />
+                              <TransformGroup name="R1_bolt_decals_50" translation="0.051645 -0.142589 0.037426" rotation="0 180 0" nodeId="581" />
+                            </TransformGroup>
+                            <TransformGroup name="R1_bolt_decals_51" translation="-0.045566 -0.038486 0.08209" rotation="0 180 0" nodeId="582" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter12RefRot" translation="-1.77099 -0.316901 0.16961" nodeId="583">
+                            <TransformGroup name="R1_cutter12Ref" translation="0 0.07 0" nodeId="584" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter34RefRot" translation="-0.870985 -0.316901 0.16961" nodeId="585">
+                            <TransformGroup name="R1_cutter34Ref" translation="0 0.07 0" nodeId="586" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter56RefRot" translation="0.029015 -0.316901 0.16961" nodeId="587">
+                            <TransformGroup name="R1_cutter56Ref" translation="0 0.07 0" nodeId="588" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter78RefRot" translation="0.928568 -0.316901 0.16961" nodeId="589">
+                            <TransformGroup name="R1_cutter78Ref" translation="0 0.07 0" nodeId="590" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_cutter09RefRot" translation="1.82857 -0.316901 0.16961" nodeId="591">
+                            <TransformGroup name="R1_cutter09Ref" translation="0 0.07 0" nodeId="592" />
+                          </TransformGroup>
+                        </TransformGroup>
+                        <TransformGroup name="R1_rowDetectorArm1" translation="0 0.13153 0.967873" nodeId="593">
+                          <TransformGroup name="R1_rowDetectorArm2" translation="0 -0.415 0.2868" nodeId="594">
+                            <TransformGroup name="R1_rowDetectors" translation="0 0.0496 0.4472" nodeId="595">
+                              <TransformGroup name="R1_bolt_decals_65" translation="0 0.0655 0.0913" nodeId="596" />
+                              <TransformGroup name="R1_colPart_66" translation="0.004363 0.181417 -0.061044" nodeId="597" />
+                            </TransformGroup>
+                          </TransformGroup>
+                          <TransformGroup name="R1_rowDetectorArm3" translation="0 -0.2858 0.2724" nodeId="598" />
+                          <TransformGroup name="R1_referencePoint" translation="0 -0.072686 0.065747" rotation="156.709 0 -0" nodeId="599" />
+                        </TransformGroup>
+                        <TransformGroup name="R1_rowDetectorLiftingArm1" translation="0 0.21023 0.818873" rotation="-5.02408 0 0" nodeId="600">
+                          <TransformGroup name="R1_rowDetectorLiftingArm1OriArm" translation="0 -3.1e-05 0.215023" rotation="94.8398 0 -0" nodeId="601" />
+                          <TransformGroup name="R1_rowDetectionHydraulicsRef" translation="0 0.082753 0.147455" rotation="52.3344 0 -0" nodeId="602" />
+                        </TransformGroup>
+                        <TransformGroup name="R1_rowDetectionHydraulics" translation="0 0.30573 0.490573" rotation="0.014521 0 -0" nodeId="603">
+                          <TransformGroup name="R1_rowDetectionHydraulicsPunch" translation="0 -8.1e-05 0.4679" nodeId="604" />
+                          <TransformGroup name="R1_bolt_decals_74" translation="-0.175489 0.02984 -0.039306" rotation="-0.014521 0 0" nodeId="605" />
+                        </TransformGroup>
+                        <TransformGroup name="R1_defoliatorRotator" translation="0 -0.177861 0.701613" nodeId="606" />
+                        <TransformGroup name="R1_rowDetectorLiftingArm1RefFrame" translation="0 0.210184 0.818875" rotation="-68.3919 0 0" nodeId="607" />
+                        <TransformGroup name="R1_effects_77" translation="0 -0.85247 -0.667827" nodeId="608">
+                          <Shape name="R1_chaffEmitter" translation="0 0.328271 1.11974" rotation="-5.41488 0 0" shapeId="44" clipDistance="100" nodeId="609" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+                        </TransformGroup>
+                        <TransformGroup name="R1_lights_79" translation="0 -0.85247 -5.40491" nodeId="610">
+                          <TransformGroup name="R1_defaultLights" translation="0 0 6.83361" nodeId="611" />
+                          <TransformGroup name="R1_turnLights" nodeId="612">
+                            <TransformGroup name="R1_turnLeft" nodeId="613" />
+                            <TransformGroup name="R1_turnRight" nodeId="614" />
+                          </TransformGroup>
+                          <TransformGroup name="R1_frontLight04_left" translation="2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="615" />
+                          <TransformGroup name="R1_frontLight04_right" translation="-2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="616" />
+                        </TransformGroup>
+                        <TransformGroup name="R1_sticker_decals_91" translation="0 -0.007802 0.597776" nodeId="617" />
+                        <TransformGroup name="R1_bolt_decals_92" translation="0 -0.173688 0.453619" nodeId="618" />
+                        <TransformGroup name="R1_ropa_decals_93" translation="-0.11618 0.019068 0.951261" nodeId="619" />
+                        <TransformGroup name="R1_colPart_94" translation="0 -0.026193 0.597052" nodeId="620" />
+                        <TransformGroup name="R1_defoliatorJoint" translation="0 0.682256 0.603242" nodeId="621" />
+                        <Shape name="mk2CollisionTopperR1" shapeId="45" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="622" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="R1_defoliatorArm2" translation="0 0.015476 0.223694" rotation="21.029 0 -0" nodeId="623">
+                      <TransformGroup name="R1_bolt_decals_97" translation="0 0.034197 0.158583" rotation="-21.029 0 0" nodeId="624" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_defoliatorArm2Hydraulics" translation="0 -0.227737 0.424093" nodeId="625">
+                      <TransformGroup name="R1_exteriorMesh15" translation="0 0.021839 0.096765" nodeId="626" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_liftingArmFrame" translation="0 -0.069909 0.078204" nodeId="627">
+                      <TransformGroup name="R1_leftLiftingParts" translation="0 -0.2616 -0.2756" rotation="59.4345 0 -0" nodeId="628">
+                        <TransformGroup name="R1_leftLiftingPartsOriArm" translation="0 0 0.360259" rotation="-92.2529 0 -0" nodeId="629" />
+                        <TransformGroup name="R1_blades_103" translation="0.001652 -0.243611 0.890473" rotation="-59.4345 0 0" nodeId="630" />
+                        <TransformGroup name="R1_bolt_decals_104" translation="8.2e-05 -0.159708 0.642464" rotation="-59.4345 0 0" nodeId="631" />
+                      </TransformGroup>
+                      <TransformGroup name="R1_rightLiftingParts" translation="0 -0.2763 -0.271" rotation="58.8513 0 -0" nodeId="632">
+                        <TransformGroup name="R1_rightLiftingPartsOriArm" translation="0 0 0.34528" rotation="-92.9649 0 -0" nodeId="633" />
+                        <TransformGroup name="R1_blades_107" translation="0.001652 -0.248995 0.872988" rotation="-58.8513 0 0" nodeId="634" />
+                        <TransformGroup name="R1_bolt_decals_108" translation="-0.129982 -0.162331 0.623349" rotation="-58.8513 0 0" nodeId="635" />
+                      </TransformGroup>
+                      <TransformGroup name="R1_liftingArmFrameHydraulic" translation="0 0.2171 0.0759" rotation="45.291 0 -0" nodeId="636">
+                        <TransformGroup name="R1_liftingArmFrameHydraulicPunch" translation="0 0 0.417623" nodeId="637" />
+                        <TransformGroup name="R1_liftingArmFrameHydraulicJoint" nodeId="638" />
+                      </TransformGroup>
+                      <Shape name="mk2CollisionSkidR1" shapeId="46" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="639" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_grabbingWheelMounting" translation="0 -0.673709 0.595004" nodeId="640">
+                      <TransformGroup name="R1_grabbingWheel" translation="0 -0.292249 -0.452753" nodeId="641">
+                        <TransformGroup name="R1_rotationElements" translation="-0.002869 0.001551 -0.000419" nodeId="642" />
+                      </TransformGroup>
+                      <TransformGroup name="R1_grabbingWheelHydraulicsRef" translation="0 -0.105155 -0.499458" rotation="75.1601 0 -0" nodeId="643" />
+                      <TransformGroup name="R1_wheelMountingBoneJoint" translation="2.47766 -0.220062 -0.456912" nodeId="644" />
+                      <TransformGroup name="R1_bolt_decals_117" translation="0 0.108207 -0.473279" nodeId="645" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_grabbingWheelHydraulics" translation="0 -0.220988 -0.052266" rotation="75.1601 0 -0" nodeId="646">
+                      <TransformGroup name="R1_grabbingWheelHydraulicsPunch" translation="0 0 0.577126" nodeId="647" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_shakeRotatingPart" translation="-0.000484 -0.329196 0.448594" nodeId="648">
+                      <TransformGroup name="R1_leftLiftingPartsRef" translation="0.000484 -0.008928 0.00795" rotation="-32.8185 0 0" nodeId="649" />
+                      <TransformGroup name="R1_rightLiftingPartsRef" translation="0.000484 0.009 -0.008" rotation="-34.1136 0 0" nodeId="650" />
+                    </TransformGroup>
+                    <TransformGroup name="R1_liftingArmFrameHydraulicRef" translation="0 -0.149609 0.447904" rotation="45.291 0 -0" nodeId="651" />
+                    <TransformGroup name="R1_liftingPartsRefFrame" translation="0 -0.331509 -0.197396" rotation="28.6476 0 -0" nodeId="652" />
+                    <TransformGroup name="R1_liftingUnitHydraulicsRef" translation="0 0.34362 0.122109" rotation="24.4797 0 -0" nodeId="653" />
+                    <TransformGroup name="R1_bolt_decals_126" nodeId="654" />
+                    <TransformGroup name="R1_sticker_decals_127" nodeId="655" />
+                    <TransformGroup name="R1_colPart_128" translation="0 -0.892324 0.138904" nodeId="656" />
+                    <TransformGroup name="R1_liftingUnitBoneJoint" translation="0 0.445709 -0.138182" nodeId="657" />
+                  </TransformGroup>
+                  <TransformGroup name="R1_liftingUnitHydraulics" translation="0 1.4583 -1.54051" rotation="-11.4285 0 0" nodeId="658">
+                    <TransformGroup name="R1_liftingUnitHydraulicsPunch" translation="0 0 1.55454" nodeId="659" />
+                    <TransformGroup name="R1_sticker_decals_132" translation="3e-06 -0.001079 0.459497" nodeId="660" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="R1_rotationNodes" nodeId="661">
+                  <TransformGroup name="R1_rotationNode01" translation="0.005239 0.270909 -0.50406" nodeId="662" />
+                  <TransformGroup name="R1_rotationNode02" translation="0.005239 0.267894 -0.676798" nodeId="663" />
+                  <TransformGroup name="R1_rotationNode03" translation="0.005239 0.264879 -0.849537" nodeId="664" />
+                  <TransformGroup name="R1_rotationNode04" translation="0.005239 0.261863 -1.02227" nodeId="665" />
+                  <TransformGroup name="R1_rotationNode05" translation="0.005239 0.258848 -1.19501" nodeId="666" />
+                  <TransformGroup name="R1_rotationNode06" translation="0.005239 0.255833 -1.36775" nodeId="667" />
+                  <TransformGroup name="R1_rotationNode07" translation="-0.008416 0.217521 -1.51272" nodeId="668" />
+                  <TransformGroup name="R1_rotationNode08" translation="-1.30949 0.347267 -1.62928" nodeId="669" />
+                  <TransformGroup name="R1_rotationNode09" translation="-1.30949 0.507697 -1.62699" nodeId="670" />
+                  <TransformGroup name="R1_rotationNode12" translation="1.30972 0.347267 -1.62928" nodeId="671" />
+                  <TransformGroup name="R1_rotationNode13" translation="1.30972 0.507697 -1.62699" nodeId="672" />
+                  <TransformGroup name="R1_rotationNode14" translation="1.3065 0.516959 -1.25688" nodeId="673" />
+                  <TransformGroup name="R1_rotationNode15" translation="1.3065 0.672114 -1.25688" nodeId="674" />
+                  <TransformGroup name="R1_rotationNode16" translation="0.064671 0.698351 -1.1347" nodeId="675" />
+                </TransformGroup>
+                <TransformGroup name="R1_workArea" nodeId="676">
+                  <TransformGroup name="R1_workAreaStart" translation="2 0 1.26874" nodeId="677" />
+                  <TransformGroup name="R1_workAreaWidth" translation="-2 0 1.26874" nodeId="678" />
+                  <TransformGroup name="R1_workAreaHeight" translation="2 0 -0.494267" nodeId="679" />
+                </TransformGroup>
+                <TransformGroup name="R1_ai" nodeId="680">
+                  <TransformGroup name="R1_areaMarker" nodeId="681">
+                    <TransformGroup name="R1_areaMarkerLeft" translation="2 0 1.26874" nodeId="682" />
+                    <TransformGroup name="R1_areaMarkerRight" translation="-2 0 1.26874" nodeId="683" />
+                    <TransformGroup name="R1_areaMarkerBack" translation="0 0 -0.494267" nodeId="684" />
+                  </TransformGroup>
+                  <TransformGroup name="R1_sizeMarker" nodeId="685">
+                    <TransformGroup name="R1_sizeMarkerLeft" translation="2 0 3" nodeId="686" />
+                    <TransformGroup name="R1_sizeMarkerRight" translation="-2 0 3" nodeId="687" />
+                    <TransformGroup name="R1_sizeMarkerBack" translation="0 0 -1.6" nodeId="688" />
+                  </TransformGroup>
+                  <TransformGroup name="R1_aiCollisionNode" translation="0 0 2.76866" nodeId="689" />
+                </TransformGroup>
+                <TransformGroup name="R1_effects_162" nodeId="690">
+                  <Shape name="R1_soilEmitter" translation="0 -0.016692 -0.003677" rotation="1.1335 0 -0" shapeId="47" clipDistance="100" nodeId="691" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+                  <Shape name="R1_morphMesh" translation="0 -0.083724 -0.34376" rotation="-9.67992 0 0" shapeId="48" clipDistance="300" nodeId="692" castsShadows="false" receiveShadows="false" materialIds="18" />
+                </TransformGroup>
+                <TransformGroup name="R1_connectionHoses" nodeId="693">
+                  <TransformGroup name="R1_hydraulicIn01" translation="-2.04622 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="694" />
+                  <TransformGroup name="R1_hydraulicOut01" translation="-1.925 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="695" />
+                  <TransformGroup name="R1_hydraulicIn02" translation="-1.79756 1.46043 -1.87081" rotation="-51.0016 167.264 -15.2305" nodeId="696" />
+                </TransformGroup>
+                <TransformGroup name="R1_lights_169" nodeId="697">
+                  <TransformGroup name="R1_workingLightSquare_02_01" translation="-1.66298 1.35622 -1.46829" rotation="-66.0443 -83.93 66.6479" nodeId="698" />
+                  <TransformGroup name="R1_workingLightSquare_02_02" translation="1.66266 1.35632 -1.46722" rotation="-48.2717 82.5603 -47.3078" nodeId="699" />
+                  <TransformGroup name="R1_workingLightSquare_02_03" translation="-1.09963 1.37408 -1.30729" rotation="-8.76225 23.5154 -3.17811" nodeId="700" />
+                  <TransformGroup name="R1_workingLightSquare_02_04" translation="-1.38824 1.40772 -1.06746" rotation="-9.32799 39.5477 -6.97201" nodeId="701" />
+                  <TransformGroup name="R1_workingLightSquare_02_05" translation="1.09995 1.37429 -1.30577" rotation="-6.02014 -22.8692 3.07022" nodeId="702" />
+                  <TransformGroup name="R1_workingLightSquare_02_06" translation="1.38821 1.4075 -1.06712" rotation="-7.21954 -39.7411 5.35337" nodeId="703" />
+                </TransformGroup>
+                <TransformGroup name="R1_visuals" nodeId="704">
+                  <TransformGroup name="R1_ropa_decals_177" nodeId="705" />
+                  <TransformGroup name="R1_bolt_decals_178" translation="0 0.836357 -1.15642" nodeId="706" />
+                </TransformGroup>
+                <TransformGroup name="R1_rootJoint" translation="0 1.86842 -1.50024" nodeId="707" />
+              </TransformGroup>
+              <TransformGroup name="R1_skinnedMeshes" nodeId="708">
+                <TransformGroup name="R1_hoses" nodeId="709" />
+              </TransformGroup>
+              <TransformGroup name="R1_collisions" nodeId="710">
+                <TransformGroup name="R1_colPart01" translation="0 1.03045 -0.03961" rotation="21.5098 0 -0" nodeId="711" />
+              </TransformGroup>
+              <Shape name="mk2CollisionRearR1" shapeId="49" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="712" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+            </TransformGroup>
+            <TransformGroup name="R2_rrXL9_main_component1" translation="1.11 -1.6 0.39" rotation="6.05979e-06 5.88343e-06 -3.62988e-07" nodeId="713">
+              <TransformGroup name="R2_rrXL9_vis" nodeId="714">
+                <TransformGroup name="R2_attacherJoints" nodeId="715">
+                  <TransformGroup name="R2_attacherJoint" translation="-0.0007 0.863289 -1.6622" rotation="91.307 -74.5135 -91.3889" nodeId="716">
+                    <TransformGroup name="R2_bottomArmLeftRef" translation="0 0 -0.41061" nodeId="717" />
+                    <TransformGroup name="R2_bottomArmRightRef" translation="0 0 0.41061" nodeId="718" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="R2_hydraulics" nodeId="719">
+                  <TransformGroup name="R2_liftingUnit" translation="0 1.42271 -0.138904" nodeId="720">
+                    <TransformGroup name="R2_defoliatorArm1" translation="0 -0.362263 0.265011" rotation="-51.9248 0 0" nodeId="721">
+                      <TransformGroup name="R2_defoliator" translation="0 -0.554701 0.170358" rotation="51.9248 0 -0" nodeId="722">
+                        <TransformGroup name="R2_cutters" rotation="0 180 0" nodeId="723">
+                          <TransformGroup name="R2_cutter12" translation="-1.77099 -0.417258 -0.212064" nodeId="724">
+                            <TransformGroup name="R2_cutter12SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="725">
+                              <TransformGroup name="R2_cutter12OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="726" />
+                              <TransformGroup name="R2_bolt_decals_15" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="727" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_cutter12CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="728">
+                              <TransformGroup name="R2_cutter12OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="729" />
+                              <TransformGroup name="R2_bolt_decals_18" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="730" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_bolt_decals_19" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="731" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter34" translation="-0.870985 -0.417258 -0.212064" nodeId="732">
+                            <TransformGroup name="R2_cutter34SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="733">
+                              <TransformGroup name="R2_cutter34OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="734" />
+                              <TransformGroup name="R2_bolt_decals_23" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="735" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_cutter34CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="736">
+                              <TransformGroup name="R2_cutter34OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="737" />
+                              <TransformGroup name="R2_bolt_decals_26" translation="0.276423 -0.142589 0.037426" rotation="0 180 0" nodeId="738" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_bolt_decals_27" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="739" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter56" translation="0.029015 -0.417258 -0.212064" nodeId="740">
+                            <TransformGroup name="R2_cutter56SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="741">
+                              <TransformGroup name="R2_cutter56OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="742" />
+                              <TransformGroup name="R2_bolt_decals_31" translation="0.247674 -0.02671 -0.016061" rotation="0 180 0" nodeId="743" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_cutter56CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="744">
+                              <TransformGroup name="R2_cutter56OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="745" />
+                              <TransformGroup name="R2_bolt_decals_34" translation="0.276643 -0.142589 0.037426" rotation="0 180 0" nodeId="746" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_bolt_decals13" translation="0.179432 -0.038486 0.08209" rotation="0 180 0" nodeId="747" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter78" translation="0.928568 -0.417258 -0.212064" nodeId="748">
+                            <TransformGroup name="R2_cutter78SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="749">
+                              <TransformGroup name="R2_cutter78OrientationArm1" translation="0.140098 0.120754 -0.007437" nodeId="750" />
+                              <TransformGroup name="R2_bolt_decals_39" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="751" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_cutter78CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="752">
+                              <TransformGroup name="R2_cutter78OrientationArm2" translation="-0.041068 0.117749 0.025703" nodeId="753" />
+                              <TransformGroup name="R2_bolt_decals_42" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="754" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_bolt_decals_43" translation="0.179433 -0.038486 0.08209" rotation="0 180 0" nodeId="755" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter09" translation="1.82857 -0.417258 -0.212064" nodeId="756">
+                            <TransformGroup name="R2_cutter09SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="757">
+                              <TransformGroup name="R2_cutter09OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="758" />
+                              <TransformGroup name="R2_bolt_decals_47" translation="0.022676 -0.02671 -0.016061" rotation="0 180 0" nodeId="759" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_cutter09CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="760">
+                              <TransformGroup name="R2_cutter09OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="761" />
+                              <TransformGroup name="R2_bolt_decals_50" translation="0.051645 -0.142589 0.037426" rotation="0 180 0" nodeId="762" />
+                            </TransformGroup>
+                            <TransformGroup name="R2_bolt_decals_51" translation="-0.045566 -0.038486 0.08209" rotation="0 180 0" nodeId="763" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter12RefRot" translation="-1.77099 -0.316901 0.16961" nodeId="764">
+                            <TransformGroup name="R2_cutter12Ref" translation="0 0.07 0" nodeId="765" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter34RefRot" translation="-0.870985 -0.316901 0.16961" nodeId="766">
+                            <TransformGroup name="R2_cutter34Ref" translation="0 0.07 0" nodeId="767" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter56RefRot" translation="0.029015 -0.316901 0.16961" nodeId="768">
+                            <TransformGroup name="R2_cutter56Ref" translation="0 0.07 0" nodeId="769" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter78RefRot" translation="0.928568 -0.316901 0.16961" nodeId="770">
+                            <TransformGroup name="R2_cutter78Ref" translation="0 0.07 0" nodeId="771" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_cutter09RefRot" translation="1.82857 -0.316901 0.16961" nodeId="772">
+                            <TransformGroup name="R2_cutter09Ref" translation="0 0.07 0" nodeId="773" />
+                          </TransformGroup>
+                        </TransformGroup>
+                        <TransformGroup name="R2_rowDetectorArm1" translation="0 0.13153 0.967873" nodeId="774">
+                          <TransformGroup name="R2_rowDetectorArm2" translation="0 -0.415 0.2868" nodeId="775">
+                            <TransformGroup name="R2_rowDetectors" translation="0 0.0496 0.4472" nodeId="776">
+                              <TransformGroup name="R2_bolt_decals_65" translation="0 0.0655 0.0913" nodeId="777" />
+                              <TransformGroup name="R2_colPart_66" translation="0.004363 0.181417 -0.061044" nodeId="778" />
+                            </TransformGroup>
+                          </TransformGroup>
+                          <TransformGroup name="R2_rowDetectorArm3" translation="0 -0.2858 0.2724" nodeId="779" />
+                          <TransformGroup name="R2_referencePoint" translation="0 -0.072686 0.065747" rotation="156.709 0 -0" nodeId="780" />
+                        </TransformGroup>
+                        <TransformGroup name="R2_rowDetectorLiftingArm1" translation="0 0.21023 0.818873" rotation="-5.02408 0 0" nodeId="781">
+                          <TransformGroup name="R2_rowDetectorLiftingArm1OriArm" translation="0 -3.1e-05 0.215023" rotation="94.8398 0 -0" nodeId="782" />
+                          <TransformGroup name="R2_rowDetectionHydraulicsRef" translation="0 0.082753 0.147455" rotation="52.3344 0 -0" nodeId="783" />
+                        </TransformGroup>
+                        <TransformGroup name="R2_rowDetectionHydraulics" translation="0 0.30573 0.490573" rotation="0.014521 0 -0" nodeId="784">
+                          <TransformGroup name="R2_rowDetectionHydraulicsPunch" translation="0 -8.1e-05 0.4679" nodeId="785" />
+                          <TransformGroup name="R2_bolt_decals_74" translation="-0.175489 0.02984 -0.039306" rotation="-0.014521 0 0" nodeId="786" />
+                        </TransformGroup>
+                        <TransformGroup name="R2_defoliatorRotator" translation="0 -0.177861 0.701613" nodeId="787" />
+                        <TransformGroup name="R2_rowDetectorLiftingArm1RefFrame" translation="0 0.210184 0.818875" rotation="-68.3919 0 0" nodeId="788" />
+                        <TransformGroup name="R2_effects_77" translation="0 -0.85247 -0.667827" nodeId="789">
+                          <TransformGroup name="R2_chaffEmitter" translation="0 0.328271 1.11974" rotation="-5.41488 0 0" nodeId="790" />
+                        </TransformGroup>
+                        <TransformGroup name="R2_lights_79" translation="0 -0.85247 -5.40491" nodeId="791">
+                          <TransformGroup name="R2_defaultLights" translation="0 0 6.83361" nodeId="792" />
+                          <TransformGroup name="R2_turnLights" nodeId="793">
+                            <TransformGroup name="R2_turnLeft" nodeId="794" />
+                            <TransformGroup name="R2_turnRight" nodeId="795" />
+                          </TransformGroup>
+                          <TransformGroup name="R2_frontLight04_left" translation="2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="796" />
+                          <TransformGroup name="R2_frontLight04_right" translation="-2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="797" />
+                        </TransformGroup>
+                        <TransformGroup name="R2_sticker_decals_91" translation="0 -0.007802 0.597776" nodeId="798" />
+                        <TransformGroup name="R2_bolt_decals_92" translation="0 -0.173688 0.453619" nodeId="799" />
+                        <TransformGroup name="R2_ropa_decals_93" translation="-0.11618 0.019068 0.951261" nodeId="800" />
+                        <TransformGroup name="R2_colPart_94" translation="0 -0.026193 0.597052" nodeId="801" />
+                        <TransformGroup name="R2_defoliatorJoint" translation="0 0.682256 0.603242" nodeId="802" />
+                        <Shape name="mk2CollisionTopperR2" shapeId="50" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="803" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="R2_defoliatorArm2" translation="0 0.015476 0.223694" rotation="21.029 0 -0" nodeId="804">
+                      <TransformGroup name="R2_bolt_decals_97" translation="0 0.034197 0.158583" rotation="-21.029 0 0" nodeId="805" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_defoliatorArm2Hydraulics" translation="0 -0.227737 0.424093" nodeId="806">
+                      <TransformGroup name="R2_exteriorMesh15" translation="0 0.021839 0.096765" nodeId="807" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_liftingArmFrame" translation="0 -0.069909 0.078204" nodeId="808">
+                      <TransformGroup name="R2_leftLiftingParts" translation="0 -0.2616 -0.2756" rotation="59.4345 0 -0" nodeId="809">
+                        <TransformGroup name="R2_leftLiftingPartsOriArm" translation="0 0 0.360259" rotation="-92.2529 0 -0" nodeId="810" />
+                        <TransformGroup name="R2_blades_103" translation="0.001652 -0.243611 0.890473" rotation="-59.4345 0 0" nodeId="811" />
+                        <TransformGroup name="R2_bolt_decals_104" translation="8.2e-05 -0.159708 0.642464" rotation="-59.4345 0 0" nodeId="812" />
+                      </TransformGroup>
+                      <TransformGroup name="R2_rightLiftingParts" translation="0 -0.2763 -0.271" rotation="58.8513 0 -0" nodeId="813">
+                        <TransformGroup name="R2_rightLiftingPartsOriArm" translation="0 0 0.34528" rotation="-92.9649 0 -0" nodeId="814" />
+                        <TransformGroup name="R2_blades_107" translation="0.001652 -0.248995 0.872988" rotation="-58.8513 0 0" nodeId="815" />
+                        <TransformGroup name="R2_bolt_decals_108" translation="-0.129982 -0.162331 0.623349" rotation="-58.8513 0 0" nodeId="816" />
+                      </TransformGroup>
+                      <TransformGroup name="R2_liftingArmFrameHydraulic" translation="0 0.2171 0.0759" rotation="45.291 0 -0" nodeId="817">
+                        <TransformGroup name="R2_liftingArmFrameHydraulicPunch" translation="0 0 0.417623" nodeId="818" />
+                        <TransformGroup name="R2_liftingArmFrameHydraulicJoint" nodeId="819" />
+                      </TransformGroup>
+                      <Shape name="mk2CollisionSkidR2" shapeId="51" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="820" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_grabbingWheelMounting" translation="0 -0.673709 0.595004" nodeId="821">
+                      <TransformGroup name="R2_grabbingWheel" translation="0 -0.292249 -0.452753" nodeId="822">
+                        <TransformGroup name="R2_rotationElements" translation="-0.002869 0.001551 -0.000419" nodeId="823" />
+                      </TransformGroup>
+                      <TransformGroup name="R2_grabbingWheelHydraulicsRef" translation="0 -0.105155 -0.499458" rotation="75.1601 0 -0" nodeId="824" />
+                      <TransformGroup name="R2_wheelMountingBoneJoint" translation="2.47766 -0.220062 -0.456912" nodeId="825" />
+                      <TransformGroup name="R2_bolt_decals_117" translation="0 0.108207 -0.473279" nodeId="826" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_grabbingWheelHydraulics" translation="0 -0.220988 -0.052266" rotation="75.1601 0 -0" nodeId="827">
+                      <TransformGroup name="R2_grabbingWheelHydraulicsPunch" translation="0 0 0.577126" nodeId="828" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_shakeRotatingPart" translation="-0.000484 -0.329196 0.448594" nodeId="829">
+                      <TransformGroup name="R2_leftLiftingPartsRef" translation="0.000484 -0.008928 0.00795" rotation="-32.8185 0 0" nodeId="830" />
+                      <TransformGroup name="R2_rightLiftingPartsRef" translation="0.000484 0.009 -0.008" rotation="-34.1136 0 0" nodeId="831" />
+                    </TransformGroup>
+                    <TransformGroup name="R2_liftingArmFrameHydraulicRef" translation="0 -0.149609 0.447904" rotation="45.291 0 -0" nodeId="832" />
+                    <TransformGroup name="R2_liftingPartsRefFrame" translation="0 -0.331509 -0.197396" rotation="28.6476 0 -0" nodeId="833" />
+                    <TransformGroup name="R2_liftingUnitHydraulicsRef" translation="0 0.34362 0.122109" rotation="24.4797 0 -0" nodeId="834" />
+                    <TransformGroup name="R2_bolt_decals_126" nodeId="835" />
+                    <TransformGroup name="R2_sticker_decals_127" nodeId="836" />
+                    <TransformGroup name="R2_colPart_128" translation="0 -0.892324 0.138904" nodeId="837" />
+                    <TransformGroup name="R2_liftingUnitBoneJoint" translation="0 0.445709 -0.138182" nodeId="838" />
+                  </TransformGroup>
+                  <TransformGroup name="R2_liftingUnitHydraulics" translation="0 1.4583 -1.54051" rotation="-11.4285 0 0" nodeId="839">
+                    <TransformGroup name="R2_liftingUnitHydraulicsPunch" translation="0 0 1.55454" nodeId="840" />
+                    <TransformGroup name="R2_sticker_decals_132" translation="3e-06 -0.001079 0.459497" nodeId="841" />
+                  </TransformGroup>
+                </TransformGroup>
+                <TransformGroup name="R2_rotationNodes" nodeId="842">
+                  <TransformGroup name="R2_rotationNode01" translation="0.005239 0.270909 -0.50406" nodeId="843" />
+                  <TransformGroup name="R2_rotationNode02" translation="0.005239 0.267894 -0.676798" nodeId="844" />
+                  <TransformGroup name="R2_rotationNode03" translation="0.005239 0.264879 -0.849537" nodeId="845" />
+                  <TransformGroup name="R2_rotationNode04" translation="0.005239 0.261863 -1.02227" nodeId="846" />
+                  <TransformGroup name="R2_rotationNode05" translation="0.005239 0.258848 -1.19501" nodeId="847" />
+                  <TransformGroup name="R2_rotationNode06" translation="0.005239 0.255833 -1.36775" nodeId="848" />
+                  <TransformGroup name="R2_rotationNode07" translation="-0.008416 0.217521 -1.51272" nodeId="849" />
+                  <TransformGroup name="R2_rotationNode08" translation="-1.30949 0.347267 -1.62928" nodeId="850" />
+                  <TransformGroup name="R2_rotationNode09" translation="-1.30949 0.507697 -1.62699" nodeId="851" />
+                  <TransformGroup name="R2_rotationNode12" translation="1.30972 0.347267 -1.62928" nodeId="852" />
+                  <TransformGroup name="R2_rotationNode13" translation="1.30972 0.507697 -1.62699" nodeId="853" />
+                  <TransformGroup name="R2_rotationNode14" translation="1.3065 0.516959 -1.25688" nodeId="854" />
+                  <TransformGroup name="R2_rotationNode15" translation="1.3065 0.672114 -1.25688" nodeId="855" />
+                  <TransformGroup name="R2_rotationNode16" translation="0.064671 0.698351 -1.1347" nodeId="856" />
+                </TransformGroup>
+                <TransformGroup name="R2_workArea" nodeId="857">
+                  <TransformGroup name="R2_workAreaStart" translation="2 0 1.26874" nodeId="858" />
+                  <TransformGroup name="R2_workAreaWidth" translation="-2 0 1.26874" nodeId="859" />
+                  <TransformGroup name="R2_workAreaHeight" translation="2 0 -0.494267" nodeId="860" />
+                </TransformGroup>
+                <TransformGroup name="R2_ai" nodeId="861">
+                  <TransformGroup name="R2_areaMarker" nodeId="862">
+                    <TransformGroup name="R2_areaMarkerLeft" translation="2 0 1.26874" nodeId="863" />
+                    <TransformGroup name="R2_areaMarkerRight" translation="-2 0 1.26874" nodeId="864" />
+                    <TransformGroup name="R2_areaMarkerBack" translation="0 0 -0.494267" nodeId="865" />
+                  </TransformGroup>
+                  <TransformGroup name="R2_sizeMarker" nodeId="866">
+                    <TransformGroup name="R2_sizeMarkerLeft" translation="2 0 3" nodeId="867" />
+                    <TransformGroup name="R2_sizeMarkerRight" translation="-2 0 3" nodeId="868" />
+                    <TransformGroup name="R2_sizeMarkerBack" translation="0 0 -1.6" nodeId="869" />
+                  </TransformGroup>
+                  <TransformGroup name="R2_aiCollisionNode" translation="0 0 2.76866" nodeId="870" />
+                </TransformGroup>
+                <TransformGroup name="R2_effects_162" nodeId="871">
+                  <TransformGroup name="R2_soilEmitter" translation="0 -0.016692 -0.003677" rotation="1.1335 0 -0" nodeId="872" />
+                  <TransformGroup name="R2_morphMesh" translation="0 -0.083724 -0.34376" rotation="-9.67992 0 0" nodeId="873" />
+                </TransformGroup>
+                <TransformGroup name="R2_connectionHoses" nodeId="874">
+                  <TransformGroup name="R2_hydraulicIn01" translation="-2.04622 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="875" />
+                  <TransformGroup name="R2_hydraulicOut01" translation="-1.925 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="876" />
+                  <TransformGroup name="R2_hydraulicIn02" translation="-1.79756 1.46043 -1.87081" rotation="-51.0016 167.264 -15.2305" nodeId="877" />
+                </TransformGroup>
+                <TransformGroup name="R2_lights_169" nodeId="878">
+                  <TransformGroup name="R2_workingLightSquare_02_01" translation="-1.66298 1.35622 -1.46829" rotation="-66.0443 -83.93 66.6479" nodeId="879" />
+                  <TransformGroup name="R2_workingLightSquare_02_02" translation="1.66266 1.35632 -1.46722" rotation="-48.2717 82.5603 -47.3078" nodeId="880" />
+                  <TransformGroup name="R2_workingLightSquare_02_03" translation="-1.09963 1.37408 -1.30729" rotation="-8.76225 23.5154 -3.17811" nodeId="881" />
+                  <TransformGroup name="R2_workingLightSquare_02_04" translation="-1.38824 1.40772 -1.06746" rotation="-9.32799 39.5477 -6.97201" nodeId="882" />
+                  <TransformGroup name="R2_workingLightSquare_02_05" translation="1.09995 1.37429 -1.30577" rotation="-6.02014 -22.8692 3.07022" nodeId="883" />
+                  <TransformGroup name="R2_workingLightSquare_02_06" translation="1.38821 1.4075 -1.06712" rotation="-7.21954 -39.7411 5.35337" nodeId="884" />
+                </TransformGroup>
+                <TransformGroup name="R2_visuals" nodeId="885">
+                  <TransformGroup name="R2_ropa_decals_177" nodeId="886" />
+                  <TransformGroup name="R2_bolt_decals_178" translation="0 0.836357 -1.15642" nodeId="887" />
+                </TransformGroup>
+                <TransformGroup name="R2_rootJoint" translation="0 1.86842 -1.50024" nodeId="888" />
+              </TransformGroup>
+              <TransformGroup name="R2_skinnedMeshes" nodeId="889">
+                <TransformGroup name="R2_hoses" nodeId="890" />
+              </TransformGroup>
+              <TransformGroup name="R2_collisions" nodeId="891">
+                <TransformGroup name="R2_colPart01" translation="0 1.03045 -0.03961" rotation="21.5098 0 -0" nodeId="892" />
+              </TransformGroup>
+              <Shape name="mk2CollisionRearR2" shapeId="52" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="893" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+            </TransformGroup>
+            <TransformGroup name="mk2WorkStartR" translation="3.20256 -1.50944 1.67148" nodeId="894" />
+            <TransformGroup name="mk2WorkWidthR" translation="0.503796 -1.58988 1.65713" nodeId="895" />
+            <TransformGroup name="mk2WorkHeightR" translation="3.21179 -1.5047 -0.0914931" nodeId="896" />
+            <TransformGroup name="mk2GroundR" translation="1.85982 -1.54625 0.395592" nodeId="897" />
+            <TransformGroup name="mk2SugarcaneCutterEffectLeftR" translation="2.52925 -1.52884 1.40316" nodeId="898" />
+            <TransformGroup name="mk2SugarcaneCutterEffectRightR" translation="1.17987 -1.56906 1.39599" nodeId="899" />
+            <TransformGroup name="mk2SugarcanePrepareEffectLeftR" translation="2.53064 -1.52813 1.13817" rotation="89.2517 -0.096861 0.078347" nodeId="900" />
+            <TransformGroup name="mk2SugarcanePrepareEffectRightR" translation="1.18126 -1.56835 1.13099" rotation="89.2517 -0.096861 0.078347" nodeId="901" />
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="C_rrXL9_main_component1" nodeId="902">
+        <TransformGroup name="C_rrXL9_vis" nodeId="903">
+          <TransformGroup name="C_attacherJoints" nodeId="904">
+            <TransformGroup name="C_attacherJoint" translation="-0.0007 0.863289 -1.6622" rotation="91.307 -74.5135 -91.3889" nodeId="905">
+              <TransformGroup name="C_bottomArmLeftRef" translation="0 0 -0.41061" nodeId="906" />
+              <TransformGroup name="C_bottomArmRightRef" translation="0 0 0.41061" nodeId="907" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="C_hydraulics" nodeId="908">
+            <TransformGroup name="C_liftingUnit" translation="0 1.42271 -0.138904" nodeId="909">
+              <TransformGroup name="C_defoliatorArm1" translation="0 -0.362263 0.265011" rotation="-51.9248 0 0" nodeId="910">
+                <TransformGroup name="C_defoliator" translation="0 -0.554701 0.170358" rotation="51.9248 0 -0" nodeId="911">
+                  <TransformGroup name="C_cutters" rotation="0 180 0" nodeId="912">
+                    <TransformGroup name="C_cutter12" translation="-1.77099 -0.417258 -0.212064" nodeId="913">
+                      <TransformGroup name="C_cutter12SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="914">
+                        <TransformGroup name="C_cutter12OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="915" />
+                        <TransformGroup name="C_bolt_decals_15" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="916" />
+                      </TransformGroup>
+                      <TransformGroup name="C_cutter12CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="917">
+                        <TransformGroup name="C_cutter12OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="918" />
+                        <TransformGroup name="C_bolt_decals_18" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="919" />
+                      </TransformGroup>
+                      <TransformGroup name="C_bolt_decals_19" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="920" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter34" translation="-0.870985 -0.417258 -0.212064" nodeId="921">
+                      <TransformGroup name="C_cutter34SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="922">
+                        <TransformGroup name="C_cutter34OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="923" />
+                        <TransformGroup name="C_bolt_decals_23" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="924" />
+                      </TransformGroup>
+                      <TransformGroup name="C_cutter34CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="925">
+                        <TransformGroup name="C_cutter34OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="926" />
+                        <TransformGroup name="C_bolt_decals_26" translation="0.276423 -0.142589 0.037426" rotation="0 180 0" nodeId="927" />
+                      </TransformGroup>
+                      <TransformGroup name="C_bolt_decals_27" translation="0.179434 -0.038486 0.08209" rotation="0 180 0" nodeId="928" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter56" translation="0.029015 -0.417258 -0.212064" nodeId="929">
+                      <TransformGroup name="C_cutter56SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="930">
+                        <TransformGroup name="C_cutter56OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="931" />
+                        <TransformGroup name="C_bolt_decals_31" translation="0.247674 -0.02671 -0.016061" rotation="0 180 0" nodeId="932" />
+                      </TransformGroup>
+                      <TransformGroup name="C_cutter56CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="933">
+                        <TransformGroup name="C_cutter56OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="934" />
+                        <TransformGroup name="C_bolt_decals_34" translation="0.276643 -0.142589 0.037426" rotation="0 180 0" nodeId="935" />
+                      </TransformGroup>
+                      <TransformGroup name="C_bolt_decals13" translation="0.179432 -0.038486 0.08209" rotation="0 180 0" nodeId="936" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter78" translation="0.928568 -0.417258 -0.212064" nodeId="937">
+                      <TransformGroup name="C_cutter78SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="938">
+                        <TransformGroup name="C_cutter78OrientationArm1" translation="0.140098 0.120754 -0.007437" nodeId="939" />
+                        <TransformGroup name="C_bolt_decals_39" translation="0.247676 -0.02671 -0.016061" rotation="0 180 0" nodeId="940" />
+                      </TransformGroup>
+                      <TransformGroup name="C_cutter78CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="941">
+                        <TransformGroup name="C_cutter78OrientationArm2" translation="-0.041068 0.117749 0.025703" nodeId="942" />
+                        <TransformGroup name="C_bolt_decals_42" translation="0.276645 -0.142589 0.037426" rotation="0 180 0" nodeId="943" />
+                      </TransformGroup>
+                      <TransformGroup name="C_bolt_decals_43" translation="0.179433 -0.038486 0.08209" rotation="0 180 0" nodeId="944" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter09" translation="1.82857 -0.417258 -0.212064" nodeId="945">
+                      <TransformGroup name="C_cutter09SensorArm" translation="-0.091149 -0.139902 0.294984" nodeId="946">
+                        <TransformGroup name="C_cutter09OrientationArm1" translation="0.07014 0.119658 0.008317" nodeId="947" />
+                        <TransformGroup name="C_bolt_decals_47" translation="0.022676 -0.02671 -0.016061" rotation="0 180 0" nodeId="948" />
+                      </TransformGroup>
+                      <TransformGroup name="C_cutter09CutterArm" translation="0.020059 -0.137994 0.277597" nodeId="949">
+                        <TransformGroup name="C_cutter09OrientationArm2" translation="0.02889 0.118846 0.00995" nodeId="950" />
+                        <TransformGroup name="C_bolt_decals_50" translation="0.051645 -0.142589 0.037426" rotation="0 180 0" nodeId="951" />
+                      </TransformGroup>
+                      <TransformGroup name="C_bolt_decals_51" translation="-0.045566 -0.038486 0.08209" rotation="0 180 0" nodeId="952" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter12RefRot" translation="-1.77099 -0.316901 0.16961" nodeId="953">
+                      <TransformGroup name="C_cutter12Ref" translation="0 0.07 0" nodeId="954" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter34RefRot" translation="-0.870985 -0.316901 0.16961" nodeId="955">
+                      <TransformGroup name="C_cutter34Ref" translation="0 0.07 0" nodeId="956" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter56RefRot" translation="0.029015 -0.316901 0.16961" nodeId="957">
+                      <TransformGroup name="C_cutter56Ref" translation="0 0.07 0" nodeId="958" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter78RefRot" translation="0.928568 -0.316901 0.16961" nodeId="959">
+                      <TransformGroup name="C_cutter78Ref" translation="0 0.07 0" nodeId="960" />
+                    </TransformGroup>
+                    <TransformGroup name="C_cutter09RefRot" translation="1.82857 -0.316901 0.16961" nodeId="961">
+                      <TransformGroup name="C_cutter09Ref" translation="0 0.07 0" nodeId="962" />
+                    </TransformGroup>
+                  </TransformGroup>
+                  <TransformGroup name="C_rowDetectorArm1" translation="0 0.13153 0.967873" nodeId="963">
+                    <TransformGroup name="C_rowDetectorArm2" translation="0 -0.415 0.2868" nodeId="964">
+                      <TransformGroup name="C_rowDetectors" translation="0 0.0496 0.4472" nodeId="965">
+                        <TransformGroup name="C_bolt_decals_65" translation="0 0.0655 0.0913" nodeId="966" />
+                        <TransformGroup name="C_colPart_66" translation="0.004363 0.181417 -0.061044" nodeId="967" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="C_rowDetectorArm3" translation="0 -0.2858 0.2724" nodeId="968" />
+                    <TransformGroup name="C_referencePoint" translation="0 -0.072686 0.065747" rotation="156.709 0 -0" nodeId="969" />
+                  </TransformGroup>
+                  <TransformGroup name="C_rowDetectorLiftingArm1" translation="0 0.21023 0.818873" rotation="-5.02408 0 0" nodeId="970">
+                    <TransformGroup name="C_rowDetectorLiftingArm1OriArm" translation="0 -3.1e-05 0.215023" rotation="94.8398 0 -0" nodeId="971" />
+                    <TransformGroup name="C_rowDetectionHydraulicsRef" translation="0 0.082753 0.147455" rotation="52.3344 0 -0" nodeId="972" />
+                  </TransformGroup>
+                  <TransformGroup name="C_rowDetectionHydraulics" translation="0 0.30573 0.490573" rotation="0.014521 0 -0" nodeId="973">
+                    <TransformGroup name="C_rowDetectionHydraulicsPunch" translation="0 -8.1e-05 0.4679" nodeId="974" />
+                    <TransformGroup name="C_bolt_decals_74" translation="-0.175489 0.02984 -0.039306" rotation="-0.014521 0 0" nodeId="975" />
+                  </TransformGroup>
+                  <TransformGroup name="C_defoliatorRotator" translation="0 -0.177861 0.701613" nodeId="976" />
+                  <TransformGroup name="C_rowDetectorLiftingArm1RefFrame" translation="0 0.210184 0.818875" rotation="-68.3919 0 0" nodeId="977" />
+                  <TransformGroup name="C_effects_77" translation="0 -0.85247 -0.667827" nodeId="978">
+                    <Shape name="C_chaffEmitter" translation="0 0.328271 1.11974" rotation="-5.41488 0 0" shapeId="53" clipDistance="100" nodeId="979" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+                  </TransformGroup>
+                  <TransformGroup name="C_lights_79" translation="0 -0.85247 -5.40491" nodeId="980">
+                    <TransformGroup name="C_defaultLights" translation="0 0 6.83361" nodeId="981">
+                      <Light name="C_frontLightLow" translation="0 1.258452 -0.340982" rotation="165 0 -180" visibility="false" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="20" coneAngle="80" dropOff="3" clipDistance="75" nodeId="1105" />
+                      <Light name="C_frontLightHigh" translation="-2.038321 1.236882 -0.361721" rotation="166.42804 1.645502 -173.936508" visibility="false" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="90" dropOff="2" clipDistance="75" nodeId="1106">
+                        <Light name="C_frontLightHigh2" translation="-4.047006 -0.445342 0.01209" rotation="0 0.467278 0" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="90" dropOff="2" clipDistance="75" nodeId="1107" />
+                      </Light>
+                    </TransformGroup>
+                    <TransformGroup name="C_turnLights" nodeId="982">
+                      <TransformGroup name="C_turnLeft" nodeId="983">
+                        <Light name="C_turnLightLeftFront" translation="2.152707 1.205325 6.467549" rotation="0 185 0" visibility="false" type="spot" color="0.31 0.14 0" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3" clipDistance="75" nodeId="1108" />
+                      </TransformGroup>
+                      <TransformGroup name="C_turnRight" nodeId="984">
+                        <Light name="C_turnLightRightFront" translation="-2.151059 1.224846 6.471056" rotation="0 175 0" visibility="false" type="spot" color="0.31 0.14 0" emitDiffuse="true" emitSpecular="true" range="4" coneAngle="140" dropOff="3" clipDistance="75" nodeId="1109" />
+                      </TransformGroup>
+                    </TransformGroup>
+                    <TransformGroup name="C_frontLight04_left" translation="2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="985" />
+                    <TransformGroup name="C_frontLight04_right" translation="-2.0352 1.10762 6.39649" rotation="-6.00001 0 0" nodeId="986" />
+                  </TransformGroup>
+                  <TransformGroup name="C_sticker_decals_91" translation="0 -0.007802 0.597776" nodeId="987" />
+                  <TransformGroup name="C_bolt_decals_92" translation="0 -0.173688 0.453619" nodeId="988" />
+                  <TransformGroup name="C_ropa_decals_93" translation="-0.11618 0.019068 0.951261" nodeId="989" />
+                  <TransformGroup name="C_colPart_94" translation="0 -0.026193 0.597052" nodeId="990" />
+                  <TransformGroup name="C_defoliatorJoint" translation="0 0.682256 0.603242" nodeId="991" />
+                  <Shape name="mk2CollisionTopperC" shapeId="54" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="992" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+                </TransformGroup>
+              </TransformGroup>
+              <TransformGroup name="C_defoliatorArm2" translation="0 0.015476 0.223694" rotation="21.029 0 -0" nodeId="993">
+                <TransformGroup name="C_bolt_decals_97" translation="0 0.034197 0.158583" rotation="-21.029 0 0" nodeId="994" />
+              </TransformGroup>
+              <TransformGroup name="C_defoliatorArm2Hydraulics" translation="0 -0.227737 0.424093" nodeId="995">
+                <TransformGroup name="C_exteriorMesh15" translation="0 0.021839 0.096765" nodeId="996" />
+              </TransformGroup>
+              <TransformGroup name="C_liftingArmFrame" translation="0 -0.069909 0.078204" nodeId="997">
+                <TransformGroup name="C_leftLiftingParts" translation="0 -0.2616 -0.2756" rotation="59.4345 0 -0" nodeId="998">
+                  <TransformGroup name="C_leftLiftingPartsOriArm" translation="0 0 0.360259" rotation="-92.2529 0 -0" nodeId="999" />
+                  <TransformGroup name="C_blades_103" translation="0.001652 -0.243611 0.890473" rotation="-59.4345 0 0" nodeId="1000" />
+                  <TransformGroup name="C_bolt_decals_104" translation="8.2e-05 -0.159708 0.642464" rotation="-59.4345 0 0" nodeId="1001" />
+                </TransformGroup>
+                <TransformGroup name="C_rightLiftingParts" translation="0 -0.2763 -0.271" rotation="58.8513 0 -0" nodeId="1002">
+                  <TransformGroup name="C_rightLiftingPartsOriArm" translation="0 0 0.34528" rotation="-92.9649 0 -0" nodeId="1003" />
+                  <TransformGroup name="C_blades_107" translation="0.001652 -0.248995 0.872988" rotation="-58.8513 0 0" nodeId="1004" />
+                  <TransformGroup name="C_bolt_decals_108" translation="-0.129982 -0.162331 0.623349" rotation="-58.8513 0 0" nodeId="1005" />
+                </TransformGroup>
+                <TransformGroup name="C_liftingArmFrameHydraulic" translation="0 0.2171 0.0759" rotation="45.291 0 -0" nodeId="1006">
+                  <TransformGroup name="C_liftingArmFrameHydraulicPunch" translation="0 0 0.417623" nodeId="1007" />
+                  <TransformGroup name="C_liftingArmFrameHydraulicJoint" nodeId="1008" />
+                </TransformGroup>
+                <Shape name="mk2CollisionSkidC" shapeId="55" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" density="0.001" clipDistance="300" nodeId="1009" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="14" />
+              </TransformGroup>
+              <TransformGroup name="C_grabbingWheelMounting" translation="0 -0.673709 0.595004" nodeId="1010">
+                <TransformGroup name="C_grabbingWheel" translation="0 -0.292249 -0.452753" nodeId="1011">
+                  <TransformGroup name="C_rotationElements" translation="-0.002869 0.001551 -0.000419" nodeId="1012" />
+                </TransformGroup>
+                <TransformGroup name="C_grabbingWheelHydraulicsRef" translation="0 -0.105155 -0.499458" rotation="75.1601 0 -0" nodeId="1013" />
+                <TransformGroup name="C_wheelMountingBoneJoint" translation="2.47766 -0.220062 -0.456912" nodeId="1014" />
+                <TransformGroup name="C_bolt_decals_117" translation="0 0.108207 -0.473279" nodeId="1015" />
+              </TransformGroup>
+              <TransformGroup name="C_grabbingWheelHydraulics" translation="0 -0.220988 -0.052266" rotation="75.1601 0 -0" nodeId="1016">
+                <TransformGroup name="C_grabbingWheelHydraulicsPunch" translation="0 0 0.577126" nodeId="1017" />
+              </TransformGroup>
+              <TransformGroup name="C_shakeRotatingPart" translation="-0.000484 -0.329196 0.448594" nodeId="1018">
+                <TransformGroup name="C_leftLiftingPartsRef" translation="0.000484 -0.008928 0.00795" rotation="-32.8185 0 0" nodeId="1019" />
+                <TransformGroup name="C_rightLiftingPartsRef" translation="0.000484 0.009 -0.008" rotation="-34.1136 0 0" nodeId="1020" />
+              </TransformGroup>
+              <TransformGroup name="C_liftingArmFrameHydraulicRef" translation="0 -0.149609 0.447904" rotation="45.291 0 -0" nodeId="1021" />
+              <TransformGroup name="C_liftingPartsRefFrame" translation="0 -0.331509 -0.197396" rotation="28.6476 0 -0" nodeId="1022" />
+              <TransformGroup name="C_liftingUnitHydraulicsRef" translation="0 0.34362 0.122109" rotation="24.4797 0 -0" nodeId="1023" />
+              <TransformGroup name="C_bolt_decals_126" nodeId="1024" />
+              <TransformGroup name="C_sticker_decals_127" nodeId="1025" />
+              <TransformGroup name="C_colPart_128" translation="0 -0.892324 0.138904" nodeId="1026" />
+              <TransformGroup name="C_liftingUnitBoneJoint" translation="0 0.445709 -0.138182" nodeId="1027" />
+            </TransformGroup>
+            <TransformGroup name="C_liftingUnitHydraulics" translation="0 1.4583 -1.54051" rotation="-11.4285 0 0" nodeId="1028">
+              <TransformGroup name="C_liftingUnitHydraulicsPunch" translation="0 0 1.55454" nodeId="1029" />
+              <TransformGroup name="C_sticker_decals_132" translation="3e-06 -0.001079 0.459497" nodeId="1030" />
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="C_rotationNodes" nodeId="1031">
+            <TransformGroup name="C_rotationNode01" translation="0.005239 0.270909 -0.50406" nodeId="1032" />
+            <TransformGroup name="C_rotationNode02" translation="0.005239 0.267894 -0.676798" nodeId="1033" />
+            <TransformGroup name="C_rotationNode03" translation="0.005239 0.264879 -0.849537" nodeId="1034" />
+            <TransformGroup name="C_rotationNode04" translation="0.005239 0.261863 -1.02227" nodeId="1035" />
+            <TransformGroup name="C_rotationNode05" translation="0.005239 0.258848 -1.19501" nodeId="1036" />
+            <TransformGroup name="C_rotationNode06" translation="0.005239 0.255833 -1.36775" nodeId="1037" />
+            <TransformGroup name="C_rotationNode07" translation="-0.008416 0.217521 -1.51272" nodeId="1038" />
+            <TransformGroup name="C_rotationNode08" translation="-1.30949 0.347267 -1.62928" nodeId="1039" />
+            <TransformGroup name="C_rotationNode09" translation="-1.30949 0.507697 -1.62699" nodeId="1040" />
+            <TransformGroup name="C_rotationNode12" translation="1.30972 0.347267 -1.62928" nodeId="1041" />
+            <TransformGroup name="C_rotationNode13" translation="1.30972 0.507697 -1.62699" nodeId="1042" />
+            <TransformGroup name="C_rotationNode14" translation="1.3065 0.516959 -1.25688" nodeId="1043" />
+            <TransformGroup name="C_rotationNode15" translation="1.3065 0.672114 -1.25688" nodeId="1044" />
+            <TransformGroup name="C_rotationNode16" translation="0.064671 0.698351 -1.1347" nodeId="1045" />
+          </TransformGroup>
+          <TransformGroup name="C_workArea" nodeId="1046">
+            <TransformGroup name="C_workAreaStart" translation="2 0 1.26874" nodeId="1047" />
+            <TransformGroup name="C_workAreaWidth" translation="-2 0 1.26874" nodeId="1048" />
+            <TransformGroup name="C_workAreaHeight" translation="2 0 -0.494267" nodeId="1049" />
+          </TransformGroup>
+          <TransformGroup name="C_ai" nodeId="1050">
+            <TransformGroup name="C_areaMarker" nodeId="1051">
+              <TransformGroup name="C_areaMarkerLeft" translation="2 0 1.26874" nodeId="1052" />
+              <TransformGroup name="C_areaMarkerRight" translation="-2 0 1.26874" nodeId="1053" />
+              <TransformGroup name="C_areaMarkerBack" translation="0 0 -0.494267" nodeId="1054" />
+            </TransformGroup>
+            <TransformGroup name="C_sizeMarker" nodeId="1055">
+              <TransformGroup name="C_sizeMarkerLeft" translation="2 0 3" nodeId="1056" />
+              <TransformGroup name="C_sizeMarkerRight" translation="-2 0 3" nodeId="1057" />
+              <TransformGroup name="C_sizeMarkerBack" translation="0 0 -1.6" nodeId="1058" />
+            </TransformGroup>
+            <TransformGroup name="C_aiCollisionNode" translation="0 0 2.76866" nodeId="1059" />
+          </TransformGroup>
+          <TransformGroup name="C_effects_162" nodeId="1060">
+            <Shape name="C_soilEmitter" translation="0 -0.016692 -0.003677" rotation="1.1335 0 -0" shapeId="56" clipDistance="100" nodeId="1061" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="17" />
+            <Shape name="C_morphMesh" translation="0 -0.083724 -0.34376" rotation="-9.67992 0 0" shapeId="57" clipDistance="300" nodeId="1062" castsShadows="false" receiveShadows="false" materialIds="18" />
+          </TransformGroup>
+          <TransformGroup name="C_connectionHoses" nodeId="1063">
+            <TransformGroup name="C_hydraulicIn01" translation="-2.04622 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="1064" />
+            <TransformGroup name="C_hydraulicOut01" translation="-1.925 1.46043 -1.87081" rotation="-49.2918 180 3.50624e-13" nodeId="1065" />
+            <TransformGroup name="C_hydraulicIn02" translation="-1.79756 1.46043 -1.87081" rotation="-51.0016 167.264 -15.2305" nodeId="1066" />
+          </TransformGroup>
+          <TransformGroup name="C_lights_169" nodeId="1067">
+            <TransformGroup name="C_workingLightSquare_02_01" translation="-1.66298 1.35622 -1.46829" rotation="-66.0443 -83.93 66.6479" nodeId="1068" />
+            <TransformGroup name="C_workingLightSquare_02_02" translation="1.66266 1.35632 -1.46722" rotation="-48.2717 82.5603 -47.3078" nodeId="1069" />
+            <TransformGroup name="C_workingLightSquare_02_03" translation="-1.09963 1.37408 -1.30729" rotation="-8.76225 23.5154 -3.17811" nodeId="1070" />
+            <TransformGroup name="C_workingLightSquare_02_04" translation="-1.38824 1.40772 -1.06746" rotation="-9.32799 39.5477 -6.97201" nodeId="1071" />
+            <TransformGroup name="C_workingLightSquare_02_05" translation="1.09995 1.37429 -1.30577" rotation="-6.02014 -22.8692 3.07022" nodeId="1072" />
+            <TransformGroup name="C_workingLightSquare_02_06" translation="1.38821 1.4075 -1.06712" rotation="-7.21954 -39.7411 5.35337" nodeId="1073" />
+          </TransformGroup>
+          <TransformGroup name="C_visuals" nodeId="1074">
+            <TransformGroup name="C_ropa_decals_177" nodeId="1075" />
+            <TransformGroup name="C_bolt_decals_178" translation="0 0.836357 -1.15642" nodeId="1076" />
+          </TransformGroup>
+          <TransformGroup name="C_rootJoint" translation="0 1.86842 -1.50024" nodeId="1077" />
+        </TransformGroup>
+        <TransformGroup name="C_skinnedMeshes" nodeId="1078">
+          <TransformGroup name="C_hoses" nodeId="1079" />
+        </TransformGroup>
+        <TransformGroup name="C_collisions" nodeId="1080">
+          <TransformGroup name="C_colPart01" translation="0 1.03045 -0.03961" rotation="21.5098 0 -0" nodeId="1081" />
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="mk2RamAimL" translation="-0.350261 1.25528 -0.56092" rotation="-29.50998665 -79.31247037 -3.180554681e-15" nodeId="1082">
+        <Shape name="gmBarrelL" translation="-0 0 0.31" rotation="90 0 0" shapeId="58" clipDistance="300" nodeId="1083" castsShadows="true" receiveShadows="true" materialIds="2" />
+        <TransformGroup name="mk2RamRodStretchL" translation="0 0 0.5" nodeId="1084">
+          <Shape name="gmRod_L" translation="-0 0 0.498945" rotation="90 0 0" shapeId="59" clipDistance="300" nodeId="1085" castsShadows="true" receiveShadows="true" materialIds="1" />
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="mk2RamAimR" translation="0.298161 1.40302 -0.539498" rotation="-23.63104879 80.60685589 -7.951386704e-15" nodeId="1086">
+        <Shape name="gmBarrelR" translation="-0 0 0.31" rotation="90 0 0" shapeId="60" clipDistance="300" nodeId="1087" castsShadows="true" receiveShadows="true" materialIds="2" />
+        <TransformGroup name="mk2RamRodStretchR" translation="0 0 0.5" nodeId="1088">
+          <Shape name="gmRod_R" translation="-0 0 0.486802" rotation="90 0 0" shapeId="61" clipDistance="300" nodeId="1089" castsShadows="true" receiveShadows="true" materialIds="1" />
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="mk2WorkStartC" translation="2.055 0 1.26874" nodeId="1090" />
+      <TransformGroup name="mk2WorkWidthC" translation="-1.995 0 1.26874" nodeId="1091" />
+      <TransformGroup name="mk2WorkHeightC" translation="2.055 0 -0.494267" nodeId="1092" />
+      <TransformGroup name="mk2GroundC" translation="0.03 0 0" nodeId="1093" />
+      <TransformGroup name="mk2SugarcaneCutterEffectLeftC" translation="1.0425 0 1.004" nodeId="1094" />
+      <TransformGroup name="mk2SugarcaneCutterEffectRightC" translation="-0.9825 0 1.004" nodeId="1095" />
+      <TransformGroup name="mk2SugarcanePrepareEffectLeftC" translation="1.0425 0 0.739" rotation="89.2517 -0.096861 0.078347" nodeId="1096" />
+      <TransformGroup name="mk2SugarcanePrepareEffectRightC" translation="-0.9825 0 0.739" rotation="89.2517 -0.096861 0.078347" nodeId="1097" />
+      <TransformGroup name="mk2AreaLeft" translation="4.755 0 1.26874" nodeId="1098" />
+      <TransformGroup name="mk2AreaRight" translation="-4.695 0 1.26874" nodeId="1099" />
+      <TransformGroup name="mk2AreaBack" translation="0.03 0 -0.494267" nodeId="1100" />
+      <TransformGroup name="mk2SizeLeft" translation="5.065 0 2.905" nodeId="1101" />
+      <TransformGroup name="mk2SizeRight" translation="-5.065 0 2.905" nodeId="1102" />
+      <TransformGroup name="mk2SizeBack" translation="0 0 -1.977" nodeId="1103" />
+      <TransformGroup name="mk2AICollision" nodeId="1104" />
+    </Shape>
+  </Scene>
+</i3D>

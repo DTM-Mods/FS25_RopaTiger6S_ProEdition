@@ -6,7 +6,7 @@
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/icons/FS25_RopaTiger6S_ProEdition.png" alt="Ropa Tiger 6S Pro Edition icon" width="128">
 </p>
 
-<h1 align="center">Ropa Tiger 6S Pro Edition</h1>
+<h1 align="center">Ropa Tiger S PRX</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Farming%20Simulator-25-2E6B4F" alt="Farming Simulator 25">
@@ -43,6 +43,20 @@ ProEdition copies of the base-game **Ropa Tiger 6S** self-propelled beet harvest
 
 Works in multiplayer; every player needs the mod. The unloading and bunker belts stop for every player when unloading ends (fixes a base-game issue where they kept running on servers).
 
+### RRXL9 MK2 — 1.3.0.0
+
+**RRXL9 MK2** is a separate shop item in the same beet-harvester header category as the regular Ropa header. It costs **$139,000**, works **9.45 m** wide at **15 kph**, and folds its wings for transport. It keeps the regular Pro Edition header's ten crops and paint options. The original tractor, header and trailer remain available.
+
+The MK2 has completed source/shop integration and native checks. Actual purchase, attachment, harvesting, AI, save/reload and multiplayer still need in-game validation. Use the updated build and reload the mod/game for the new shop entry to appear.
+
+Wing crop effects feed inward to the centre; the centre feeds back into the harvester. Version 1.3.1.0 also fixes the folding hydraulic cylinders. In-game confirmation remains pending.
+
+### Next ZIP name and existing saves
+
+The current source build, **1.3.1.0**, uses **`FS25_Ropa_Tiger6S_PRX.zip`**. Replace the old `FS25_RopaTiger6S_ProEdition.zip` with it and enable the renamed mod when loading an existing save. FS25 may show an old-mod-missing notice on the first load; the renamed mod must be selected for compatibility to run.
+
+The compatibility loader redirects previously bought Tiger tractors, regular headers and header trailers to their same vehicle XMLs in the renamed mod. It keeps their saved IDs, configurations, positions, ownership, contents and attachments. Regular headers stay regular headers. The next normal game save records the new vehicle paths. If both mod names are enabled, existing vehicles stay with the old mod until that mod is removed. Verified with offline game-loader tests; **in-game migration remains untested**.
+
 <!-- dtm-screenshots -->
 
 <p align="center">
@@ -60,6 +74,8 @@ Works in multiplayer; every player needs the mod. The unloading and bunker belts
 </p>
 
 Download `FS25_RopaTiger6S_ProEdition.zip` from the [latest release](https://github.com/DTM-Mods/FS25_RopaTiger6S_ProEdition/releases/latest) and put it, without unzipping or renaming it, in `Documents/My Games/FarmingSimulator2025/mods`.
+
+That is the currently released filename; the unreleased 1.2.2.0 build uses the new filename described above.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/license.jpg" alt="License" width="100%">

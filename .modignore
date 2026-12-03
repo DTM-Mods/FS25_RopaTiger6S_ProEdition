@@ -1,5 +1,17 @@
 # Files that stay in the repository but never go into the mod zip (see DTM-Mods/.github ci/README.md)
 
+# MK2 source models, reproducible build tools and previews are not runtime assets.
+HANDOFF.md
+source/**
+previews/**
+RRXL9 MK2/*.blend*
+RRXL9 MK2/*.json
+RRXL9 MK2/*.py
+RRXL9 MK2/rrXL9.xml
+RRXL9 MK2/rrXL9.i3d
+RRXL9 MK2/rrXL9.i3d.shapes
+RRXL9 MK2/rrXL9_MK2_motion.xml
+
 # unused: nothing in the mod references these
 tiger6DecalsInterior_normal.dds
 tiger6DecalsInterior_vmask.dds

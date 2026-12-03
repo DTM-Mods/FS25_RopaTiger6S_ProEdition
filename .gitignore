@@ -25,3 +25,12 @@ desktop.ini
 
 debug.log
 *.mp4
+
+# MK2 work files: build stages, copied game source, renders and inspection dumps (local only)
+/source/
+/previews/mk2_build_v1/
+/previews/mk2_*_mockup_v1/
+/previews/mk2_shop_v1/
+/RRXL9 MK2/inspect_*.py
+/RRXL9 MK2/*_inspection.json
+/RRXL9 MK2/saved_header_*.json

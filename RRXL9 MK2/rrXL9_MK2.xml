@@ -1,0 +1,1904 @@
+<?xml version='1.0' encoding='utf-8'?>
+<vehicle type="ropaHeaderPro">
+  <storeData>
+    <name>RRXL9 MK2</name>
+    <specs>
+      <workingWidth>9.45</workingWidth>
+      <combination xmlFilename="tiger6S.xml" />
+    </specs>
+    <functions>
+      <function>$l10n_function_cutter</function>
+    </functions>
+    <image>RRXL9 MK2/store_rrXL9_MK2.dds</image>
+    <price>139000</price>
+    <lifetime>600</lifetime>
+    <rotation>0</rotation>
+    <brand>ROPA</brand>
+    <category>beetHarvesterCutters</category>
+    <shopTranslationOffset>0 -0.207 0</shopTranslationOffset>
+    <shopRotationOffset>1.043 0 0</shopRotationOffset>
+  </storeData>
+  <base>
+    <typeDesc>$l10n_typeDesc_cutter</typeDesc>
+    <schemaOverlay attacherJointPosition="0 0" name="CUTTER" />
+    <mapHotspot type="CUTTER" />
+    <filename>RRXL9 MK2/rrXL9_MK2.i3d</filename>
+    <size width="10.7" length="5.0" height="5.6" lengthOffset=".47" />
+    <components>
+      <component centerOfMass="0 0.65 -0.7" mass="6200" solverIterationCount="10" />
+    </components>
+    <speedLimit value="15" />
+  </base>
+  <connectionHoses>
+    <hose inputAttacherJointIndices="1" type="hydraulicIn" node="C_hydraulicIn01" length="1.5" diameter="0.05" straighteningFactor="0.5" adapterType="NONE" />
+    <hose inputAttacherJointIndices="1" type="hydraulicOut" node="C_hydraulicOut01" length="1.5" diameter="0.05" straighteningFactor="0.5" adapterType="NONE" />
+    <hose inputAttacherJointIndices="1" type="hydraulicIn" node="C_hydraulicIn02" length="1.5" diameter="0.05" straighteningFactor="4.5" />
+  </connectionHoses>
+  <powerConsumer ptoRpm="540" neededMaxPtoPower="350" />
+  <lights>
+    <sharedLight linkNode="C_frontLight04_left" filename="$data/shared/assets/lights/lizard/frontLight04_left.xml" />
+    <sharedLight linkNode="C_frontLight04_right" filename="$data/shared/assets/lights/lizard/frontLight04_right.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_01" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_02" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_03" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_04" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_05" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <sharedLight linkNode="C_workingLightSquare_02_06" lightTypes="2" filename="$data/shared/assets/lights/lizard/workingLight09.xml" />
+    <realLights>
+      <low>
+        <light node="C_frontLightLow" lightTypes="0" />
+      </low>
+      <high>
+        <light node="C_frontLightHigh" lightTypes="0" />
+        <turnLightLeft node="C_turnLightLeftFront" />
+        <turnLightRight node="C_turnLightRightFront" />
+      </high>
+    </realLights>
+  </lights>
+  <baseColorConfigurations title="Main Color Theme" useDefaultColors="true" price="0" defaultColorMaterialTemplateName="calibratedPaint">
+    <baseColorConfiguration name="Stock" materialTemplateName="ROPA_YELLOW" isDefault="true" />
+    <baseColorConfiguration materialTemplateName="ROPA_BLUE" />
+    <baseColorConfiguration materialTemplateName="ROPA_GRAY" />
+    <baseColorConfiguration materialTemplateName="ROPA_GRAY1" />
+    <baseColorConfiguration materialTemplateName="ROPA_DARKGRAY" />
+    <baseColorConfiguration materialTemplateName="ROPA_BLACK1" />
+    <baseColorConfiguration materialTemplateName="ROPA_BLACK2" />
+  </baseColorConfigurations>
+  <designColorConfigurations title="Color Group #1" useDefaultColors="true" price="0" defaultColorMaterialTemplateName="calibratedPaint">
+    <designColorConfiguration name="Stock" materialTemplateName="ROPA_BLACK1" isDefault="true" />
+    <designColorConfiguration materialTemplateName="ROPA_YELLOW" />
+    <designColorConfiguration materialTemplateName="ROPA_BLUE" />
+    <designColorConfiguration materialTemplateName="ROPA_GRAY" />
+    <designColorConfiguration materialTemplateName="ROPA_GRAY1" />
+    <designColorConfiguration materialTemplateName="ROPA_DARKGRAY" />
+    <designColorConfiguration materialTemplateName="ROPA_BLACK2" />
+  </designColorConfigurations>
+  <proPaint>
+    <paint colorScale="0.012 0.012 0.012" configName="designColor" colorOnly="true" skipFirst="true" />
+    <paint colorScale="0.0316 0.0356 0.0461" configName="designColor" colorOnly="true" skipFirst="true" />
+    <paint colorScale="1.11 0.616 0" configName="baseColor" colorOnly="true" skipFirst="true" />
+    <paint colorScale="0.9914 0.687 0" configName="baseColor" colorOnly="true" skipFirst="true" />
+  </proPaint>
+  <foliageBending>
+    <bendingNode minX="-5.08" maxX="5.08" minZ="-1.9" maxZ="1.0" yOffset="0.65" />
+    <bendingNode minX="-2.2" maxX="2.2" minZ="1.14" maxZ="2" yOffset="-0.77" node="C_liftingUnit" />
+    <bendingNode minX="-0.4" maxX="0.4" minZ="0.2" maxZ="1.25" yOffset="-0.3" node="C_rowDetectorArm1" />
+  </foliageBending>
+  <wearable wearDuration="480" workMultiplier="5" fieldMultiplier="2" />
+  <washable dirtDuration="90" washDuration="1" workMultiplier="6" fieldMultiplier="2" />
+  <foldable>
+    <foldingConfigurations>
+      <foldingConfiguration>
+        <foldingParts turnOnFoldMinLimit="0" turnOnFoldMaxLimit="0" turnOnFoldDirection="-1" detachingMinLimit="0" detachingMaxLimit="0.01" loweringMinLimit="0" loweringMaxLimit="0">
+          <foldingPart animationName="folding" speedScale="1" />
+        </foldingParts>
+      </foldingConfiguration>
+    </foldingConfigurations>
+  </foldable>
+  <animations>
+    <animation name="folding">
+      <part node="C_rowDetectorArm2" startTime="0" endTime="1" startRot="0 0 0" endRot="-15 0 0" />
+      <part node="C_rowDetectorArm2" startTime="1" endTime="2" startRot="-15 0 0" endRot="5 0 0" />
+      <part node="C_rowDetectorArm1" startTime="0" endTime="2" startRot="0 0 0" endRot="-148 0 0" />
+      <part node="mk2FoldJointL" startTime="2" endTime="7" startRot="0 0 0" endRot="0 0 90" />
+      <part node="mk2FoldJointR" startTime="2" endTime="7" startRot="0 0 0" endRot="0 0 -90" />
+      <sound template="hydraulicClose01" startTime="2" endTime="7" volumeScale="1.3" pitchScale="0.9" />
+      <sound template="metalClose" startTime="6.99" direction="1" volumeScale="1" pitchScale="1" />
+      <sound template="clackVar4" startTime="2.01" direction="-1" volumeScale="1" pitchScale="1" />
+      <part componentIndex="1" startTime="2.0" endTime="2.25" startCenterOfMass="0 0.65 -0.7" endCenterOfMass="0 0.73115616 -0.682205388" />
+      <part componentIndex="1" startTime="2.25" endTime="2.5" startCenterOfMass="0 0.73115616 -0.682205388" endCenterOfMass="0 0.815203025 -0.664488224" />
+      <part componentIndex="1" startTime="2.5" endTime="2.75" startCenterOfMass="0 0.815203025 -0.664488224" endCenterOfMass="0 0.901622418 -0.64695774" />
+      <part componentIndex="1" startTime="2.75" endTime="3.0" startCenterOfMass="0 0.901622418 -0.64695774" endCenterOfMass="0 0.989881536 -0.629722016" />
+      <part componentIndex="1" startTime="3.0" endTime="3.25" startCenterOfMass="0 0.989881536 -0.629722016" endCenterOfMass="0 1.07943623 -0.612887317" />
+      <part componentIndex="1" startTime="3.25" endTime="3.5" startCenterOfMass="0 1.07943623 -0.612887317" endCenterOfMass="0 1.16973437 -0.596557434" />
+      <part componentIndex="1" startTime="3.5" endTime="3.75" startCenterOfMass="0 1.16973437 -0.596557434" endCenterOfMass="0 1.26021923 -0.580833048" />
+      <part componentIndex="1" startTime="3.75" endTime="4.0" startCenterOfMass="0 1.26021923 -0.580833048" endCenterOfMass="0 1.35033295 -0.565811102" />
+      <part componentIndex="1" startTime="4.0" endTime="4.25" startCenterOfMass="0 1.35033295 -0.565811102" endCenterOfMass="0 1.43951994 -0.551584214" />
+      <part componentIndex="1" startTime="4.25" endTime="4.5" startCenterOfMass="0 1.43951994 -0.551584214" endCenterOfMass="0 1.52723034 -0.538240096" />
+      <part componentIndex="1" startTime="4.5" endTime="4.75" startCenterOfMass="0 1.52723034 -0.538240096" endCenterOfMass="0 1.61292339 -0.525861019" />
+      <part componentIndex="1" startTime="4.75" endTime="5.0" startCenterOfMass="0 1.61292339 -0.525861019" endCenterOfMass="0 1.69607075 -0.514523305" />
+      <part componentIndex="1" startTime="5.0" endTime="5.25" startCenterOfMass="0 1.69607075 -0.514523305" endCenterOfMass="0 1.77615979 -0.504296853" />
+      <part componentIndex="1" startTime="5.25" endTime="5.5" startCenterOfMass="0 1.77615979 -0.504296853" endCenterOfMass="0 1.85269675 -0.495244715" />
+      <part componentIndex="1" startTime="5.5" endTime="5.75" startCenterOfMass="0 1.85269675 -0.495244715" endCenterOfMass="0 1.92520974 -0.487422699" />
+      <part componentIndex="1" startTime="5.75" endTime="6.0" startCenterOfMass="0 1.92520974 -0.487422699" endCenterOfMass="0 1.9932517 -0.48087903" />
+      <part componentIndex="1" startTime="6.0" endTime="6.25" startCenterOfMass="0 1.9932517 -0.48087903" endCenterOfMass="0 2.05640313 -0.475654052" />
+      <part componentIndex="1" startTime="6.25" endTime="6.5" startCenterOfMass="0 2.05640313 -0.475654052" endCenterOfMass="0 2.11427467 -0.47177998" />
+      <part componentIndex="1" startTime="6.5" endTime="6.75" startCenterOfMass="0 2.11427467 -0.47177998" endCenterOfMass="0 2.16650953 -0.469280698" />
+      <part componentIndex="1" startTime="6.75" endTime="7.0" startCenterOfMass="0 2.16650953 -0.469280698" endCenterOfMass="0 2.21278567 -0.468171614" />
+    </animation>
+    <animation name="moveSupport">
+      <part node="C_grabbingWheelMounting" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="24 0 0" requiredAnimation="folding" requiredAnimationRange="0 0" />
+      <part node="C_liftingArmFrame" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="23 0 0" />
+      <part node="L1_grabbingWheelMounting" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="24 0 0" requiredAnimation="folding" requiredAnimationRange="0 0" />
+      <part node="L1_liftingArmFrame" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="23 0 0" />
+      <part node="L2_grabbingWheelMounting" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="24 0 0" requiredAnimation="folding" requiredAnimationRange="0 0" />
+      <part node="L2_liftingArmFrame" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="23 0 0" />
+      <part node="R1_grabbingWheelMounting" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="24 0 0" requiredAnimation="folding" requiredAnimationRange="0 0" />
+      <part node="R1_liftingArmFrame" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="23 0 0" />
+      <part node="R2_grabbingWheelMounting" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="24 0 0" requiredAnimation="folding" requiredAnimationRange="0 0" />
+      <part node="R2_liftingArmFrame" startTime="0.0" endTime="1.0" startRot="0 0 0" endRot="23 0 0" />
+    </animation>
+  </animations>
+  <attachable allowFoldingWhileAttached="true" allowFoldingWhileLowered="false">
+    <inputAttacherJoints>
+      <inputAttacherJoint node="C_attacherJoint" jointType="cutter" bottomArmLeftNode="C_bottomArmLeftRef" bottomArmRightNode="C_bottomArmRightRef" useFruitCutHeight="false" upperRotationOffset="-10" rootNode="rrXL9MK2">
+        <distanceToGround lower="1.14" upper="1.5" />
+      </inputAttacherJoint>
+    </inputAttacherJoints>
+    <support animationName="moveSupport" delayedOnLoad="true" />
+  </attachable>
+  <speedRotatingParts>
+    <speedRotatingPart node="C_grabbingWheel" radius="0.421" groundReferenceNodeIndex="1" foldMinLimit="0" foldMaxLimit="0" />
+    <speedRotatingPart node="L1_grabbingWheel" radius="0.421" groundReferenceNodeIndex="2" foldMinLimit="0" foldMaxLimit="0" />
+    <speedRotatingPart node="L2_grabbingWheel" radius="0.421" groundReferenceNodeIndex="2" foldMinLimit="0" foldMaxLimit="0" />
+    <speedRotatingPart node="R1_grabbingWheel" radius="0.421" groundReferenceNodeIndex="3" foldMinLimit="0" foldMaxLimit="0" />
+    <speedRotatingPart node="R2_grabbingWheel" radius="0.421" groundReferenceNodeIndex="3" foldMinLimit="0" foldMaxLimit="0" />
+  </speedRotatingParts>
+  <cylindered>
+    <movingTools>
+      <movingTool node="C_rowDetectorArm2" playSound="true">
+        <dependentPart node="C_rowDetectors" />
+        <dependentPart node="C_rowDetectorArm3" />
+      </movingTool>
+      <movingTool node="C_rowDetectorArm1" playSound="true">
+        <dependentPart node="C_rowDetectorLiftingArm1" />
+      </movingTool>
+      <movingTool node="C_grabbingWheelMounting" playSound="true">
+        <dependentPart node="C_grabbingWheelHydraulics" />
+      </movingTool>
+      <movingTool node="C_shakeRotatingPart">
+        <dependentPart node="C_leftLiftingParts" />
+        <dependentPart node="C_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="C_liftingArmFrame">
+        <dependentPart node="C_liftingArmFrameHydraulic" />
+        <dependentPart node="C_leftLiftingParts" />
+        <dependentPart node="C_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="L1_rowDetectorArm2" playSound="true">
+        <dependentPart node="L1_rowDetectors" />
+        <dependentPart node="L1_rowDetectorArm3" />
+      </movingTool>
+      <movingTool node="L1_rowDetectorArm1" playSound="true">
+        <dependentPart node="L1_rowDetectorLiftingArm1" />
+      </movingTool>
+      <movingTool node="L1_grabbingWheelMounting" playSound="true">
+        <dependentPart node="L1_grabbingWheelHydraulics" />
+      </movingTool>
+      <movingTool node="L1_shakeRotatingPart">
+        <dependentPart node="L1_leftLiftingParts" />
+        <dependentPart node="L1_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="L1_liftingArmFrame">
+        <dependentPart node="L1_liftingArmFrameHydraulic" />
+        <dependentPart node="L1_leftLiftingParts" />
+        <dependentPart node="L1_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="L2_rowDetectorArm2" playSound="true">
+        <dependentPart node="L2_rowDetectors" />
+        <dependentPart node="L2_rowDetectorArm3" />
+      </movingTool>
+      <movingTool node="L2_rowDetectorArm1" playSound="true">
+        <dependentPart node="L2_rowDetectorLiftingArm1" />
+      </movingTool>
+      <movingTool node="L2_grabbingWheelMounting" playSound="true">
+        <dependentPart node="L2_grabbingWheelHydraulics" />
+      </movingTool>
+      <movingTool node="L2_shakeRotatingPart">
+        <dependentPart node="L2_leftLiftingParts" />
+        <dependentPart node="L2_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="L2_liftingArmFrame">
+        <dependentPart node="L2_liftingArmFrameHydraulic" />
+        <dependentPart node="L2_leftLiftingParts" />
+        <dependentPart node="L2_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="R1_rowDetectorArm2" playSound="true">
+        <dependentPart node="R1_rowDetectors" />
+        <dependentPart node="R1_rowDetectorArm3" />
+      </movingTool>
+      <movingTool node="R1_rowDetectorArm1" playSound="true">
+        <dependentPart node="R1_rowDetectorLiftingArm1" />
+      </movingTool>
+      <movingTool node="R1_grabbingWheelMounting" playSound="true">
+        <dependentPart node="R1_grabbingWheelHydraulics" />
+      </movingTool>
+      <movingTool node="R1_shakeRotatingPart">
+        <dependentPart node="R1_leftLiftingParts" />
+        <dependentPart node="R1_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="R1_liftingArmFrame">
+        <dependentPart node="R1_liftingArmFrameHydraulic" />
+        <dependentPart node="R1_leftLiftingParts" />
+        <dependentPart node="R1_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="R2_rowDetectorArm2" playSound="true">
+        <dependentPart node="R2_rowDetectors" />
+        <dependentPart node="R2_rowDetectorArm3" />
+      </movingTool>
+      <movingTool node="R2_rowDetectorArm1" playSound="true">
+        <dependentPart node="R2_rowDetectorLiftingArm1" />
+      </movingTool>
+      <movingTool node="R2_grabbingWheelMounting" playSound="true">
+        <dependentPart node="R2_grabbingWheelHydraulics" />
+      </movingTool>
+      <movingTool node="R2_shakeRotatingPart">
+        <dependentPart node="R2_leftLiftingParts" />
+        <dependentPart node="R2_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="R2_liftingArmFrame">
+        <dependentPart node="R2_liftingArmFrameHydraulic" />
+        <dependentPart node="R2_leftLiftingParts" />
+        <dependentPart node="R2_rightLiftingParts" />
+      </movingTool>
+      <movingTool node="mk2FoldJointL" playSound="true">
+        <dependentPart node="mk2RamAimL" />
+      </movingTool>
+      <movingTool node="mk2FoldJointR" playSound="true">
+        <dependentPart node="mk2RamAimR" />
+      </movingTool>
+    </movingTools>
+    <movingParts>
+      <movingPart node="C_liftingArmFrameHydraulic" referencePoint="C_liftingArmFrameHydraulicRef" referenceFrame="C_liftingArmFrameHydraulicRef">
+        <translatingPart node="C_liftingArmFrameHydraulicPunch" />
+      </movingPart>
+      <movingPart node="C_rowDetectors" referenceFrame="C_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_rowDetectorArm3" referenceFrame="C_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_rowDetectorLiftingArm1" referencePoint="C_referencePoint" localReferencePoint="C_rowDetectorLiftingArm1OriArm" referenceFrame="C_rowDetectorLiftingArm1RefFrame">
+        <dependentPart node="C_rowDetectorLiftingArm1OriArm" />
+        <dependentPart node="C_rowDetectionHydraulics" />
+      </movingPart>
+      <movingPart node="C_rowDetectorLiftingArm1OriArm" referencePoint="C_referencePoint" referenceFrame="C_referencePoint" />
+      <movingPart node="C_rowDetectionHydraulics" referencePoint="C_rowDetectionHydraulicsRef" referenceFrame="C_rowDetectionHydraulicsRef">
+        <translatingPart node="C_rowDetectionHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="C_cutter12" referencePoint="C_cutter12Ref" referenceFrame="C_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="C_cutter12SensorArm" />
+        <dependentPart node="C_cutter12OrientationArm1" />
+        <dependentPart node="C_cutter12CutterArm" />
+        <dependentPart node="C_cutter12OrientationArm2" />
+      </movingPart>
+      <movingPart node="C_cutter12SensorArm" referenceFrame="C_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter12OrientationArm1" referenceFrame="C_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter12CutterArm" referenceFrame="C_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter12OrientationArm2" referenceFrame="C_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter34" referencePoint="C_cutter34Ref" referenceFrame="C_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="C_cutter34SensorArm" />
+        <dependentPart node="C_cutter34OrientationArm1" />
+        <dependentPart node="C_cutter34CutterArm" />
+        <dependentPart node="C_cutter34OrientationArm2" />
+      </movingPart>
+      <movingPart node="C_cutter34SensorArm" referenceFrame="C_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter34OrientationArm1" referenceFrame="C_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter34CutterArm" referenceFrame="C_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter34OrientationArm2" referenceFrame="C_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter56" referencePoint="C_cutter56Ref" referenceFrame="C_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="C_cutter56SensorArm" />
+        <dependentPart node="C_cutter56OrientationArm1" />
+        <dependentPart node="C_cutter56CutterArm" />
+        <dependentPart node="C_cutter56OrientationArm2" />
+      </movingPart>
+      <movingPart node="C_cutter56SensorArm" referenceFrame="C_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter56OrientationArm1" referenceFrame="C_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter56CutterArm" referenceFrame="C_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter56OrientationArm2" referenceFrame="C_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter78" referencePoint="C_cutter78Ref" referenceFrame="C_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="C_cutter78SensorArm" />
+        <dependentPart node="C_cutter78OrientationArm1" />
+        <dependentPart node="C_cutter78CutterArm" />
+        <dependentPart node="C_cutter78OrientationArm2" />
+      </movingPart>
+      <movingPart node="C_cutter78SensorArm" referenceFrame="C_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter78OrientationArm1" referenceFrame="C_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter78CutterArm" referenceFrame="C_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter78OrientationArm2" referenceFrame="C_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter09" referencePoint="C_cutter09Ref" referenceFrame="C_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="C_cutter09SensorArm" />
+        <dependentPart node="C_cutter09OrientationArm1" />
+        <dependentPart node="C_cutter09CutterArm" />
+        <dependentPart node="C_cutter09OrientationArm2" />
+      </movingPart>
+      <movingPart node="C_cutter09SensorArm" referenceFrame="C_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter09OrientationArm1" referenceFrame="C_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_cutter09CutterArm" referenceFrame="C_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="C_cutter09OrientationArm2" referenceFrame="C_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="C_leftLiftingParts" referencePoint="C_leftLiftingPartsRef" localReferencePoint="C_leftLiftingPartsOriArm" referenceFrame="C_liftingPartsRefFrame">
+        <dependentPart node="C_leftLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="C_leftLiftingPartsOriArm" referencePoint="C_leftLiftingPartsRef" referenceFrame="C_liftingPartsRefFrame" />
+      <movingPart node="C_rightLiftingParts" referencePoint="C_rightLiftingPartsRef" localReferencePoint="C_rightLiftingPartsOriArm" referenceFrame="C_liftingPartsRefFrame">
+        <dependentPart node="C_rightLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="C_rightLiftingPartsOriArm" referencePoint="C_rightLiftingPartsRef" referenceFrame="C_liftingPartsRefFrame" />
+      <movingPart node="C_grabbingWheelHydraulics" referencePoint="C_grabbingWheelHydraulicsRef" referenceFrame="C_grabbingWheelHydraulicsRef">
+        <translatingPart node="C_grabbingWheelHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="L1_liftingArmFrameHydraulic" referencePoint="L1_liftingArmFrameHydraulicRef" referenceFrame="L1_liftingArmFrameHydraulicRef">
+        <translatingPart node="L1_liftingArmFrameHydraulicPunch" />
+      </movingPart>
+      <movingPart node="L1_rowDetectors" referenceFrame="L1_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_rowDetectorArm3" referenceFrame="L1_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_rowDetectorLiftingArm1" referencePoint="L1_referencePoint" localReferencePoint="L1_rowDetectorLiftingArm1OriArm" referenceFrame="L1_rowDetectorLiftingArm1RefFrame">
+        <dependentPart node="L1_rowDetectorLiftingArm1OriArm" />
+        <dependentPart node="L1_rowDetectionHydraulics" />
+      </movingPart>
+      <movingPart node="L1_rowDetectorLiftingArm1OriArm" referencePoint="L1_referencePoint" referenceFrame="L1_referencePoint" />
+      <movingPart node="L1_rowDetectionHydraulics" referencePoint="L1_rowDetectionHydraulicsRef" referenceFrame="L1_rowDetectionHydraulicsRef">
+        <translatingPart node="L1_rowDetectionHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="L1_cutter12" referencePoint="L1_cutter12Ref" referenceFrame="L1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L1_cutter12SensorArm" />
+        <dependentPart node="L1_cutter12OrientationArm1" />
+        <dependentPart node="L1_cutter12CutterArm" />
+        <dependentPart node="L1_cutter12OrientationArm2" />
+      </movingPart>
+      <movingPart node="L1_cutter12SensorArm" referenceFrame="L1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter12OrientationArm1" referenceFrame="L1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter12CutterArm" referenceFrame="L1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter12OrientationArm2" referenceFrame="L1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter34" referencePoint="L1_cutter34Ref" referenceFrame="L1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L1_cutter34SensorArm" />
+        <dependentPart node="L1_cutter34OrientationArm1" />
+        <dependentPart node="L1_cutter34CutterArm" />
+        <dependentPart node="L1_cutter34OrientationArm2" />
+      </movingPart>
+      <movingPart node="L1_cutter34SensorArm" referenceFrame="L1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter34OrientationArm1" referenceFrame="L1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter34CutterArm" referenceFrame="L1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter34OrientationArm2" referenceFrame="L1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter56" referencePoint="L1_cutter56Ref" referenceFrame="L1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L1_cutter56SensorArm" />
+        <dependentPart node="L1_cutter56OrientationArm1" />
+        <dependentPart node="L1_cutter56CutterArm" />
+        <dependentPart node="L1_cutter56OrientationArm2" />
+      </movingPart>
+      <movingPart node="L1_cutter56SensorArm" referenceFrame="L1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter56OrientationArm1" referenceFrame="L1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter56CutterArm" referenceFrame="L1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter56OrientationArm2" referenceFrame="L1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter78" referencePoint="L1_cutter78Ref" referenceFrame="L1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L1_cutter78SensorArm" />
+        <dependentPart node="L1_cutter78OrientationArm1" />
+        <dependentPart node="L1_cutter78CutterArm" />
+        <dependentPart node="L1_cutter78OrientationArm2" />
+      </movingPart>
+      <movingPart node="L1_cutter78SensorArm" referenceFrame="L1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter78OrientationArm1" referenceFrame="L1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter78CutterArm" referenceFrame="L1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter78OrientationArm2" referenceFrame="L1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter09" referencePoint="L1_cutter09Ref" referenceFrame="L1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L1_cutter09SensorArm" />
+        <dependentPart node="L1_cutter09OrientationArm1" />
+        <dependentPart node="L1_cutter09CutterArm" />
+        <dependentPart node="L1_cutter09OrientationArm2" />
+      </movingPart>
+      <movingPart node="L1_cutter09SensorArm" referenceFrame="L1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter09OrientationArm1" referenceFrame="L1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_cutter09CutterArm" referenceFrame="L1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L1_cutter09OrientationArm2" referenceFrame="L1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L1_leftLiftingParts" referencePoint="L1_leftLiftingPartsRef" localReferencePoint="L1_leftLiftingPartsOriArm" referenceFrame="L1_liftingPartsRefFrame">
+        <dependentPart node="L1_leftLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="L1_leftLiftingPartsOriArm" referencePoint="L1_leftLiftingPartsRef" referenceFrame="L1_liftingPartsRefFrame" />
+      <movingPart node="L1_rightLiftingParts" referencePoint="L1_rightLiftingPartsRef" localReferencePoint="L1_rightLiftingPartsOriArm" referenceFrame="L1_liftingPartsRefFrame">
+        <dependentPart node="L1_rightLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="L1_rightLiftingPartsOriArm" referencePoint="L1_rightLiftingPartsRef" referenceFrame="L1_liftingPartsRefFrame" />
+      <movingPart node="L1_grabbingWheelHydraulics" referencePoint="L1_grabbingWheelHydraulicsRef" referenceFrame="L1_grabbingWheelHydraulicsRef">
+        <translatingPart node="L1_grabbingWheelHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="L2_liftingArmFrameHydraulic" referencePoint="L2_liftingArmFrameHydraulicRef" referenceFrame="L2_liftingArmFrameHydraulicRef">
+        <translatingPart node="L2_liftingArmFrameHydraulicPunch" />
+      </movingPart>
+      <movingPart node="L2_rowDetectors" referenceFrame="L2_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_rowDetectorArm3" referenceFrame="L2_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_rowDetectorLiftingArm1" referencePoint="L2_referencePoint" localReferencePoint="L2_rowDetectorLiftingArm1OriArm" referenceFrame="L2_rowDetectorLiftingArm1RefFrame">
+        <dependentPart node="L2_rowDetectorLiftingArm1OriArm" />
+        <dependentPart node="L2_rowDetectionHydraulics" />
+      </movingPart>
+      <movingPart node="L2_rowDetectorLiftingArm1OriArm" referencePoint="L2_referencePoint" referenceFrame="L2_referencePoint" />
+      <movingPart node="L2_rowDetectionHydraulics" referencePoint="L2_rowDetectionHydraulicsRef" referenceFrame="L2_rowDetectionHydraulicsRef">
+        <translatingPart node="L2_rowDetectionHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="L2_cutter12" referencePoint="L2_cutter12Ref" referenceFrame="L2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L2_cutter12SensorArm" />
+        <dependentPart node="L2_cutter12OrientationArm1" />
+        <dependentPart node="L2_cutter12CutterArm" />
+        <dependentPart node="L2_cutter12OrientationArm2" />
+      </movingPart>
+      <movingPart node="L2_cutter12SensorArm" referenceFrame="L2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter12OrientationArm1" referenceFrame="L2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter12CutterArm" referenceFrame="L2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter12OrientationArm2" referenceFrame="L2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter34" referencePoint="L2_cutter34Ref" referenceFrame="L2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L2_cutter34SensorArm" />
+        <dependentPart node="L2_cutter34OrientationArm1" />
+        <dependentPart node="L2_cutter34CutterArm" />
+        <dependentPart node="L2_cutter34OrientationArm2" />
+      </movingPart>
+      <movingPart node="L2_cutter34SensorArm" referenceFrame="L2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter34OrientationArm1" referenceFrame="L2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter34CutterArm" referenceFrame="L2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter34OrientationArm2" referenceFrame="L2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter56" referencePoint="L2_cutter56Ref" referenceFrame="L2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L2_cutter56SensorArm" />
+        <dependentPart node="L2_cutter56OrientationArm1" />
+        <dependentPart node="L2_cutter56CutterArm" />
+        <dependentPart node="L2_cutter56OrientationArm2" />
+      </movingPart>
+      <movingPart node="L2_cutter56SensorArm" referenceFrame="L2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter56OrientationArm1" referenceFrame="L2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter56CutterArm" referenceFrame="L2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter56OrientationArm2" referenceFrame="L2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter78" referencePoint="L2_cutter78Ref" referenceFrame="L2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L2_cutter78SensorArm" />
+        <dependentPart node="L2_cutter78OrientationArm1" />
+        <dependentPart node="L2_cutter78CutterArm" />
+        <dependentPart node="L2_cutter78OrientationArm2" />
+      </movingPart>
+      <movingPart node="L2_cutter78SensorArm" referenceFrame="L2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter78OrientationArm1" referenceFrame="L2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter78CutterArm" referenceFrame="L2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter78OrientationArm2" referenceFrame="L2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter09" referencePoint="L2_cutter09Ref" referenceFrame="L2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="L2_cutter09SensorArm" />
+        <dependentPart node="L2_cutter09OrientationArm1" />
+        <dependentPart node="L2_cutter09CutterArm" />
+        <dependentPart node="L2_cutter09OrientationArm2" />
+      </movingPart>
+      <movingPart node="L2_cutter09SensorArm" referenceFrame="L2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter09OrientationArm1" referenceFrame="L2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_cutter09CutterArm" referenceFrame="L2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="L2_cutter09OrientationArm2" referenceFrame="L2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="L2_leftLiftingParts" referencePoint="L2_leftLiftingPartsRef" localReferencePoint="L2_leftLiftingPartsOriArm" referenceFrame="L2_liftingPartsRefFrame">
+        <dependentPart node="L2_leftLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="L2_leftLiftingPartsOriArm" referencePoint="L2_leftLiftingPartsRef" referenceFrame="L2_liftingPartsRefFrame" />
+      <movingPart node="L2_rightLiftingParts" referencePoint="L2_rightLiftingPartsRef" localReferencePoint="L2_rightLiftingPartsOriArm" referenceFrame="L2_liftingPartsRefFrame">
+        <dependentPart node="L2_rightLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="L2_rightLiftingPartsOriArm" referencePoint="L2_rightLiftingPartsRef" referenceFrame="L2_liftingPartsRefFrame" />
+      <movingPart node="L2_grabbingWheelHydraulics" referencePoint="L2_grabbingWheelHydraulicsRef" referenceFrame="L2_grabbingWheelHydraulicsRef">
+        <translatingPart node="L2_grabbingWheelHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="R1_liftingArmFrameHydraulic" referencePoint="R1_liftingArmFrameHydraulicRef" referenceFrame="R1_liftingArmFrameHydraulicRef">
+        <translatingPart node="R1_liftingArmFrameHydraulicPunch" />
+      </movingPart>
+      <movingPart node="R1_rowDetectors" referenceFrame="R1_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_rowDetectorArm3" referenceFrame="R1_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_rowDetectorLiftingArm1" referencePoint="R1_referencePoint" localReferencePoint="R1_rowDetectorLiftingArm1OriArm" referenceFrame="R1_rowDetectorLiftingArm1RefFrame">
+        <dependentPart node="R1_rowDetectorLiftingArm1OriArm" />
+        <dependentPart node="R1_rowDetectionHydraulics" />
+      </movingPart>
+      <movingPart node="R1_rowDetectorLiftingArm1OriArm" referencePoint="R1_referencePoint" referenceFrame="R1_referencePoint" />
+      <movingPart node="R1_rowDetectionHydraulics" referencePoint="R1_rowDetectionHydraulicsRef" referenceFrame="R1_rowDetectionHydraulicsRef">
+        <translatingPart node="R1_rowDetectionHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="R1_cutter12" referencePoint="R1_cutter12Ref" referenceFrame="R1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R1_cutter12SensorArm" />
+        <dependentPart node="R1_cutter12OrientationArm1" />
+        <dependentPart node="R1_cutter12CutterArm" />
+        <dependentPart node="R1_cutter12OrientationArm2" />
+      </movingPart>
+      <movingPart node="R1_cutter12SensorArm" referenceFrame="R1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter12OrientationArm1" referenceFrame="R1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter12CutterArm" referenceFrame="R1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter12OrientationArm2" referenceFrame="R1_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter34" referencePoint="R1_cutter34Ref" referenceFrame="R1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R1_cutter34SensorArm" />
+        <dependentPart node="R1_cutter34OrientationArm1" />
+        <dependentPart node="R1_cutter34CutterArm" />
+        <dependentPart node="R1_cutter34OrientationArm2" />
+      </movingPart>
+      <movingPart node="R1_cutter34SensorArm" referenceFrame="R1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter34OrientationArm1" referenceFrame="R1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter34CutterArm" referenceFrame="R1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter34OrientationArm2" referenceFrame="R1_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter56" referencePoint="R1_cutter56Ref" referenceFrame="R1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R1_cutter56SensorArm" />
+        <dependentPart node="R1_cutter56OrientationArm1" />
+        <dependentPart node="R1_cutter56CutterArm" />
+        <dependentPart node="R1_cutter56OrientationArm2" />
+      </movingPart>
+      <movingPart node="R1_cutter56SensorArm" referenceFrame="R1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter56OrientationArm1" referenceFrame="R1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter56CutterArm" referenceFrame="R1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter56OrientationArm2" referenceFrame="R1_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter78" referencePoint="R1_cutter78Ref" referenceFrame="R1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R1_cutter78SensorArm" />
+        <dependentPart node="R1_cutter78OrientationArm1" />
+        <dependentPart node="R1_cutter78CutterArm" />
+        <dependentPart node="R1_cutter78OrientationArm2" />
+      </movingPart>
+      <movingPart node="R1_cutter78SensorArm" referenceFrame="R1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter78OrientationArm1" referenceFrame="R1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter78CutterArm" referenceFrame="R1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter78OrientationArm2" referenceFrame="R1_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter09" referencePoint="R1_cutter09Ref" referenceFrame="R1_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R1_cutter09SensorArm" />
+        <dependentPart node="R1_cutter09OrientationArm1" />
+        <dependentPart node="R1_cutter09CutterArm" />
+        <dependentPart node="R1_cutter09OrientationArm2" />
+      </movingPart>
+      <movingPart node="R1_cutter09SensorArm" referenceFrame="R1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter09OrientationArm1" referenceFrame="R1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_cutter09CutterArm" referenceFrame="R1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R1_cutter09OrientationArm2" referenceFrame="R1_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R1_leftLiftingParts" referencePoint="R1_leftLiftingPartsRef" localReferencePoint="R1_leftLiftingPartsOriArm" referenceFrame="R1_liftingPartsRefFrame">
+        <dependentPart node="R1_leftLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="R1_leftLiftingPartsOriArm" referencePoint="R1_leftLiftingPartsRef" referenceFrame="R1_liftingPartsRefFrame" />
+      <movingPart node="R1_rightLiftingParts" referencePoint="R1_rightLiftingPartsRef" localReferencePoint="R1_rightLiftingPartsOriArm" referenceFrame="R1_liftingPartsRefFrame">
+        <dependentPart node="R1_rightLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="R1_rightLiftingPartsOriArm" referencePoint="R1_rightLiftingPartsRef" referenceFrame="R1_liftingPartsRefFrame" />
+      <movingPart node="R1_grabbingWheelHydraulics" referencePoint="R1_grabbingWheelHydraulicsRef" referenceFrame="R1_grabbingWheelHydraulicsRef">
+        <translatingPart node="R1_grabbingWheelHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="R2_liftingArmFrameHydraulic" referencePoint="R2_liftingArmFrameHydraulicRef" referenceFrame="R2_liftingArmFrameHydraulicRef">
+        <translatingPart node="R2_liftingArmFrameHydraulicPunch" />
+      </movingPart>
+      <movingPart node="R2_rowDetectors" referenceFrame="R2_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_rowDetectorArm3" referenceFrame="R2_rowDetectorArm2" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_rowDetectorLiftingArm1" referencePoint="R2_referencePoint" localReferencePoint="R2_rowDetectorLiftingArm1OriArm" referenceFrame="R2_rowDetectorLiftingArm1RefFrame">
+        <dependentPart node="R2_rowDetectorLiftingArm1OriArm" />
+        <dependentPart node="R2_rowDetectionHydraulics" />
+      </movingPart>
+      <movingPart node="R2_rowDetectorLiftingArm1OriArm" referencePoint="R2_referencePoint" referenceFrame="R2_referencePoint" />
+      <movingPart node="R2_rowDetectionHydraulics" referencePoint="R2_rowDetectionHydraulicsRef" referenceFrame="R2_rowDetectionHydraulicsRef">
+        <translatingPart node="R2_rowDetectionHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="R2_cutter12" referencePoint="R2_cutter12Ref" referenceFrame="R2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R2_cutter12SensorArm" />
+        <dependentPart node="R2_cutter12OrientationArm1" />
+        <dependentPart node="R2_cutter12CutterArm" />
+        <dependentPart node="R2_cutter12OrientationArm2" />
+      </movingPart>
+      <movingPart node="R2_cutter12SensorArm" referenceFrame="R2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter12OrientationArm1" referenceFrame="R2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter12CutterArm" referenceFrame="R2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter12OrientationArm2" referenceFrame="R2_cutter12" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter34" referencePoint="R2_cutter34Ref" referenceFrame="R2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R2_cutter34SensorArm" />
+        <dependentPart node="R2_cutter34OrientationArm1" />
+        <dependentPart node="R2_cutter34CutterArm" />
+        <dependentPart node="R2_cutter34OrientationArm2" />
+      </movingPart>
+      <movingPart node="R2_cutter34SensorArm" referenceFrame="R2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter34OrientationArm1" referenceFrame="R2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter34CutterArm" referenceFrame="R2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter34OrientationArm2" referenceFrame="R2_cutter34" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter56" referencePoint="R2_cutter56Ref" referenceFrame="R2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R2_cutter56SensorArm" />
+        <dependentPart node="R2_cutter56OrientationArm1" />
+        <dependentPart node="R2_cutter56CutterArm" />
+        <dependentPart node="R2_cutter56OrientationArm2" />
+      </movingPart>
+      <movingPart node="R2_cutter56SensorArm" referenceFrame="R2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter56OrientationArm1" referenceFrame="R2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter56CutterArm" referenceFrame="R2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter56OrientationArm2" referenceFrame="R2_cutter56" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter78" referencePoint="R2_cutter78Ref" referenceFrame="R2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R2_cutter78SensorArm" />
+        <dependentPart node="R2_cutter78OrientationArm1" />
+        <dependentPart node="R2_cutter78CutterArm" />
+        <dependentPart node="R2_cutter78OrientationArm2" />
+      </movingPart>
+      <movingPart node="R2_cutter78SensorArm" referenceFrame="R2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter78OrientationArm1" referenceFrame="R2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter78CutterArm" referenceFrame="R2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter78OrientationArm2" referenceFrame="R2_cutter78" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter09" referencePoint="R2_cutter09Ref" referenceFrame="R2_cutters" isActiveDirty="true" limitedAxis="1" maxUpdateDistance="35">
+        <dependentPart node="R2_cutter09SensorArm" />
+        <dependentPart node="R2_cutter09OrientationArm1" />
+        <dependentPart node="R2_cutter09CutterArm" />
+        <dependentPart node="R2_cutter09OrientationArm2" />
+      </movingPart>
+      <movingPart node="R2_cutter09SensorArm" referenceFrame="R2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter09OrientationArm1" referenceFrame="R2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_cutter09CutterArm" referenceFrame="R2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="-1" />
+      <movingPart node="R2_cutter09OrientationArm2" referenceFrame="R2_cutter09" moveToReferenceFrame="false" doDirectionAlignment="false" doRotationAlignment="true" rotMultiplier="1" />
+      <movingPart node="R2_leftLiftingParts" referencePoint="R2_leftLiftingPartsRef" localReferencePoint="R2_leftLiftingPartsOriArm" referenceFrame="R2_liftingPartsRefFrame">
+        <dependentPart node="R2_leftLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="R2_leftLiftingPartsOriArm" referencePoint="R2_leftLiftingPartsRef" referenceFrame="R2_liftingPartsRefFrame" />
+      <movingPart node="R2_rightLiftingParts" referencePoint="R2_rightLiftingPartsRef" localReferencePoint="R2_rightLiftingPartsOriArm" referenceFrame="R2_liftingPartsRefFrame">
+        <dependentPart node="R2_rightLiftingPartsOriArm" />
+      </movingPart>
+      <movingPart node="R2_rightLiftingPartsOriArm" referencePoint="R2_rightLiftingPartsRef" referenceFrame="R2_liftingPartsRefFrame" />
+      <movingPart node="R2_grabbingWheelHydraulics" referencePoint="R2_grabbingWheelHydraulicsRef" referenceFrame="R2_grabbingWheelHydraulicsRef">
+        <translatingPart node="R2_grabbingWheelHydraulicsPunch" />
+      </movingPart>
+      <movingPart node="mk2RamAimL" referencePoint="gmRodPinL" referenceFrame="rrXL9MK2">
+        <dependentPart node="mk2RamRodStretchL" />
+      </movingPart>
+      <movingPart node="mk2RamRodStretchL" referencePoint="gmRodPinL" referenceFrame="mk2RamAimL" scaleZ="true" localReferenceDistance="0.99789" />
+      <movingPart node="mk2RamAimR" referencePoint="gmRodPinR" referenceFrame="rrXL9MK2">
+        <dependentPart node="mk2RamRodStretchR" />
+      </movingPart>
+      <movingPart node="mk2RamRodStretchR" referencePoint="gmRodPinR" referenceFrame="mk2RamAimR" scaleZ="true" localReferenceDistance="0.973604" />
+    </movingParts>
+  </cylindered>
+  <cutter fruitTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane">
+    <animationNodes>
+      <animationNode node="C_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode03" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode04" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode05" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode06" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode07" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode08" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode09" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode12" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode13" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode14" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode15" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_rotationNode16" rotSpeed="550" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="C_shakeRotatingPart" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode03" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode04" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode05" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode06" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode07" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode08" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode09" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode12" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode13" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode14" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode15" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_rotationNode16" rotSpeed="550" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_shakeRotatingPart" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode03" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode04" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode05" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode06" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode07" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode08" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode09" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode12" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode13" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode14" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode15" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_rotationNode16" rotSpeed="550" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_shakeRotatingPart" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode03" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode04" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode05" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode06" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode07" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode08" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode09" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode12" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode13" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode14" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode15" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_rotationNode16" rotSpeed="550" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_shakeRotatingPart" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode03" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode04" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode05" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode06" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode07" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode08" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode09" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode12" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode13" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode14" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode15" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_rotationNode16" rotSpeed="550" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_shakeRotatingPart" rotSpeed="800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+    </animationNodes>
+    <fillEffect>
+      <effectNode effectClass="MorphPositionEffect" effectNode="C_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.8" />
+      <effectNode effectClass="ParticleEffect" effectNode="C_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
+      <effectNode effectClass="ParticleEffect" effectNode="C_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
+      <effectNode effectClass="MorphPositionEffect" effectNode="L1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.392197488" />
+      <effectNode effectClass="ParticleEffect" effectNode="L1_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
+      <effectNode effectClass="ParticleEffect" effectNode="L1_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
+      <effectNode effectClass="MorphPositionEffect" effectNode="R1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.392197488" />
+      <effectNode effectClass="ParticleEffect" effectNode="R1_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
+      <effectNode effectClass="ParticleEffect" effectNode="R1_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
+    </fillEffect>
+    <effect>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectLeftC">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectRightC">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectLeftC">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectRightC">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectLeftL">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectRightL">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectLeftL">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectRightL">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectLeftR">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_CUTTER" linkNode="mk2SugarcaneCutterEffectRightR">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/cutterArray1x14.dds" numRows="1" rowLength="14" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectLeftR">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+      <effectNode effectClass="TypedMotionPathEffect" effectType="SUGARCANE_PREPARE_FRUIT" linkNode="mk2SugarcanePrepareEffectRightR">
+        <motionPathEffect textureFilename="$data/effects/sugarcane/arrays/prepareFruitArray12x32.dds" numRows="12" rowLength="32" />
+      </effectNode>
+    </effect>
+    <sounds>
+      <cut template="cropCutting" pitchScale="0.5" volumeScale="1.3" />
+    </sounds>
+  </cutter>
+  <fruitPreparer fruitTypes="sugarBeet beetroot potato sugarCane">
+    <animationNodes>
+      <animationNode node="C_defoliatorRotator" rotSpeed="1500" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L1_defoliatorRotator" rotSpeed="1500" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="L2_defoliatorRotator" rotSpeed="1500" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R1_defoliatorRotator" rotSpeed="1500" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+      <animationNode node="R2_defoliatorRotator" rotSpeed="1500" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
+    </animationNodes>
+  </fruitPreparer>
+  <randomlyMovingParts>
+    <randomlyMovingPart node="C_cutter12RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="1" isSpeedDependent="true" />
+    <randomlyMovingPart node="C_cutter34RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="1" isSpeedDependent="true" />
+    <randomlyMovingPart node="C_cutter56RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="1" isSpeedDependent="true" />
+    <randomlyMovingPart node="C_cutter78RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="1" isSpeedDependent="true" />
+    <randomlyMovingPart node="C_cutter09RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="1" isSpeedDependent="true" />
+    <randomlyMovingPart node="L1_cutter12RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L1_cutter34RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L1_cutter56RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L1_cutter78RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L1_cutter09RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L2_cutter12RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L2_cutter34RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L2_cutter56RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L2_cutter78RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="L2_cutter09RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="2" isSpeedDependent="true" />
+    <randomlyMovingPart node="R1_cutter12RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R1_cutter34RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R1_cutter56RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R1_cutter78RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R1_cutter09RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R2_cutter12RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R2_cutter34RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R2_cutter56RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R2_cutter78RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+    <randomlyMovingPart node="R2_cutter09RefRot" rotAxis="1" rotMax="2" speedScale="0.4" refNodeIndex="3" isSpeedDependent="true" />
+  </randomlyMovingParts>
+  <i3dMappings>
+    <i3dMapping id="C_ai" node="0&gt;16|0|4" />
+    <i3dMapping id="C_aiCollisionNode" node="0&gt;16|0|4|2" />
+    <i3dMapping id="C_areaMarker" node="0&gt;16|0|4|0" />
+    <i3dMapping id="C_areaMarkerBack" node="0&gt;16|0|4|0|2" />
+    <i3dMapping id="C_areaMarkerLeft" node="0&gt;16|0|4|0|0" />
+    <i3dMapping id="C_areaMarkerRight" node="0&gt;16|0|4|0|1" />
+    <i3dMapping id="C_attacherJoint" node="0&gt;16|0|0|0" />
+    <i3dMapping id="C_attacherJoints" node="0&gt;16|0|0" />
+    <i3dMapping id="C_blades_103" node="0&gt;16|0|1|0|3|0|1" />
+    <i3dMapping id="C_blades_107" node="0&gt;16|0|1|0|3|1|1" />
+    <i3dMapping id="C_bolt_decals13" node="0&gt;16|0|1|0|0|0|0|2|2" />
+    <i3dMapping id="C_bolt_decals_104" node="0&gt;16|0|1|0|3|0|2" />
+    <i3dMapping id="C_bolt_decals_108" node="0&gt;16|0|1|0|3|1|2" />
+    <i3dMapping id="C_bolt_decals_117" node="0&gt;16|0|1|0|4|3" />
+    <i3dMapping id="C_bolt_decals_126" node="0&gt;16|0|1|0|10" />
+    <i3dMapping id="C_bolt_decals_15" node="0&gt;16|0|1|0|0|0|0|0|0|1" />
+    <i3dMapping id="C_bolt_decals_178" node="0&gt;16|0|8|1" />
+    <i3dMapping id="C_bolt_decals_18" node="0&gt;16|0|1|0|0|0|0|0|1|1" />
+    <i3dMapping id="C_bolt_decals_19" node="0&gt;16|0|1|0|0|0|0|0|2" />
+    <i3dMapping id="C_bolt_decals_23" node="0&gt;16|0|1|0|0|0|0|1|0|1" />
+    <i3dMapping id="C_bolt_decals_26" node="0&gt;16|0|1|0|0|0|0|1|1|1" />
+    <i3dMapping id="C_bolt_decals_27" node="0&gt;16|0|1|0|0|0|0|1|2" />
+    <i3dMapping id="C_bolt_decals_31" node="0&gt;16|0|1|0|0|0|0|2|0|1" />
+    <i3dMapping id="C_bolt_decals_34" node="0&gt;16|0|1|0|0|0|0|2|1|1" />
+    <i3dMapping id="C_bolt_decals_39" node="0&gt;16|0|1|0|0|0|0|3|0|1" />
+    <i3dMapping id="C_bolt_decals_42" node="0&gt;16|0|1|0|0|0|0|3|1|1" />
+    <i3dMapping id="C_bolt_decals_43" node="0&gt;16|0|1|0|0|0|0|3|2" />
+    <i3dMapping id="C_bolt_decals_47" node="0&gt;16|0|1|0|0|0|0|4|0|1" />
+    <i3dMapping id="C_bolt_decals_50" node="0&gt;16|0|1|0|0|0|0|4|1|1" />
+    <i3dMapping id="C_bolt_decals_51" node="0&gt;16|0|1|0|0|0|0|4|2" />
+    <i3dMapping id="C_bolt_decals_65" node="0&gt;16|0|1|0|0|0|1|0|0|0" />
+    <i3dMapping id="C_bolt_decals_74" node="0&gt;16|0|1|0|0|0|3|1" />
+    <i3dMapping id="C_bolt_decals_92" node="0&gt;16|0|1|0|0|0|9" />
+    <i3dMapping id="C_bolt_decals_97" node="0&gt;16|0|1|0|1|0" />
+    <i3dMapping id="C_bottomArmLeftRef" node="0&gt;16|0|0|0|0" />
+    <i3dMapping id="C_bottomArmRightRef" node="0&gt;16|0|0|0|1" />
+    <i3dMapping id="C_chaffEmitter" node="0&gt;16|0|1|0|0|0|6|0" />
+    <i3dMapping id="C_colPart01" node="0&gt;16|2|0" />
+    <i3dMapping id="C_colPart_128" node="0&gt;16|0|1|0|12" />
+    <i3dMapping id="C_colPart_66" node="0&gt;16|0|1|0|0|0|1|0|0|1" />
+    <i3dMapping id="C_colPart_94" node="0&gt;16|0|1|0|0|0|11" />
+    <i3dMapping id="C_collisions" node="0&gt;16|2" />
+    <i3dMapping id="C_connectionHoses" node="0&gt;16|0|6" />
+    <i3dMapping id="C_cutter09" node="0&gt;16|0|1|0|0|0|0|4" />
+    <i3dMapping id="C_cutter09CutterArm" node="0&gt;16|0|1|0|0|0|0|4|1" />
+    <i3dMapping id="C_cutter09OrientationArm1" node="0&gt;16|0|1|0|0|0|0|4|0|0" />
+    <i3dMapping id="C_cutter09OrientationArm2" node="0&gt;16|0|1|0|0|0|0|4|1|0" />
+    <i3dMapping id="C_cutter09Ref" node="0&gt;16|0|1|0|0|0|0|9|0" />
+    <i3dMapping id="C_cutter09RefRot" node="0&gt;16|0|1|0|0|0|0|9" />
+    <i3dMapping id="C_cutter09SensorArm" node="0&gt;16|0|1|0|0|0|0|4|0" />
+    <i3dMapping id="C_cutter12" node="0&gt;16|0|1|0|0|0|0|0" />
+    <i3dMapping id="C_cutter12CutterArm" node="0&gt;16|0|1|0|0|0|0|0|1" />
+    <i3dMapping id="C_cutter12OrientationArm1" node="0&gt;16|0|1|0|0|0|0|0|0|0" />
+    <i3dMapping id="C_cutter12OrientationArm2" node="0&gt;16|0|1|0|0|0|0|0|1|0" />
+    <i3dMapping id="C_cutter12Ref" node="0&gt;16|0|1|0|0|0|0|5|0" />
+    <i3dMapping id="C_cutter12RefRot" node="0&gt;16|0|1|0|0|0|0|5" />
+    <i3dMapping id="C_cutter12SensorArm" node="0&gt;16|0|1|0|0|0|0|0|0" />
+    <i3dMapping id="C_cutter34" node="0&gt;16|0|1|0|0|0|0|1" />
+    <i3dMapping id="C_cutter34CutterArm" node="0&gt;16|0|1|0|0|0|0|1|1" />
+    <i3dMapping id="C_cutter34OrientationArm1" node="0&gt;16|0|1|0|0|0|0|1|0|0" />
+    <i3dMapping id="C_cutter34OrientationArm2" node="0&gt;16|0|1|0|0|0|0|1|1|0" />
+    <i3dMapping id="C_cutter34Ref" node="0&gt;16|0|1|0|0|0|0|6|0" />
+    <i3dMapping id="C_cutter34RefRot" node="0&gt;16|0|1|0|0|0|0|6" />
+    <i3dMapping id="C_cutter34SensorArm" node="0&gt;16|0|1|0|0|0|0|1|0" />
+    <i3dMapping id="C_cutter56" node="0&gt;16|0|1|0|0|0|0|2" />
+    <i3dMapping id="C_cutter56CutterArm" node="0&gt;16|0|1|0|0|0|0|2|1" />
+    <i3dMapping id="C_cutter56OrientationArm1" node="0&gt;16|0|1|0|0|0|0|2|0|0" />
+    <i3dMapping id="C_cutter56OrientationArm2" node="0&gt;16|0|1|0|0|0|0|2|1|0" />
+    <i3dMapping id="C_cutter56Ref" node="0&gt;16|0|1|0|0|0|0|7|0" />
+    <i3dMapping id="C_cutter56RefRot" node="0&gt;16|0|1|0|0|0|0|7" />
+    <i3dMapping id="C_cutter56SensorArm" node="0&gt;16|0|1|0|0|0|0|2|0" />
+    <i3dMapping id="C_cutter78" node="0&gt;16|0|1|0|0|0|0|3" />
+    <i3dMapping id="C_cutter78CutterArm" node="0&gt;16|0|1|0|0|0|0|3|1" />
+    <i3dMapping id="C_cutter78OrientationArm1" node="0&gt;16|0|1|0|0|0|0|3|0|0" />
+    <i3dMapping id="C_cutter78OrientationArm2" node="0&gt;16|0|1|0|0|0|0|3|1|0" />
+    <i3dMapping id="C_cutter78Ref" node="0&gt;16|0|1|0|0|0|0|8|0" />
+    <i3dMapping id="C_cutter78RefRot" node="0&gt;16|0|1|0|0|0|0|8" />
+    <i3dMapping id="C_cutter78SensorArm" node="0&gt;16|0|1|0|0|0|0|3|0" />
+    <i3dMapping id="C_cutters" node="0&gt;16|0|1|0|0|0|0" />
+    <i3dMapping id="C_defaultLights" node="0&gt;16|0|1|0|0|0|7|0" />
+    <i3dMapping id="C_defoliator" node="0&gt;16|0|1|0|0|0" />
+    <i3dMapping id="C_defoliatorArm1" node="0&gt;16|0|1|0|0" />
+    <i3dMapping id="C_defoliatorArm2" node="0&gt;16|0|1|0|1" />
+    <i3dMapping id="C_defoliatorArm2Hydraulics" node="0&gt;16|0|1|0|2" />
+    <i3dMapping id="C_defoliatorJoint" node="0&gt;16|0|1|0|0|0|12" />
+    <i3dMapping id="C_defoliatorRotator" node="0&gt;16|0|1|0|0|0|4" />
+    <i3dMapping id="C_effects_162" node="0&gt;16|0|5" />
+    <i3dMapping id="C_effects_77" node="0&gt;16|0|1|0|0|0|6" />
+    <i3dMapping id="C_exteriorMesh15" node="0&gt;16|0|1|0|2|0" />
+    <i3dMapping id="C_frontLight04_left" node="0&gt;16|0|1|0|0|0|7|2" />
+    <i3dMapping id="C_frontLight04_right" node="0&gt;16|0|1|0|0|0|7|3" />
+    <i3dMapping id="C_grabbingWheel" node="0&gt;16|0|1|0|4|0" />
+    <i3dMapping id="C_grabbingWheelHydraulics" node="0&gt;16|0|1|0|5" />
+    <i3dMapping id="C_grabbingWheelHydraulicsPunch" node="0&gt;16|0|1|0|5|0" />
+    <i3dMapping id="C_grabbingWheelHydraulicsRef" node="0&gt;16|0|1|0|4|1" />
+    <i3dMapping id="C_grabbingWheelMounting" node="0&gt;16|0|1|0|4" />
+    <i3dMapping id="C_hoses" node="0&gt;16|1|0" />
+    <i3dMapping id="C_hydraulicIn01" node="0&gt;16|0|6|0" />
+    <i3dMapping id="C_hydraulicIn02" node="0&gt;16|0|6|2" />
+    <i3dMapping id="C_hydraulicOut01" node="0&gt;16|0|6|1" />
+    <i3dMapping id="C_hydraulics" node="0&gt;16|0|1" />
+    <i3dMapping id="C_leftLiftingParts" node="0&gt;16|0|1|0|3|0" />
+    <i3dMapping id="C_leftLiftingPartsOriArm" node="0&gt;16|0|1|0|3|0|0" />
+    <i3dMapping id="C_leftLiftingPartsRef" node="0&gt;16|0|1|0|6|0" />
+    <i3dMapping id="C_liftingArmFrame" node="0&gt;16|0|1|0|3" />
+    <i3dMapping id="C_liftingArmFrameHydraulic" node="0&gt;16|0|1|0|3|2" />
+    <i3dMapping id="C_liftingArmFrameHydraulicJoint" node="0&gt;16|0|1|0|3|2|1" />
+    <i3dMapping id="C_liftingArmFrameHydraulicPunch" node="0&gt;16|0|1|0|3|2|0" />
+    <i3dMapping id="C_liftingArmFrameHydraulicRef" node="0&gt;16|0|1|0|7" />
+    <i3dMapping id="C_liftingPartsRefFrame" node="0&gt;16|0|1|0|8" />
+    <i3dMapping id="C_liftingUnit" node="0&gt;16|0|1|0" />
+    <i3dMapping id="C_liftingUnitBoneJoint" node="0&gt;16|0|1|0|13" />
+    <i3dMapping id="C_liftingUnitHydraulics" node="0&gt;16|0|1|1" />
+    <i3dMapping id="C_liftingUnitHydraulicsPunch" node="0&gt;16|0|1|1|0" />
+    <i3dMapping id="C_liftingUnitHydraulicsRef" node="0&gt;16|0|1|0|9" />
+    <i3dMapping id="C_lights_169" node="0&gt;16|0|7" />
+    <i3dMapping id="C_lights_79" node="0&gt;16|0|1|0|0|0|7" />
+    <i3dMapping id="C_morphMesh" node="0&gt;16|0|5|1" />
+    <i3dMapping id="C_referencePoint" node="0&gt;16|0|1|0|0|0|1|2" />
+    <i3dMapping id="C_rightLiftingParts" node="0&gt;16|0|1|0|3|1" />
+    <i3dMapping id="C_rightLiftingPartsOriArm" node="0&gt;16|0|1|0|3|1|0" />
+    <i3dMapping id="C_rightLiftingPartsRef" node="0&gt;16|0|1|0|6|1" />
+    <i3dMapping id="C_rootJoint" node="0&gt;16|0|9" />
+    <i3dMapping id="C_ropa_decals_177" node="0&gt;16|0|8|0" />
+    <i3dMapping id="C_ropa_decals_93" node="0&gt;16|0|1|0|0|0|10" />
+    <i3dMapping id="C_rotationElements" node="0&gt;16|0|1|0|4|0|0" />
+    <i3dMapping id="C_rotationNode01" node="0&gt;16|0|2|0" />
+    <i3dMapping id="C_rotationNode02" node="0&gt;16|0|2|1" />
+    <i3dMapping id="C_rotationNode03" node="0&gt;16|0|2|2" />
+    <i3dMapping id="C_rotationNode04" node="0&gt;16|0|2|3" />
+    <i3dMapping id="C_rotationNode05" node="0&gt;16|0|2|4" />
+    <i3dMapping id="C_rotationNode06" node="0&gt;16|0|2|5" />
+    <i3dMapping id="C_rotationNode07" node="0&gt;16|0|2|6" />
+    <i3dMapping id="C_rotationNode08" node="0&gt;16|0|2|7" />
+    <i3dMapping id="C_rotationNode09" node="0&gt;16|0|2|8" />
+    <i3dMapping id="C_rotationNode12" node="0&gt;16|0|2|9" />
+    <i3dMapping id="C_rotationNode13" node="0&gt;16|0|2|10" />
+    <i3dMapping id="C_rotationNode14" node="0&gt;16|0|2|11" />
+    <i3dMapping id="C_rotationNode15" node="0&gt;16|0|2|12" />
+    <i3dMapping id="C_rotationNode16" node="0&gt;16|0|2|13" />
+    <i3dMapping id="C_rotationNodes" node="0&gt;16|0|2" />
+    <i3dMapping id="C_rowDetectionHydraulics" node="0&gt;16|0|1|0|0|0|3" />
+    <i3dMapping id="C_rowDetectionHydraulicsPunch" node="0&gt;16|0|1|0|0|0|3|0" />
+    <i3dMapping id="C_rowDetectionHydraulicsRef" node="0&gt;16|0|1|0|0|0|2|1" />
+    <i3dMapping id="C_rowDetectorArm1" node="0&gt;16|0|1|0|0|0|1" />
+    <i3dMapping id="C_rowDetectorArm2" node="0&gt;16|0|1|0|0|0|1|0" />
+    <i3dMapping id="C_rowDetectorArm3" node="0&gt;16|0|1|0|0|0|1|1" />
+    <i3dMapping id="C_rowDetectorLiftingArm1" node="0&gt;16|0|1|0|0|0|2" />
+    <i3dMapping id="C_rowDetectorLiftingArm1OriArm" node="0&gt;16|0|1|0|0|0|2|0" />
+    <i3dMapping id="C_rowDetectorLiftingArm1RefFrame" node="0&gt;16|0|1|0|0|0|5" />
+    <i3dMapping id="C_rowDetectors" node="0&gt;16|0|1|0|0|0|1|0|0" />
+    <i3dMapping id="C_rrXL9_main_component1" node="0&gt;16" />
+    <i3dMapping id="C_rrXL9_vis" node="0&gt;16|0" />
+    <i3dMapping id="C_shakeRotatingPart" node="0&gt;16|0|1|0|6" />
+    <i3dMapping id="C_sizeMarker" node="0&gt;16|0|4|1" />
+    <i3dMapping id="C_sizeMarkerBack" node="0&gt;16|0|4|1|2" />
+    <i3dMapping id="C_sizeMarkerLeft" node="0&gt;16|0|4|1|0" />
+    <i3dMapping id="C_sizeMarkerRight" node="0&gt;16|0|4|1|1" />
+    <i3dMapping id="C_skinnedMeshes" node="0&gt;16|1" />
+    <i3dMapping id="C_soilEmitter" node="0&gt;16|0|5|0" />
+    <i3dMapping id="C_sticker_decals_127" node="0&gt;16|0|1|0|11" />
+    <i3dMapping id="C_sticker_decals_132" node="0&gt;16|0|1|1|1" />
+    <i3dMapping id="C_sticker_decals_91" node="0&gt;16|0|1|0|0|0|8" />
+    <i3dMapping id="C_turnLeft" node="0&gt;16|0|1|0|0|0|7|1|0" />
+    <i3dMapping id="C_turnLights" node="0&gt;16|0|1|0|0|0|7|1" />
+    <i3dMapping id="C_turnRight" node="0&gt;16|0|1|0|0|0|7|1|1" />
+    <i3dMapping id="C_visuals" node="0&gt;16|0|8" />
+    <i3dMapping id="C_wheelMountingBoneJoint" node="0&gt;16|0|1|0|4|2" />
+    <i3dMapping id="C_workArea" node="0&gt;16|0|3" />
+    <i3dMapping id="C_workAreaHeight" node="0&gt;16|0|3|2" />
+    <i3dMapping id="C_workAreaStart" node="0&gt;16|0|3|0" />
+    <i3dMapping id="C_workAreaWidth" node="0&gt;16|0|3|1" />
+    <i3dMapping id="C_workingLightSquare_02_01" node="0&gt;16|0|7|0" />
+    <i3dMapping id="C_workingLightSquare_02_02" node="0&gt;16|0|7|1" />
+    <i3dMapping id="C_workingLightSquare_02_03" node="0&gt;16|0|7|2" />
+    <i3dMapping id="C_workingLightSquare_02_04" node="0&gt;16|0|7|3" />
+    <i3dMapping id="C_workingLightSquare_02_05" node="0&gt;16|0|7|4" />
+    <i3dMapping id="C_workingLightSquare_02_06" node="0&gt;16|0|7|5" />
+    <i3dMapping id="L1_ai" node="0&gt;14|0|0|17|0|4" />
+    <i3dMapping id="L1_aiCollisionNode" node="0&gt;14|0|0|17|0|4|2" />
+    <i3dMapping id="L1_areaMarker" node="0&gt;14|0|0|17|0|4|0" />
+    <i3dMapping id="L1_areaMarkerBack" node="0&gt;14|0|0|17|0|4|0|2" />
+    <i3dMapping id="L1_areaMarkerLeft" node="0&gt;14|0|0|17|0|4|0|0" />
+    <i3dMapping id="L1_areaMarkerRight" node="0&gt;14|0|0|17|0|4|0|1" />
+    <i3dMapping id="L1_attacherJoint" node="0&gt;14|0|0|17|0|0|0" />
+    <i3dMapping id="L1_attacherJoints" node="0&gt;14|0|0|17|0|0" />
+    <i3dMapping id="L1_blades_103" node="0&gt;14|0|0|17|0|1|0|3|0|1" />
+    <i3dMapping id="L1_blades_107" node="0&gt;14|0|0|17|0|1|0|3|1|1" />
+    <i3dMapping id="L1_bolt_decals13" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|2" />
+    <i3dMapping id="L1_bolt_decals_104" node="0&gt;14|0|0|17|0|1|0|3|0|2" />
+    <i3dMapping id="L1_bolt_decals_108" node="0&gt;14|0|0|17|0|1|0|3|1|2" />
+    <i3dMapping id="L1_bolt_decals_117" node="0&gt;14|0|0|17|0|1|0|4|3" />
+    <i3dMapping id="L1_bolt_decals_126" node="0&gt;14|0|0|17|0|1|0|10" />
+    <i3dMapping id="L1_bolt_decals_15" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|0|1" />
+    <i3dMapping id="L1_bolt_decals_178" node="0&gt;14|0|0|17|0|8|1" />
+    <i3dMapping id="L1_bolt_decals_18" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|1|1" />
+    <i3dMapping id="L1_bolt_decals_19" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|2" />
+    <i3dMapping id="L1_bolt_decals_23" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|0|1" />
+    <i3dMapping id="L1_bolt_decals_26" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|1|1" />
+    <i3dMapping id="L1_bolt_decals_27" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|2" />
+    <i3dMapping id="L1_bolt_decals_31" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|0|1" />
+    <i3dMapping id="L1_bolt_decals_34" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|1|1" />
+    <i3dMapping id="L1_bolt_decals_39" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|0|1" />
+    <i3dMapping id="L1_bolt_decals_42" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|1|1" />
+    <i3dMapping id="L1_bolt_decals_43" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|2" />
+    <i3dMapping id="L1_bolt_decals_47" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|0|1" />
+    <i3dMapping id="L1_bolt_decals_50" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|1|1" />
+    <i3dMapping id="L1_bolt_decals_51" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|2" />
+    <i3dMapping id="L1_bolt_decals_65" node="0&gt;14|0|0|17|0|1|0|0|0|1|0|0|0" />
+    <i3dMapping id="L1_bolt_decals_74" node="0&gt;14|0|0|17|0|1|0|0|0|3|1" />
+    <i3dMapping id="L1_bolt_decals_92" node="0&gt;14|0|0|17|0|1|0|0|0|9" />
+    <i3dMapping id="L1_bolt_decals_97" node="0&gt;14|0|0|17|0|1|0|1|0" />
+    <i3dMapping id="L1_bottomArmLeftRef" node="0&gt;14|0|0|17|0|0|0|0" />
+    <i3dMapping id="L1_bottomArmRightRef" node="0&gt;14|0|0|17|0|0|0|1" />
+    <i3dMapping id="L1_chaffEmitter" node="0&gt;14|0|0|17|0|1|0|0|0|6|0" />
+    <i3dMapping id="L1_colPart01" node="0&gt;14|0|0|17|2|0" />
+    <i3dMapping id="L1_colPart_128" node="0&gt;14|0|0|17|0|1|0|12" />
+    <i3dMapping id="L1_colPart_66" node="0&gt;14|0|0|17|0|1|0|0|0|1|0|0|1" />
+    <i3dMapping id="L1_colPart_94" node="0&gt;14|0|0|17|0|1|0|0|0|11" />
+    <i3dMapping id="L1_collisions" node="0&gt;14|0|0|17|2" />
+    <i3dMapping id="L1_connectionHoses" node="0&gt;14|0|0|17|0|6" />
+    <i3dMapping id="L1_cutter09" node="0&gt;14|0|0|17|0|1|0|0|0|0|4" />
+    <i3dMapping id="L1_cutter09CutterArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|1" />
+    <i3dMapping id="L1_cutter09OrientationArm1" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|0|0" />
+    <i3dMapping id="L1_cutter09OrientationArm2" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|1|0" />
+    <i3dMapping id="L1_cutter09Ref" node="0&gt;14|0|0|17|0|1|0|0|0|0|9|0" />
+    <i3dMapping id="L1_cutter09RefRot" node="0&gt;14|0|0|17|0|1|0|0|0|0|9" />
+    <i3dMapping id="L1_cutter09SensorArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|4|0" />
+    <i3dMapping id="L1_cutter12" node="0&gt;14|0|0|17|0|1|0|0|0|0|0" />
+    <i3dMapping id="L1_cutter12CutterArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|1" />
+    <i3dMapping id="L1_cutter12OrientationArm1" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|0|0" />
+    <i3dMapping id="L1_cutter12OrientationArm2" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|1|0" />
+    <i3dMapping id="L1_cutter12Ref" node="0&gt;14|0|0|17|0|1|0|0|0|0|5|0" />
+    <i3dMapping id="L1_cutter12RefRot" node="0&gt;14|0|0|17|0|1|0|0|0|0|5" />
+    <i3dMapping id="L1_cutter12SensorArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|0|0" />
+    <i3dMapping id="L1_cutter34" node="0&gt;14|0|0|17|0|1|0|0|0|0|1" />
+    <i3dMapping id="L1_cutter34CutterArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|1" />
+    <i3dMapping id="L1_cutter34OrientationArm1" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|0|0" />
+    <i3dMapping id="L1_cutter34OrientationArm2" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|1|0" />
+    <i3dMapping id="L1_cutter34Ref" node="0&gt;14|0|0|17|0|1|0|0|0|0|6|0" />
+    <i3dMapping id="L1_cutter34RefRot" node="0&gt;14|0|0|17|0|1|0|0|0|0|6" />
+    <i3dMapping id="L1_cutter34SensorArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|1|0" />
+    <i3dMapping id="L1_cutter56" node="0&gt;14|0|0|17|0|1|0|0|0|0|2" />
+    <i3dMapping id="L1_cutter56CutterArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|1" />
+    <i3dMapping id="L1_cutter56OrientationArm1" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|0|0" />
+    <i3dMapping id="L1_cutter56OrientationArm2" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|1|0" />
+    <i3dMapping id="L1_cutter56Ref" node="0&gt;14|0|0|17|0|1|0|0|0|0|7|0" />
+    <i3dMapping id="L1_cutter56RefRot" node="0&gt;14|0|0|17|0|1|0|0|0|0|7" />
+    <i3dMapping id="L1_cutter56SensorArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|2|0" />
+    <i3dMapping id="L1_cutter78" node="0&gt;14|0|0|17|0|1|0|0|0|0|3" />
+    <i3dMapping id="L1_cutter78CutterArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|1" />
+    <i3dMapping id="L1_cutter78OrientationArm1" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|0|0" />
+    <i3dMapping id="L1_cutter78OrientationArm2" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|1|0" />
+    <i3dMapping id="L1_cutter78Ref" node="0&gt;14|0|0|17|0|1|0|0|0|0|8|0" />
+    <i3dMapping id="L1_cutter78RefRot" node="0&gt;14|0|0|17|0|1|0|0|0|0|8" />
+    <i3dMapping id="L1_cutter78SensorArm" node="0&gt;14|0|0|17|0|1|0|0|0|0|3|0" />
+    <i3dMapping id="L1_cutters" node="0&gt;14|0|0|17|0|1|0|0|0|0" />
+    <i3dMapping id="L1_defaultLights" node="0&gt;14|0|0|17|0|1|0|0|0|7|0" />
+    <i3dMapping id="L1_defoliator" node="0&gt;14|0|0|17|0|1|0|0|0" />
+    <i3dMapping id="L1_defoliatorArm1" node="0&gt;14|0|0|17|0|1|0|0" />
+    <i3dMapping id="L1_defoliatorArm2" node="0&gt;14|0|0|17|0|1|0|1" />
+    <i3dMapping id="L1_defoliatorArm2Hydraulics" node="0&gt;14|0|0|17|0|1|0|2" />
+    <i3dMapping id="L1_defoliatorJoint" node="0&gt;14|0|0|17|0|1|0|0|0|12" />
+    <i3dMapping id="L1_defoliatorRotator" node="0&gt;14|0|0|17|0|1|0|0|0|4" />
+    <i3dMapping id="L1_effects_162" node="0&gt;14|0|0|17|0|5" />
+    <i3dMapping id="L1_effects_77" node="0&gt;14|0|0|17|0|1|0|0|0|6" />
+    <i3dMapping id="L1_exteriorMesh15" node="0&gt;14|0|0|17|0|1|0|2|0" />
+    <i3dMapping id="L1_frontLight04_left" node="0&gt;14|0|0|17|0|1|0|0|0|7|2" />
+    <i3dMapping id="L1_frontLight04_right" node="0&gt;14|0|0|17|0|1|0|0|0|7|3" />
+    <i3dMapping id="L1_grabbingWheel" node="0&gt;14|0|0|17|0|1|0|4|0" />
+    <i3dMapping id="L1_grabbingWheelHydraulics" node="0&gt;14|0|0|17|0|1|0|5" />
+    <i3dMapping id="L1_grabbingWheelHydraulicsPunch" node="0&gt;14|0|0|17|0|1|0|5|0" />
+    <i3dMapping id="L1_grabbingWheelHydraulicsRef" node="0&gt;14|0|0|17|0|1|0|4|1" />
+    <i3dMapping id="L1_grabbingWheelMounting" node="0&gt;14|0|0|17|0|1|0|4" />
+    <i3dMapping id="L1_hoses" node="0&gt;14|0|0|17|1|0" />
+    <i3dMapping id="L1_hydraulicIn01" node="0&gt;14|0|0|17|0|6|0" />
+    <i3dMapping id="L1_hydraulicIn02" node="0&gt;14|0|0|17|0|6|2" />
+    <i3dMapping id="L1_hydraulicOut01" node="0&gt;14|0|0|17|0|6|1" />
+    <i3dMapping id="L1_hydraulics" node="0&gt;14|0|0|17|0|1" />
+    <i3dMapping id="L1_leftLiftingParts" node="0&gt;14|0|0|17|0|1|0|3|0" />
+    <i3dMapping id="L1_leftLiftingPartsOriArm" node="0&gt;14|0|0|17|0|1|0|3|0|0" />
+    <i3dMapping id="L1_leftLiftingPartsRef" node="0&gt;14|0|0|17|0|1|0|6|0" />
+    <i3dMapping id="L1_liftingArmFrame" node="0&gt;14|0|0|17|0|1|0|3" />
+    <i3dMapping id="L1_liftingArmFrameHydraulic" node="0&gt;14|0|0|17|0|1|0|3|2" />
+    <i3dMapping id="L1_liftingArmFrameHydraulicJoint" node="0&gt;14|0|0|17|0|1|0|3|2|1" />
+    <i3dMapping id="L1_liftingArmFrameHydraulicPunch" node="0&gt;14|0|0|17|0|1|0|3|2|0" />
+    <i3dMapping id="L1_liftingArmFrameHydraulicRef" node="0&gt;14|0|0|17|0|1|0|7" />
+    <i3dMapping id="L1_liftingPartsRefFrame" node="0&gt;14|0|0|17|0|1|0|8" />
+    <i3dMapping id="L1_liftingUnit" node="0&gt;14|0|0|17|0|1|0" />
+    <i3dMapping id="L1_liftingUnitBoneJoint" node="0&gt;14|0|0|17|0|1|0|13" />
+    <i3dMapping id="L1_liftingUnitHydraulics" node="0&gt;14|0|0|17|0|1|1" />
+    <i3dMapping id="L1_liftingUnitHydraulicsPunch" node="0&gt;14|0|0|17|0|1|1|0" />
+    <i3dMapping id="L1_liftingUnitHydraulicsRef" node="0&gt;14|0|0|17|0|1|0|9" />
+    <i3dMapping id="L1_lights_169" node="0&gt;14|0|0|17|0|7" />
+    <i3dMapping id="L1_lights_79" node="0&gt;14|0|0|17|0|1|0|0|0|7" />
+    <i3dMapping id="L1_morphMesh" node="0&gt;14|0|0|17|0|5|1" />
+    <i3dMapping id="L1_referencePoint" node="0&gt;14|0|0|17|0|1|0|0|0|1|2" />
+    <i3dMapping id="L1_rightLiftingParts" node="0&gt;14|0|0|17|0|1|0|3|1" />
+    <i3dMapping id="L1_rightLiftingPartsOriArm" node="0&gt;14|0|0|17|0|1|0|3|1|0" />
+    <i3dMapping id="L1_rightLiftingPartsRef" node="0&gt;14|0|0|17|0|1|0|6|1" />
+    <i3dMapping id="L1_rootJoint" node="0&gt;14|0|0|17|0|9" />
+    <i3dMapping id="L1_ropa_decals_177" node="0&gt;14|0|0|17|0|8|0" />
+    <i3dMapping id="L1_ropa_decals_93" node="0&gt;14|0|0|17|0|1|0|0|0|10" />
+    <i3dMapping id="L1_rotationElements" node="0&gt;14|0|0|17|0|1|0|4|0|0" />
+    <i3dMapping id="L1_rotationNode01" node="0&gt;14|0|0|17|0|2|0" />
+    <i3dMapping id="L1_rotationNode02" node="0&gt;14|0|0|17|0|2|1" />
+    <i3dMapping id="L1_rotationNode03" node="0&gt;14|0|0|17|0|2|2" />
+    <i3dMapping id="L1_rotationNode04" node="0&gt;14|0|0|17|0|2|3" />
+    <i3dMapping id="L1_rotationNode05" node="0&gt;14|0|0|17|0|2|4" />
+    <i3dMapping id="L1_rotationNode06" node="0&gt;14|0|0|17|0|2|5" />
+    <i3dMapping id="L1_rotationNode07" node="0&gt;14|0|0|17|0|2|6" />
+    <i3dMapping id="L1_rotationNode08" node="0&gt;14|0|0|17|0|2|7" />
+    <i3dMapping id="L1_rotationNode09" node="0&gt;14|0|0|17|0|2|8" />
+    <i3dMapping id="L1_rotationNode12" node="0&gt;14|0|0|17|0|2|9" />
+    <i3dMapping id="L1_rotationNode13" node="0&gt;14|0|0|17|0|2|10" />
+    <i3dMapping id="L1_rotationNode14" node="0&gt;14|0|0|17|0|2|11" />
+    <i3dMapping id="L1_rotationNode15" node="0&gt;14|0|0|17|0|2|12" />
+    <i3dMapping id="L1_rotationNode16" node="0&gt;14|0|0|17|0|2|13" />
+    <i3dMapping id="L1_rotationNodes" node="0&gt;14|0|0|17|0|2" />
+    <i3dMapping id="L1_rowDetectionHydraulics" node="0&gt;14|0|0|17|0|1|0|0|0|3" />
+    <i3dMapping id="L1_rowDetectionHydraulicsPunch" node="0&gt;14|0|0|17|0|1|0|0|0|3|0" />
+    <i3dMapping id="L1_rowDetectionHydraulicsRef" node="0&gt;14|0|0|17|0|1|0|0|0|2|1" />
+    <i3dMapping id="L1_rowDetectorArm1" node="0&gt;14|0|0|17|0|1|0|0|0|1" />
+    <i3dMapping id="L1_rowDetectorArm2" node="0&gt;14|0|0|17|0|1|0|0|0|1|0" />
+    <i3dMapping id="L1_rowDetectorArm3" node="0&gt;14|0|0|17|0|1|0|0|0|1|1" />
+    <i3dMapping id="L1_rowDetectorLiftingArm1" node="0&gt;14|0|0|17|0|1|0|0|0|2" />
+    <i3dMapping id="L1_rowDetectorLiftingArm1OriArm" node="0&gt;14|0|0|17|0|1|0|0|0|2|0" />
+    <i3dMapping id="L1_rowDetectorLiftingArm1RefFrame" node="0&gt;14|0|0|17|0|1|0|0|0|5" />
+    <i3dMapping id="L1_rowDetectors" node="0&gt;14|0|0|17|0|1|0|0|0|1|0|0" />
+    <i3dMapping id="L1_rrXL9_main_component1" node="0&gt;14|0|0|17" />
+    <i3dMapping id="L1_rrXL9_vis" node="0&gt;14|0|0|17|0" />
+    <i3dMapping id="L1_shakeRotatingPart" node="0&gt;14|0|0|17|0|1|0|6" />
+    <i3dMapping id="L1_sizeMarker" node="0&gt;14|0|0|17|0|4|1" />
+    <i3dMapping id="L1_sizeMarkerBack" node="0&gt;14|0|0|17|0|4|1|2" />
+    <i3dMapping id="L1_sizeMarkerLeft" node="0&gt;14|0|0|17|0|4|1|0" />
+    <i3dMapping id="L1_sizeMarkerRight" node="0&gt;14|0|0|17|0|4|1|1" />
+    <i3dMapping id="L1_skinnedMeshes" node="0&gt;14|0|0|17|1" />
+    <i3dMapping id="L1_soilEmitter" node="0&gt;14|0|0|17|0|5|0" />
+    <i3dMapping id="L1_sticker_decals_127" node="0&gt;14|0|0|17|0|1|0|11" />
+    <i3dMapping id="L1_sticker_decals_132" node="0&gt;14|0|0|17|0|1|1|1" />
+    <i3dMapping id="L1_sticker_decals_91" node="0&gt;14|0|0|17|0|1|0|0|0|8" />
+    <i3dMapping id="L1_turnLeft" node="0&gt;14|0|0|17|0|1|0|0|0|7|1|0" />
+    <i3dMapping id="L1_turnLights" node="0&gt;14|0|0|17|0|1|0|0|0|7|1" />
+    <i3dMapping id="L1_turnRight" node="0&gt;14|0|0|17|0|1|0|0|0|7|1|1" />
+    <i3dMapping id="L1_visuals" node="0&gt;14|0|0|17|0|8" />
+    <i3dMapping id="L1_wheelMountingBoneJoint" node="0&gt;14|0|0|17|0|1|0|4|2" />
+    <i3dMapping id="L1_workArea" node="0&gt;14|0|0|17|0|3" />
+    <i3dMapping id="L1_workAreaHeight" node="0&gt;14|0|0|17|0|3|2" />
+    <i3dMapping id="L1_workAreaStart" node="0&gt;14|0|0|17|0|3|0" />
+    <i3dMapping id="L1_workAreaWidth" node="0&gt;14|0|0|17|0|3|1" />
+    <i3dMapping id="L1_workingLightSquare_02_01" node="0&gt;14|0|0|17|0|7|0" />
+    <i3dMapping id="L1_workingLightSquare_02_02" node="0&gt;14|0|0|17|0|7|1" />
+    <i3dMapping id="L1_workingLightSquare_02_03" node="0&gt;14|0|0|17|0|7|2" />
+    <i3dMapping id="L1_workingLightSquare_02_04" node="0&gt;14|0|0|17|0|7|3" />
+    <i3dMapping id="L1_workingLightSquare_02_05" node="0&gt;14|0|0|17|0|7|4" />
+    <i3dMapping id="L1_workingLightSquare_02_06" node="0&gt;14|0|0|17|0|7|5" />
+    <i3dMapping id="L2_ai" node="0&gt;14|0|0|18|0|4" />
+    <i3dMapping id="L2_aiCollisionNode" node="0&gt;14|0|0|18|0|4|2" />
+    <i3dMapping id="L2_areaMarker" node="0&gt;14|0|0|18|0|4|0" />
+    <i3dMapping id="L2_areaMarkerBack" node="0&gt;14|0|0|18|0|4|0|2" />
+    <i3dMapping id="L2_areaMarkerLeft" node="0&gt;14|0|0|18|0|4|0|0" />
+    <i3dMapping id="L2_areaMarkerRight" node="0&gt;14|0|0|18|0|4|0|1" />
+    <i3dMapping id="L2_attacherJoint" node="0&gt;14|0|0|18|0|0|0" />
+    <i3dMapping id="L2_attacherJoints" node="0&gt;14|0|0|18|0|0" />
+    <i3dMapping id="L2_blades_103" node="0&gt;14|0|0|18|0|1|0|3|0|1" />
+    <i3dMapping id="L2_blades_107" node="0&gt;14|0|0|18|0|1|0|3|1|1" />
+    <i3dMapping id="L2_bolt_decals13" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|2" />
+    <i3dMapping id="L2_bolt_decals_104" node="0&gt;14|0|0|18|0|1|0|3|0|2" />
+    <i3dMapping id="L2_bolt_decals_108" node="0&gt;14|0|0|18|0|1|0|3|1|2" />
+    <i3dMapping id="L2_bolt_decals_117" node="0&gt;14|0|0|18|0|1|0|4|3" />
+    <i3dMapping id="L2_bolt_decals_126" node="0&gt;14|0|0|18|0|1|0|10" />
+    <i3dMapping id="L2_bolt_decals_15" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|0|1" />
+    <i3dMapping id="L2_bolt_decals_178" node="0&gt;14|0|0|18|0|8|1" />
+    <i3dMapping id="L2_bolt_decals_18" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|1|1" />
+    <i3dMapping id="L2_bolt_decals_19" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|2" />
+    <i3dMapping id="L2_bolt_decals_23" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|0|1" />
+    <i3dMapping id="L2_bolt_decals_26" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|1|1" />
+    <i3dMapping id="L2_bolt_decals_27" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|2" />
+    <i3dMapping id="L2_bolt_decals_31" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|0|1" />
+    <i3dMapping id="L2_bolt_decals_34" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|1|1" />
+    <i3dMapping id="L2_bolt_decals_39" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|0|1" />
+    <i3dMapping id="L2_bolt_decals_42" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|1|1" />
+    <i3dMapping id="L2_bolt_decals_43" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|2" />
+    <i3dMapping id="L2_bolt_decals_47" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|0|1" />
+    <i3dMapping id="L2_bolt_decals_50" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|1|1" />
+    <i3dMapping id="L2_bolt_decals_51" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|2" />
+    <i3dMapping id="L2_bolt_decals_65" node="0&gt;14|0|0|18|0|1|0|0|0|1|0|0|0" />
+    <i3dMapping id="L2_bolt_decals_74" node="0&gt;14|0|0|18|0|1|0|0|0|3|1" />
+    <i3dMapping id="L2_bolt_decals_92" node="0&gt;14|0|0|18|0|1|0|0|0|9" />
+    <i3dMapping id="L2_bolt_decals_97" node="0&gt;14|0|0|18|0|1|0|1|0" />
+    <i3dMapping id="L2_bottomArmLeftRef" node="0&gt;14|0|0|18|0|0|0|0" />
+    <i3dMapping id="L2_bottomArmRightRef" node="0&gt;14|0|0|18|0|0|0|1" />
+    <i3dMapping id="L2_chaffEmitter" node="0&gt;14|0|0|18|0|1|0|0|0|6|0" />
+    <i3dMapping id="L2_colPart01" node="0&gt;14|0|0|18|2|0" />
+    <i3dMapping id="L2_colPart_128" node="0&gt;14|0|0|18|0|1|0|12" />
+    <i3dMapping id="L2_colPart_66" node="0&gt;14|0|0|18|0|1|0|0|0|1|0|0|1" />
+    <i3dMapping id="L2_colPart_94" node="0&gt;14|0|0|18|0|1|0|0|0|11" />
+    <i3dMapping id="L2_collisions" node="0&gt;14|0|0|18|2" />
+    <i3dMapping id="L2_connectionHoses" node="0&gt;14|0|0|18|0|6" />
+    <i3dMapping id="L2_cutter09" node="0&gt;14|0|0|18|0|1|0|0|0|0|4" />
+    <i3dMapping id="L2_cutter09CutterArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|1" />
+    <i3dMapping id="L2_cutter09OrientationArm1" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|0|0" />
+    <i3dMapping id="L2_cutter09OrientationArm2" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|1|0" />
+    <i3dMapping id="L2_cutter09Ref" node="0&gt;14|0|0|18|0|1|0|0|0|0|9|0" />
+    <i3dMapping id="L2_cutter09RefRot" node="0&gt;14|0|0|18|0|1|0|0|0|0|9" />
+    <i3dMapping id="L2_cutter09SensorArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|4|0" />
+    <i3dMapping id="L2_cutter12" node="0&gt;14|0|0|18|0|1|0|0|0|0|0" />
+    <i3dMapping id="L2_cutter12CutterArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|1" />
+    <i3dMapping id="L2_cutter12OrientationArm1" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|0|0" />
+    <i3dMapping id="L2_cutter12OrientationArm2" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|1|0" />
+    <i3dMapping id="L2_cutter12Ref" node="0&gt;14|0|0|18|0|1|0|0|0|0|5|0" />
+    <i3dMapping id="L2_cutter12RefRot" node="0&gt;14|0|0|18|0|1|0|0|0|0|5" />
+    <i3dMapping id="L2_cutter12SensorArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|0|0" />
+    <i3dMapping id="L2_cutter34" node="0&gt;14|0|0|18|0|1|0|0|0|0|1" />
+    <i3dMapping id="L2_cutter34CutterArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|1" />
+    <i3dMapping id="L2_cutter34OrientationArm1" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|0|0" />
+    <i3dMapping id="L2_cutter34OrientationArm2" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|1|0" />
+    <i3dMapping id="L2_cutter34Ref" node="0&gt;14|0|0|18|0|1|0|0|0|0|6|0" />
+    <i3dMapping id="L2_cutter34RefRot" node="0&gt;14|0|0|18|0|1|0|0|0|0|6" />
+    <i3dMapping id="L2_cutter34SensorArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|1|0" />
+    <i3dMapping id="L2_cutter56" node="0&gt;14|0|0|18|0|1|0|0|0|0|2" />
+    <i3dMapping id="L2_cutter56CutterArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|1" />
+    <i3dMapping id="L2_cutter56OrientationArm1" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|0|0" />
+    <i3dMapping id="L2_cutter56OrientationArm2" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|1|0" />
+    <i3dMapping id="L2_cutter56Ref" node="0&gt;14|0|0|18|0|1|0|0|0|0|7|0" />
+    <i3dMapping id="L2_cutter56RefRot" node="0&gt;14|0|0|18|0|1|0|0|0|0|7" />
+    <i3dMapping id="L2_cutter56SensorArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|2|0" />
+    <i3dMapping id="L2_cutter78" node="0&gt;14|0|0|18|0|1|0|0|0|0|3" />
+    <i3dMapping id="L2_cutter78CutterArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|1" />
+    <i3dMapping id="L2_cutter78OrientationArm1" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|0|0" />
+    <i3dMapping id="L2_cutter78OrientationArm2" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|1|0" />
+    <i3dMapping id="L2_cutter78Ref" node="0&gt;14|0|0|18|0|1|0|0|0|0|8|0" />
+    <i3dMapping id="L2_cutter78RefRot" node="0&gt;14|0|0|18|0|1|0|0|0|0|8" />
+    <i3dMapping id="L2_cutter78SensorArm" node="0&gt;14|0|0|18|0|1|0|0|0|0|3|0" />
+    <i3dMapping id="L2_cutters" node="0&gt;14|0|0|18|0|1|0|0|0|0" />
+    <i3dMapping id="L2_defaultLights" node="0&gt;14|0|0|18|0|1|0|0|0|7|0" />
+    <i3dMapping id="L2_defoliator" node="0&gt;14|0|0|18|0|1|0|0|0" />
+    <i3dMapping id="L2_defoliatorArm1" node="0&gt;14|0|0|18|0|1|0|0" />
+    <i3dMapping id="L2_defoliatorArm2" node="0&gt;14|0|0|18|0|1|0|1" />
+    <i3dMapping id="L2_defoliatorArm2Hydraulics" node="0&gt;14|0|0|18|0|1|0|2" />
+    <i3dMapping id="L2_defoliatorJoint" node="0&gt;14|0|0|18|0|1|0|0|0|12" />
+    <i3dMapping id="L2_defoliatorRotator" node="0&gt;14|0|0|18|0|1|0|0|0|4" />
+    <i3dMapping id="L2_effects_162" node="0&gt;14|0|0|18|0|5" />
+    <i3dMapping id="L2_effects_77" node="0&gt;14|0|0|18|0|1|0|0|0|6" />
+    <i3dMapping id="L2_exteriorMesh15" node="0&gt;14|0|0|18|0|1|0|2|0" />
+    <i3dMapping id="L2_frontLight04_left" node="0&gt;14|0|0|18|0|1|0|0|0|7|2" />
+    <i3dMapping id="L2_frontLight04_right" node="0&gt;14|0|0|18|0|1|0|0|0|7|3" />
+    <i3dMapping id="L2_grabbingWheel" node="0&gt;14|0|0|18|0|1|0|4|0" />
+    <i3dMapping id="L2_grabbingWheelHydraulics" node="0&gt;14|0|0|18|0|1|0|5" />
+    <i3dMapping id="L2_grabbingWheelHydraulicsPunch" node="0&gt;14|0|0|18|0|1|0|5|0" />
+    <i3dMapping id="L2_grabbingWheelHydraulicsRef" node="0&gt;14|0|0|18|0|1|0|4|1" />
+    <i3dMapping id="L2_grabbingWheelMounting" node="0&gt;14|0|0|18|0|1|0|4" />
+    <i3dMapping id="L2_hoses" node="0&gt;14|0|0|18|1|0" />
+    <i3dMapping id="L2_hydraulicIn01" node="0&gt;14|0|0|18|0|6|0" />
+    <i3dMapping id="L2_hydraulicIn02" node="0&gt;14|0|0|18|0|6|2" />
+    <i3dMapping id="L2_hydraulicOut01" node="0&gt;14|0|0|18|0|6|1" />
+    <i3dMapping id="L2_hydraulics" node="0&gt;14|0|0|18|0|1" />
+    <i3dMapping id="L2_leftLiftingParts" node="0&gt;14|0|0|18|0|1|0|3|0" />
+    <i3dMapping id="L2_leftLiftingPartsOriArm" node="0&gt;14|0|0|18|0|1|0|3|0|0" />
+    <i3dMapping id="L2_leftLiftingPartsRef" node="0&gt;14|0|0|18|0|1|0|6|0" />
+    <i3dMapping id="L2_liftingArmFrame" node="0&gt;14|0|0|18|0|1|0|3" />
+    <i3dMapping id="L2_liftingArmFrameHydraulic" node="0&gt;14|0|0|18|0|1|0|3|2" />
+    <i3dMapping id="L2_liftingArmFrameHydraulicJoint" node="0&gt;14|0|0|18|0|1|0|3|2|1" />
+    <i3dMapping id="L2_liftingArmFrameHydraulicPunch" node="0&gt;14|0|0|18|0|1|0|3|2|0" />
+    <i3dMapping id="L2_liftingArmFrameHydraulicRef" node="0&gt;14|0|0|18|0|1|0|7" />
+    <i3dMapping id="L2_liftingPartsRefFrame" node="0&gt;14|0|0|18|0|1|0|8" />
+    <i3dMapping id="L2_liftingUnit" node="0&gt;14|0|0|18|0|1|0" />
+    <i3dMapping id="L2_liftingUnitBoneJoint" node="0&gt;14|0|0|18|0|1|0|13" />
+    <i3dMapping id="L2_liftingUnitHydraulics" node="0&gt;14|0|0|18|0|1|1" />
+    <i3dMapping id="L2_liftingUnitHydraulicsPunch" node="0&gt;14|0|0|18|0|1|1|0" />
+    <i3dMapping id="L2_liftingUnitHydraulicsRef" node="0&gt;14|0|0|18|0|1|0|9" />
+    <i3dMapping id="L2_lights_169" node="0&gt;14|0|0|18|0|7" />
+    <i3dMapping id="L2_lights_79" node="0&gt;14|0|0|18|0|1|0|0|0|7" />
+    <i3dMapping id="L2_morphMesh" node="0&gt;14|0|0|18|0|5|1" />
+    <i3dMapping id="L2_referencePoint" node="0&gt;14|0|0|18|0|1|0|0|0|1|2" />
+    <i3dMapping id="L2_rightLiftingParts" node="0&gt;14|0|0|18|0|1|0|3|1" />
+    <i3dMapping id="L2_rightLiftingPartsOriArm" node="0&gt;14|0|0|18|0|1|0|3|1|0" />
+    <i3dMapping id="L2_rightLiftingPartsRef" node="0&gt;14|0|0|18|0|1|0|6|1" />
+    <i3dMapping id="L2_rootJoint" node="0&gt;14|0|0|18|0|9" />
+    <i3dMapping id="L2_ropa_decals_177" node="0&gt;14|0|0|18|0|8|0" />
+    <i3dMapping id="L2_ropa_decals_93" node="0&gt;14|0|0|18|0|1|0|0|0|10" />
+    <i3dMapping id="L2_rotationElements" node="0&gt;14|0|0|18|0|1|0|4|0|0" />
+    <i3dMapping id="L2_rotationNode01" node="0&gt;14|0|0|18|0|2|0" />
+    <i3dMapping id="L2_rotationNode02" node="0&gt;14|0|0|18|0|2|1" />
+    <i3dMapping id="L2_rotationNode03" node="0&gt;14|0|0|18|0|2|2" />
+    <i3dMapping id="L2_rotationNode04" node="0&gt;14|0|0|18|0|2|3" />
+    <i3dMapping id="L2_rotationNode05" node="0&gt;14|0|0|18|0|2|4" />
+    <i3dMapping id="L2_rotationNode06" node="0&gt;14|0|0|18|0|2|5" />
+    <i3dMapping id="L2_rotationNode07" node="0&gt;14|0|0|18|0|2|6" />
+    <i3dMapping id="L2_rotationNode08" node="0&gt;14|0|0|18|0|2|7" />
+    <i3dMapping id="L2_rotationNode09" node="0&gt;14|0|0|18|0|2|8" />
+    <i3dMapping id="L2_rotationNode12" node="0&gt;14|0|0|18|0|2|9" />
+    <i3dMapping id="L2_rotationNode13" node="0&gt;14|0|0|18|0|2|10" />
+    <i3dMapping id="L2_rotationNode14" node="0&gt;14|0|0|18|0|2|11" />
+    <i3dMapping id="L2_rotationNode15" node="0&gt;14|0|0|18|0|2|12" />
+    <i3dMapping id="L2_rotationNode16" node="0&gt;14|0|0|18|0|2|13" />
+    <i3dMapping id="L2_rotationNodes" node="0&gt;14|0|0|18|0|2" />
+    <i3dMapping id="L2_rowDetectionHydraulics" node="0&gt;14|0|0|18|0|1|0|0|0|3" />
+    <i3dMapping id="L2_rowDetectionHydraulicsPunch" node="0&gt;14|0|0|18|0|1|0|0|0|3|0" />
+    <i3dMapping id="L2_rowDetectionHydraulicsRef" node="0&gt;14|0|0|18|0|1|0|0|0|2|1" />
+    <i3dMapping id="L2_rowDetectorArm1" node="0&gt;14|0|0|18|0|1|0|0|0|1" />
+    <i3dMapping id="L2_rowDetectorArm2" node="0&gt;14|0|0|18|0|1|0|0|0|1|0" />
+    <i3dMapping id="L2_rowDetectorArm3" node="0&gt;14|0|0|18|0|1|0|0|0|1|1" />
+    <i3dMapping id="L2_rowDetectorLiftingArm1" node="0&gt;14|0|0|18|0|1|0|0|0|2" />
+    <i3dMapping id="L2_rowDetectorLiftingArm1OriArm" node="0&gt;14|0|0|18|0|1|0|0|0|2|0" />
+    <i3dMapping id="L2_rowDetectorLiftingArm1RefFrame" node="0&gt;14|0|0|18|0|1|0|0|0|5" />
+    <i3dMapping id="L2_rowDetectors" node="0&gt;14|0|0|18|0|1|0|0|0|1|0|0" />
+    <i3dMapping id="L2_rrXL9_main_component1" node="0&gt;14|0|0|18" />
+    <i3dMapping id="L2_rrXL9_vis" node="0&gt;14|0|0|18|0" />
+    <i3dMapping id="L2_shakeRotatingPart" node="0&gt;14|0|0|18|0|1|0|6" />
+    <i3dMapping id="L2_sizeMarker" node="0&gt;14|0|0|18|0|4|1" />
+    <i3dMapping id="L2_sizeMarkerBack" node="0&gt;14|0|0|18|0|4|1|2" />
+    <i3dMapping id="L2_sizeMarkerLeft" node="0&gt;14|0|0|18|0|4|1|0" />
+    <i3dMapping id="L2_sizeMarkerRight" node="0&gt;14|0|0|18|0|4|1|1" />
+    <i3dMapping id="L2_skinnedMeshes" node="0&gt;14|0|0|18|1" />
+    <i3dMapping id="L2_soilEmitter" node="0&gt;14|0|0|18|0|5|0" />
+    <i3dMapping id="L2_sticker_decals_127" node="0&gt;14|0|0|18|0|1|0|11" />
+    <i3dMapping id="L2_sticker_decals_132" node="0&gt;14|0|0|18|0|1|1|1" />
+    <i3dMapping id="L2_sticker_decals_91" node="0&gt;14|0|0|18|0|1|0|0|0|8" />
+    <i3dMapping id="L2_turnLeft" node="0&gt;14|0|0|18|0|1|0|0|0|7|1|0" />
+    <i3dMapping id="L2_turnLights" node="0&gt;14|0|0|18|0|1|0|0|0|7|1" />
+    <i3dMapping id="L2_turnRight" node="0&gt;14|0|0|18|0|1|0|0|0|7|1|1" />
+    <i3dMapping id="L2_visuals" node="0&gt;14|0|0|18|0|8" />
+    <i3dMapping id="L2_wheelMountingBoneJoint" node="0&gt;14|0|0|18|0|1|0|4|2" />
+    <i3dMapping id="L2_workArea" node="0&gt;14|0|0|18|0|3" />
+    <i3dMapping id="L2_workAreaHeight" node="0&gt;14|0|0|18|0|3|2" />
+    <i3dMapping id="L2_workAreaStart" node="0&gt;14|0|0|18|0|3|0" />
+    <i3dMapping id="L2_workAreaWidth" node="0&gt;14|0|0|18|0|3|1" />
+    <i3dMapping id="L2_workingLightSquare_02_01" node="0&gt;14|0|0|18|0|7|0" />
+    <i3dMapping id="L2_workingLightSquare_02_02" node="0&gt;14|0|0|18|0|7|1" />
+    <i3dMapping id="L2_workingLightSquare_02_03" node="0&gt;14|0|0|18|0|7|2" />
+    <i3dMapping id="L2_workingLightSquare_02_04" node="0&gt;14|0|0|18|0|7|3" />
+    <i3dMapping id="L2_workingLightSquare_02_05" node="0&gt;14|0|0|18|0|7|4" />
+    <i3dMapping id="L2_workingLightSquare_02_06" node="0&gt;14|0|0|18|0|7|5" />
+    <i3dMapping id="R1_ai" node="0&gt;15|0|0|17|0|4" />
+    <i3dMapping id="R1_aiCollisionNode" node="0&gt;15|0|0|17|0|4|2" />
+    <i3dMapping id="R1_areaMarker" node="0&gt;15|0|0|17|0|4|0" />
+    <i3dMapping id="R1_areaMarkerBack" node="0&gt;15|0|0|17|0|4|0|2" />
+    <i3dMapping id="R1_areaMarkerLeft" node="0&gt;15|0|0|17|0|4|0|0" />
+    <i3dMapping id="R1_areaMarkerRight" node="0&gt;15|0|0|17|0|4|0|1" />
+    <i3dMapping id="R1_attacherJoint" node="0&gt;15|0|0|17|0|0|0" />
+    <i3dMapping id="R1_attacherJoints" node="0&gt;15|0|0|17|0|0" />
+    <i3dMapping id="R1_blades_103" node="0&gt;15|0|0|17|0|1|0|3|0|1" />
+    <i3dMapping id="R1_blades_107" node="0&gt;15|0|0|17|0|1|0|3|1|1" />
+    <i3dMapping id="R1_bolt_decals13" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|2" />
+    <i3dMapping id="R1_bolt_decals_104" node="0&gt;15|0|0|17|0|1|0|3|0|2" />
+    <i3dMapping id="R1_bolt_decals_108" node="0&gt;15|0|0|17|0|1|0|3|1|2" />
+    <i3dMapping id="R1_bolt_decals_117" node="0&gt;15|0|0|17|0|1|0|4|3" />
+    <i3dMapping id="R1_bolt_decals_126" node="0&gt;15|0|0|17|0|1|0|10" />
+    <i3dMapping id="R1_bolt_decals_15" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|0|1" />
+    <i3dMapping id="R1_bolt_decals_178" node="0&gt;15|0|0|17|0|8|1" />
+    <i3dMapping id="R1_bolt_decals_18" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|1|1" />
+    <i3dMapping id="R1_bolt_decals_19" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|2" />
+    <i3dMapping id="R1_bolt_decals_23" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|0|1" />
+    <i3dMapping id="R1_bolt_decals_26" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|1|1" />
+    <i3dMapping id="R1_bolt_decals_27" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|2" />
+    <i3dMapping id="R1_bolt_decals_31" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|0|1" />
+    <i3dMapping id="R1_bolt_decals_34" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|1|1" />
+    <i3dMapping id="R1_bolt_decals_39" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|0|1" />
+    <i3dMapping id="R1_bolt_decals_42" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|1|1" />
+    <i3dMapping id="R1_bolt_decals_43" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|2" />
+    <i3dMapping id="R1_bolt_decals_47" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|0|1" />
+    <i3dMapping id="R1_bolt_decals_50" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|1|1" />
+    <i3dMapping id="R1_bolt_decals_51" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|2" />
+    <i3dMapping id="R1_bolt_decals_65" node="0&gt;15|0|0|17|0|1|0|0|0|1|0|0|0" />
+    <i3dMapping id="R1_bolt_decals_74" node="0&gt;15|0|0|17|0|1|0|0|0|3|1" />
+    <i3dMapping id="R1_bolt_decals_92" node="0&gt;15|0|0|17|0|1|0|0|0|9" />
+    <i3dMapping id="R1_bolt_decals_97" node="0&gt;15|0|0|17|0|1|0|1|0" />
+    <i3dMapping id="R1_bottomArmLeftRef" node="0&gt;15|0|0|17|0|0|0|0" />
+    <i3dMapping id="R1_bottomArmRightRef" node="0&gt;15|0|0|17|0|0|0|1" />
+    <i3dMapping id="R1_chaffEmitter" node="0&gt;15|0|0|17|0|1|0|0|0|6|0" />
+    <i3dMapping id="R1_colPart01" node="0&gt;15|0|0|17|2|0" />
+    <i3dMapping id="R1_colPart_128" node="0&gt;15|0|0|17|0|1|0|12" />
+    <i3dMapping id="R1_colPart_66" node="0&gt;15|0|0|17|0|1|0|0|0|1|0|0|1" />
+    <i3dMapping id="R1_colPart_94" node="0&gt;15|0|0|17|0|1|0|0|0|11" />
+    <i3dMapping id="R1_collisions" node="0&gt;15|0|0|17|2" />
+    <i3dMapping id="R1_connectionHoses" node="0&gt;15|0|0|17|0|6" />
+    <i3dMapping id="R1_cutter09" node="0&gt;15|0|0|17|0|1|0|0|0|0|4" />
+    <i3dMapping id="R1_cutter09CutterArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|1" />
+    <i3dMapping id="R1_cutter09OrientationArm1" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|0|0" />
+    <i3dMapping id="R1_cutter09OrientationArm2" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|1|0" />
+    <i3dMapping id="R1_cutter09Ref" node="0&gt;15|0|0|17|0|1|0|0|0|0|9|0" />
+    <i3dMapping id="R1_cutter09RefRot" node="0&gt;15|0|0|17|0|1|0|0|0|0|9" />
+    <i3dMapping id="R1_cutter09SensorArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|4|0" />
+    <i3dMapping id="R1_cutter12" node="0&gt;15|0|0|17|0|1|0|0|0|0|0" />
+    <i3dMapping id="R1_cutter12CutterArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|1" />
+    <i3dMapping id="R1_cutter12OrientationArm1" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|0|0" />
+    <i3dMapping id="R1_cutter12OrientationArm2" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|1|0" />
+    <i3dMapping id="R1_cutter12Ref" node="0&gt;15|0|0|17|0|1|0|0|0|0|5|0" />
+    <i3dMapping id="R1_cutter12RefRot" node="0&gt;15|0|0|17|0|1|0|0|0|0|5" />
+    <i3dMapping id="R1_cutter12SensorArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|0|0" />
+    <i3dMapping id="R1_cutter34" node="0&gt;15|0|0|17|0|1|0|0|0|0|1" />
+    <i3dMapping id="R1_cutter34CutterArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|1" />
+    <i3dMapping id="R1_cutter34OrientationArm1" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|0|0" />
+    <i3dMapping id="R1_cutter34OrientationArm2" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|1|0" />
+    <i3dMapping id="R1_cutter34Ref" node="0&gt;15|0|0|17|0|1|0|0|0|0|6|0" />
+    <i3dMapping id="R1_cutter34RefRot" node="0&gt;15|0|0|17|0|1|0|0|0|0|6" />
+    <i3dMapping id="R1_cutter34SensorArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|1|0" />
+    <i3dMapping id="R1_cutter56" node="0&gt;15|0|0|17|0|1|0|0|0|0|2" />
+    <i3dMapping id="R1_cutter56CutterArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|1" />
+    <i3dMapping id="R1_cutter56OrientationArm1" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|0|0" />
+    <i3dMapping id="R1_cutter56OrientationArm2" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|1|0" />
+    <i3dMapping id="R1_cutter56Ref" node="0&gt;15|0|0|17|0|1|0|0|0|0|7|0" />
+    <i3dMapping id="R1_cutter56RefRot" node="0&gt;15|0|0|17|0|1|0|0|0|0|7" />
+    <i3dMapping id="R1_cutter56SensorArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|2|0" />
+    <i3dMapping id="R1_cutter78" node="0&gt;15|0|0|17|0|1|0|0|0|0|3" />
+    <i3dMapping id="R1_cutter78CutterArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|1" />
+    <i3dMapping id="R1_cutter78OrientationArm1" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|0|0" />
+    <i3dMapping id="R1_cutter78OrientationArm2" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|1|0" />
+    <i3dMapping id="R1_cutter78Ref" node="0&gt;15|0|0|17|0|1|0|0|0|0|8|0" />
+    <i3dMapping id="R1_cutter78RefRot" node="0&gt;15|0|0|17|0|1|0|0|0|0|8" />
+    <i3dMapping id="R1_cutter78SensorArm" node="0&gt;15|0|0|17|0|1|0|0|0|0|3|0" />
+    <i3dMapping id="R1_cutters" node="0&gt;15|0|0|17|0|1|0|0|0|0" />
+    <i3dMapping id="R1_defaultLights" node="0&gt;15|0|0|17|0|1|0|0|0|7|0" />
+    <i3dMapping id="R1_defoliator" node="0&gt;15|0|0|17|0|1|0|0|0" />
+    <i3dMapping id="R1_defoliatorArm1" node="0&gt;15|0|0|17|0|1|0|0" />
+    <i3dMapping id="R1_defoliatorArm2" node="0&gt;15|0|0|17|0|1|0|1" />
+    <i3dMapping id="R1_defoliatorArm2Hydraulics" node="0&gt;15|0|0|17|0|1|0|2" />
+    <i3dMapping id="R1_defoliatorJoint" node="0&gt;15|0|0|17|0|1|0|0|0|12" />
+    <i3dMapping id="R1_defoliatorRotator" node="0&gt;15|0|0|17|0|1|0|0|0|4" />
+    <i3dMapping id="R1_effects_162" node="0&gt;15|0|0|17|0|5" />
+    <i3dMapping id="R1_effects_77" node="0&gt;15|0|0|17|0|1|0|0|0|6" />
+    <i3dMapping id="R1_exteriorMesh15" node="0&gt;15|0|0|17|0|1|0|2|0" />
+    <i3dMapping id="R1_frontLight04_left" node="0&gt;15|0|0|17|0|1|0|0|0|7|2" />
+    <i3dMapping id="R1_frontLight04_right" node="0&gt;15|0|0|17|0|1|0|0|0|7|3" />
+    <i3dMapping id="R1_grabbingWheel" node="0&gt;15|0|0|17|0|1|0|4|0" />
+    <i3dMapping id="R1_grabbingWheelHydraulics" node="0&gt;15|0|0|17|0|1|0|5" />
+    <i3dMapping id="R1_grabbingWheelHydraulicsPunch" node="0&gt;15|0|0|17|0|1|0|5|0" />
+    <i3dMapping id="R1_grabbingWheelHydraulicsRef" node="0&gt;15|0|0|17|0|1|0|4|1" />
+    <i3dMapping id="R1_grabbingWheelMounting" node="0&gt;15|0|0|17|0|1|0|4" />
+    <i3dMapping id="R1_hoses" node="0&gt;15|0|0|17|1|0" />
+    <i3dMapping id="R1_hydraulicIn01" node="0&gt;15|0|0|17|0|6|0" />
+    <i3dMapping id="R1_hydraulicIn02" node="0&gt;15|0|0|17|0|6|2" />
+    <i3dMapping id="R1_hydraulicOut01" node="0&gt;15|0|0|17|0|6|1" />
+    <i3dMapping id="R1_hydraulics" node="0&gt;15|0|0|17|0|1" />
+    <i3dMapping id="R1_leftLiftingParts" node="0&gt;15|0|0|17|0|1|0|3|0" />
+    <i3dMapping id="R1_leftLiftingPartsOriArm" node="0&gt;15|0|0|17|0|1|0|3|0|0" />
+    <i3dMapping id="R1_leftLiftingPartsRef" node="0&gt;15|0|0|17|0|1|0|6|0" />
+    <i3dMapping id="R1_liftingArmFrame" node="0&gt;15|0|0|17|0|1|0|3" />
+    <i3dMapping id="R1_liftingArmFrameHydraulic" node="0&gt;15|0|0|17|0|1|0|3|2" />
+    <i3dMapping id="R1_liftingArmFrameHydraulicJoint" node="0&gt;15|0|0|17|0|1|0|3|2|1" />
+    <i3dMapping id="R1_liftingArmFrameHydraulicPunch" node="0&gt;15|0|0|17|0|1|0|3|2|0" />
+    <i3dMapping id="R1_liftingArmFrameHydraulicRef" node="0&gt;15|0|0|17|0|1|0|7" />
+    <i3dMapping id="R1_liftingPartsRefFrame" node="0&gt;15|0|0|17|0|1|0|8" />
+    <i3dMapping id="R1_liftingUnit" node="0&gt;15|0|0|17|0|1|0" />
+    <i3dMapping id="R1_liftingUnitBoneJoint" node="0&gt;15|0|0|17|0|1|0|13" />
+    <i3dMapping id="R1_liftingUnitHydraulics" node="0&gt;15|0|0|17|0|1|1" />
+    <i3dMapping id="R1_liftingUnitHydraulicsPunch" node="0&gt;15|0|0|17|0|1|1|0" />
+    <i3dMapping id="R1_liftingUnitHydraulicsRef" node="0&gt;15|0|0|17|0|1|0|9" />
+    <i3dMapping id="R1_lights_169" node="0&gt;15|0|0|17|0|7" />
+    <i3dMapping id="R1_lights_79" node="0&gt;15|0|0|17|0|1|0|0|0|7" />
+    <i3dMapping id="R1_morphMesh" node="0&gt;15|0|0|17|0|5|1" />
+    <i3dMapping id="R1_referencePoint" node="0&gt;15|0|0|17|0|1|0|0|0|1|2" />
+    <i3dMapping id="R1_rightLiftingParts" node="0&gt;15|0|0|17|0|1|0|3|1" />
+    <i3dMapping id="R1_rightLiftingPartsOriArm" node="0&gt;15|0|0|17|0|1|0|3|1|0" />
+    <i3dMapping id="R1_rightLiftingPartsRef" node="0&gt;15|0|0|17|0|1|0|6|1" />
+    <i3dMapping id="R1_rootJoint" node="0&gt;15|0|0|17|0|9" />
+    <i3dMapping id="R1_ropa_decals_177" node="0&gt;15|0|0|17|0|8|0" />
+    <i3dMapping id="R1_ropa_decals_93" node="0&gt;15|0|0|17|0|1|0|0|0|10" />
+    <i3dMapping id="R1_rotationElements" node="0&gt;15|0|0|17|0|1|0|4|0|0" />
+    <i3dMapping id="R1_rotationNode01" node="0&gt;15|0|0|17|0|2|0" />
+    <i3dMapping id="R1_rotationNode02" node="0&gt;15|0|0|17|0|2|1" />
+    <i3dMapping id="R1_rotationNode03" node="0&gt;15|0|0|17|0|2|2" />
+    <i3dMapping id="R1_rotationNode04" node="0&gt;15|0|0|17|0|2|3" />
+    <i3dMapping id="R1_rotationNode05" node="0&gt;15|0|0|17|0|2|4" />
+    <i3dMapping id="R1_rotationNode06" node="0&gt;15|0|0|17|0|2|5" />
+    <i3dMapping id="R1_rotationNode07" node="0&gt;15|0|0|17|0|2|6" />
+    <i3dMapping id="R1_rotationNode08" node="0&gt;15|0|0|17|0|2|7" />
+    <i3dMapping id="R1_rotationNode09" node="0&gt;15|0|0|17|0|2|8" />
+    <i3dMapping id="R1_rotationNode12" node="0&gt;15|0|0|17|0|2|9" />
+    <i3dMapping id="R1_rotationNode13" node="0&gt;15|0|0|17|0|2|10" />
+    <i3dMapping id="R1_rotationNode14" node="0&gt;15|0|0|17|0|2|11" />
+    <i3dMapping id="R1_rotationNode15" node="0&gt;15|0|0|17|0|2|12" />
+    <i3dMapping id="R1_rotationNode16" node="0&gt;15|0|0|17|0|2|13" />
+    <i3dMapping id="R1_rotationNodes" node="0&gt;15|0|0|17|0|2" />
+    <i3dMapping id="R1_rowDetectionHydraulics" node="0&gt;15|0|0|17|0|1|0|0|0|3" />
+    <i3dMapping id="R1_rowDetectionHydraulicsPunch" node="0&gt;15|0|0|17|0|1|0|0|0|3|0" />
+    <i3dMapping id="R1_rowDetectionHydraulicsRef" node="0&gt;15|0|0|17|0|1|0|0|0|2|1" />
+    <i3dMapping id="R1_rowDetectorArm1" node="0&gt;15|0|0|17|0|1|0|0|0|1" />
+    <i3dMapping id="R1_rowDetectorArm2" node="0&gt;15|0|0|17|0|1|0|0|0|1|0" />
+    <i3dMapping id="R1_rowDetectorArm3" node="0&gt;15|0|0|17|0|1|0|0|0|1|1" />
+    <i3dMapping id="R1_rowDetectorLiftingArm1" node="0&gt;15|0|0|17|0|1|0|0|0|2" />
+    <i3dMapping id="R1_rowDetectorLiftingArm1OriArm" node="0&gt;15|0|0|17|0|1|0|0|0|2|0" />
+    <i3dMapping id="R1_rowDetectorLiftingArm1RefFrame" node="0&gt;15|0|0|17|0|1|0|0|0|5" />
+    <i3dMapping id="R1_rowDetectors" node="0&gt;15|0|0|17|0|1|0|0|0|1|0|0" />
+    <i3dMapping id="R1_rrXL9_main_component1" node="0&gt;15|0|0|17" />
+    <i3dMapping id="R1_rrXL9_vis" node="0&gt;15|0|0|17|0" />
+    <i3dMapping id="R1_shakeRotatingPart" node="0&gt;15|0|0|17|0|1|0|6" />
+    <i3dMapping id="R1_sizeMarker" node="0&gt;15|0|0|17|0|4|1" />
+    <i3dMapping id="R1_sizeMarkerBack" node="0&gt;15|0|0|17|0|4|1|2" />
+    <i3dMapping id="R1_sizeMarkerLeft" node="0&gt;15|0|0|17|0|4|1|0" />
+    <i3dMapping id="R1_sizeMarkerRight" node="0&gt;15|0|0|17|0|4|1|1" />
+    <i3dMapping id="R1_skinnedMeshes" node="0&gt;15|0|0|17|1" />
+    <i3dMapping id="R1_soilEmitter" node="0&gt;15|0|0|17|0|5|0" />
+    <i3dMapping id="R1_sticker_decals_127" node="0&gt;15|0|0|17|0|1|0|11" />
+    <i3dMapping id="R1_sticker_decals_132" node="0&gt;15|0|0|17|0|1|1|1" />
+    <i3dMapping id="R1_sticker_decals_91" node="0&gt;15|0|0|17|0|1|0|0|0|8" />
+    <i3dMapping id="R1_turnLeft" node="0&gt;15|0|0|17|0|1|0|0|0|7|1|0" />
+    <i3dMapping id="R1_turnLights" node="0&gt;15|0|0|17|0|1|0|0|0|7|1" />
+    <i3dMapping id="R1_turnRight" node="0&gt;15|0|0|17|0|1|0|0|0|7|1|1" />
+    <i3dMapping id="R1_visuals" node="0&gt;15|0|0|17|0|8" />
+    <i3dMapping id="R1_wheelMountingBoneJoint" node="0&gt;15|0|0|17|0|1|0|4|2" />
+    <i3dMapping id="R1_workArea" node="0&gt;15|0|0|17|0|3" />
+    <i3dMapping id="R1_workAreaHeight" node="0&gt;15|0|0|17|0|3|2" />
+    <i3dMapping id="R1_workAreaStart" node="0&gt;15|0|0|17|0|3|0" />
+    <i3dMapping id="R1_workAreaWidth" node="0&gt;15|0|0|17|0|3|1" />
+    <i3dMapping id="R1_workingLightSquare_02_01" node="0&gt;15|0|0|17|0|7|0" />
+    <i3dMapping id="R1_workingLightSquare_02_02" node="0&gt;15|0|0|17|0|7|1" />
+    <i3dMapping id="R1_workingLightSquare_02_03" node="0&gt;15|0|0|17|0|7|2" />
+    <i3dMapping id="R1_workingLightSquare_02_04" node="0&gt;15|0|0|17|0|7|3" />
+    <i3dMapping id="R1_workingLightSquare_02_05" node="0&gt;15|0|0|17|0|7|4" />
+    <i3dMapping id="R1_workingLightSquare_02_06" node="0&gt;15|0|0|17|0|7|5" />
+    <i3dMapping id="R2_ai" node="0&gt;15|0|0|18|0|4" />
+    <i3dMapping id="R2_aiCollisionNode" node="0&gt;15|0|0|18|0|4|2" />
+    <i3dMapping id="R2_areaMarker" node="0&gt;15|0|0|18|0|4|0" />
+    <i3dMapping id="R2_areaMarkerBack" node="0&gt;15|0|0|18|0|4|0|2" />
+    <i3dMapping id="R2_areaMarkerLeft" node="0&gt;15|0|0|18|0|4|0|0" />
+    <i3dMapping id="R2_areaMarkerRight" node="0&gt;15|0|0|18|0|4|0|1" />
+    <i3dMapping id="R2_attacherJoint" node="0&gt;15|0|0|18|0|0|0" />
+    <i3dMapping id="R2_attacherJoints" node="0&gt;15|0|0|18|0|0" />
+    <i3dMapping id="R2_blades_103" node="0&gt;15|0|0|18|0|1|0|3|0|1" />
+    <i3dMapping id="R2_blades_107" node="0&gt;15|0|0|18|0|1|0|3|1|1" />
+    <i3dMapping id="R2_bolt_decals13" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|2" />
+    <i3dMapping id="R2_bolt_decals_104" node="0&gt;15|0|0|18|0|1|0|3|0|2" />
+    <i3dMapping id="R2_bolt_decals_108" node="0&gt;15|0|0|18|0|1|0|3|1|2" />
+    <i3dMapping id="R2_bolt_decals_117" node="0&gt;15|0|0|18|0|1|0|4|3" />
+    <i3dMapping id="R2_bolt_decals_126" node="0&gt;15|0|0|18|0|1|0|10" />
+    <i3dMapping id="R2_bolt_decals_15" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|0|1" />
+    <i3dMapping id="R2_bolt_decals_178" node="0&gt;15|0|0|18|0|8|1" />
+    <i3dMapping id="R2_bolt_decals_18" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|1|1" />
+    <i3dMapping id="R2_bolt_decals_19" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|2" />
+    <i3dMapping id="R2_bolt_decals_23" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|0|1" />
+    <i3dMapping id="R2_bolt_decals_26" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|1|1" />
+    <i3dMapping id="R2_bolt_decals_27" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|2" />
+    <i3dMapping id="R2_bolt_decals_31" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|0|1" />
+    <i3dMapping id="R2_bolt_decals_34" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|1|1" />
+    <i3dMapping id="R2_bolt_decals_39" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|0|1" />
+    <i3dMapping id="R2_bolt_decals_42" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|1|1" />
+    <i3dMapping id="R2_bolt_decals_43" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|2" />
+    <i3dMapping id="R2_bolt_decals_47" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|0|1" />
+    <i3dMapping id="R2_bolt_decals_50" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|1|1" />
+    <i3dMapping id="R2_bolt_decals_51" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|2" />
+    <i3dMapping id="R2_bolt_decals_65" node="0&gt;15|0|0|18|0|1|0|0|0|1|0|0|0" />
+    <i3dMapping id="R2_bolt_decals_74" node="0&gt;15|0|0|18|0|1|0|0|0|3|1" />
+    <i3dMapping id="R2_bolt_decals_92" node="0&gt;15|0|0|18|0|1|0|0|0|9" />
+    <i3dMapping id="R2_bolt_decals_97" node="0&gt;15|0|0|18|0|1|0|1|0" />
+    <i3dMapping id="R2_bottomArmLeftRef" node="0&gt;15|0|0|18|0|0|0|0" />
+    <i3dMapping id="R2_bottomArmRightRef" node="0&gt;15|0|0|18|0|0|0|1" />
+    <i3dMapping id="R2_chaffEmitter" node="0&gt;15|0|0|18|0|1|0|0|0|6|0" />
+    <i3dMapping id="R2_colPart01" node="0&gt;15|0|0|18|2|0" />
+    <i3dMapping id="R2_colPart_128" node="0&gt;15|0|0|18|0|1|0|12" />
+    <i3dMapping id="R2_colPart_66" node="0&gt;15|0|0|18|0|1|0|0|0|1|0|0|1" />
+    <i3dMapping id="R2_colPart_94" node="0&gt;15|0|0|18|0|1|0|0|0|11" />
+    <i3dMapping id="R2_collisions" node="0&gt;15|0|0|18|2" />
+    <i3dMapping id="R2_connectionHoses" node="0&gt;15|0|0|18|0|6" />
+    <i3dMapping id="R2_cutter09" node="0&gt;15|0|0|18|0|1|0|0|0|0|4" />
+    <i3dMapping id="R2_cutter09CutterArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|1" />
+    <i3dMapping id="R2_cutter09OrientationArm1" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|0|0" />
+    <i3dMapping id="R2_cutter09OrientationArm2" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|1|0" />
+    <i3dMapping id="R2_cutter09Ref" node="0&gt;15|0|0|18|0|1|0|0|0|0|9|0" />
+    <i3dMapping id="R2_cutter09RefRot" node="0&gt;15|0|0|18|0|1|0|0|0|0|9" />
+    <i3dMapping id="R2_cutter09SensorArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|4|0" />
+    <i3dMapping id="R2_cutter12" node="0&gt;15|0|0|18|0|1|0|0|0|0|0" />
+    <i3dMapping id="R2_cutter12CutterArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|1" />
+    <i3dMapping id="R2_cutter12OrientationArm1" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|0|0" />
+    <i3dMapping id="R2_cutter12OrientationArm2" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|1|0" />
+    <i3dMapping id="R2_cutter12Ref" node="0&gt;15|0|0|18|0|1|0|0|0|0|5|0" />
+    <i3dMapping id="R2_cutter12RefRot" node="0&gt;15|0|0|18|0|1|0|0|0|0|5" />
+    <i3dMapping id="R2_cutter12SensorArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|0|0" />
+    <i3dMapping id="R2_cutter34" node="0&gt;15|0|0|18|0|1|0|0|0|0|1" />
+    <i3dMapping id="R2_cutter34CutterArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|1" />
+    <i3dMapping id="R2_cutter34OrientationArm1" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|0|0" />
+    <i3dMapping id="R2_cutter34OrientationArm2" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|1|0" />
+    <i3dMapping id="R2_cutter34Ref" node="0&gt;15|0|0|18|0|1|0|0|0|0|6|0" />
+    <i3dMapping id="R2_cutter34RefRot" node="0&gt;15|0|0|18|0|1|0|0|0|0|6" />
+    <i3dMapping id="R2_cutter34SensorArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|1|0" />
+    <i3dMapping id="R2_cutter56" node="0&gt;15|0|0|18|0|1|0|0|0|0|2" />
+    <i3dMapping id="R2_cutter56CutterArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|1" />
+    <i3dMapping id="R2_cutter56OrientationArm1" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|0|0" />
+    <i3dMapping id="R2_cutter56OrientationArm2" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|1|0" />
+    <i3dMapping id="R2_cutter56Ref" node="0&gt;15|0|0|18|0|1|0|0|0|0|7|0" />
+    <i3dMapping id="R2_cutter56RefRot" node="0&gt;15|0|0|18|0|1|0|0|0|0|7" />
+    <i3dMapping id="R2_cutter56SensorArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|2|0" />
+    <i3dMapping id="R2_cutter78" node="0&gt;15|0|0|18|0|1|0|0|0|0|3" />
+    <i3dMapping id="R2_cutter78CutterArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|1" />
+    <i3dMapping id="R2_cutter78OrientationArm1" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|0|0" />
+    <i3dMapping id="R2_cutter78OrientationArm2" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|1|0" />
+    <i3dMapping id="R2_cutter78Ref" node="0&gt;15|0|0|18|0|1|0|0|0|0|8|0" />
+    <i3dMapping id="R2_cutter78RefRot" node="0&gt;15|0|0|18|0|1|0|0|0|0|8" />
+    <i3dMapping id="R2_cutter78SensorArm" node="0&gt;15|0|0|18|0|1|0|0|0|0|3|0" />
+    <i3dMapping id="R2_cutters" node="0&gt;15|0|0|18|0|1|0|0|0|0" />
+    <i3dMapping id="R2_defaultLights" node="0&gt;15|0|0|18|0|1|0|0|0|7|0" />
+    <i3dMapping id="R2_defoliator" node="0&gt;15|0|0|18|0|1|0|0|0" />
+    <i3dMapping id="R2_defoliatorArm1" node="0&gt;15|0|0|18|0|1|0|0" />
+    <i3dMapping id="R2_defoliatorArm2" node="0&gt;15|0|0|18|0|1|0|1" />
+    <i3dMapping id="R2_defoliatorArm2Hydraulics" node="0&gt;15|0|0|18|0|1|0|2" />
+    <i3dMapping id="R2_defoliatorJoint" node="0&gt;15|0|0|18|0|1|0|0|0|12" />
+    <i3dMapping id="R2_defoliatorRotator" node="0&gt;15|0|0|18|0|1|0|0|0|4" />
+    <i3dMapping id="R2_effects_162" node="0&gt;15|0|0|18|0|5" />
+    <i3dMapping id="R2_effects_77" node="0&gt;15|0|0|18|0|1|0|0|0|6" />
+    <i3dMapping id="R2_exteriorMesh15" node="0&gt;15|0|0|18|0|1|0|2|0" />
+    <i3dMapping id="R2_frontLight04_left" node="0&gt;15|0|0|18|0|1|0|0|0|7|2" />
+    <i3dMapping id="R2_frontLight04_right" node="0&gt;15|0|0|18|0|1|0|0|0|7|3" />
+    <i3dMapping id="R2_grabbingWheel" node="0&gt;15|0|0|18|0|1|0|4|0" />
+    <i3dMapping id="R2_grabbingWheelHydraulics" node="0&gt;15|0|0|18|0|1|0|5" />
+    <i3dMapping id="R2_grabbingWheelHydraulicsPunch" node="0&gt;15|0|0|18|0|1|0|5|0" />
+    <i3dMapping id="R2_grabbingWheelHydraulicsRef" node="0&gt;15|0|0|18|0|1|0|4|1" />
+    <i3dMapping id="R2_grabbingWheelMounting" node="0&gt;15|0|0|18|0|1|0|4" />
+    <i3dMapping id="R2_hoses" node="0&gt;15|0|0|18|1|0" />
+    <i3dMapping id="R2_hydraulicIn01" node="0&gt;15|0|0|18|0|6|0" />
+    <i3dMapping id="R2_hydraulicIn02" node="0&gt;15|0|0|18|0|6|2" />
+    <i3dMapping id="R2_hydraulicOut01" node="0&gt;15|0|0|18|0|6|1" />
+    <i3dMapping id="R2_hydraulics" node="0&gt;15|0|0|18|0|1" />
+    <i3dMapping id="R2_leftLiftingParts" node="0&gt;15|0|0|18|0|1|0|3|0" />
+    <i3dMapping id="R2_leftLiftingPartsOriArm" node="0&gt;15|0|0|18|0|1|0|3|0|0" />
+    <i3dMapping id="R2_leftLiftingPartsRef" node="0&gt;15|0|0|18|0|1|0|6|0" />
+    <i3dMapping id="R2_liftingArmFrame" node="0&gt;15|0|0|18|0|1|0|3" />
+    <i3dMapping id="R2_liftingArmFrameHydraulic" node="0&gt;15|0|0|18|0|1|0|3|2" />
+    <i3dMapping id="R2_liftingArmFrameHydraulicJoint" node="0&gt;15|0|0|18|0|1|0|3|2|1" />
+    <i3dMapping id="R2_liftingArmFrameHydraulicPunch" node="0&gt;15|0|0|18|0|1|0|3|2|0" />
+    <i3dMapping id="R2_liftingArmFrameHydraulicRef" node="0&gt;15|0|0|18|0|1|0|7" />
+    <i3dMapping id="R2_liftingPartsRefFrame" node="0&gt;15|0|0|18|0|1|0|8" />
+    <i3dMapping id="R2_liftingUnit" node="0&gt;15|0|0|18|0|1|0" />
+    <i3dMapping id="R2_liftingUnitBoneJoint" node="0&gt;15|0|0|18|0|1|0|13" />
+    <i3dMapping id="R2_liftingUnitHydraulics" node="0&gt;15|0|0|18|0|1|1" />
+    <i3dMapping id="R2_liftingUnitHydraulicsPunch" node="0&gt;15|0|0|18|0|1|1|0" />
+    <i3dMapping id="R2_liftingUnitHydraulicsRef" node="0&gt;15|0|0|18|0|1|0|9" />
+    <i3dMapping id="R2_lights_169" node="0&gt;15|0|0|18|0|7" />
+    <i3dMapping id="R2_lights_79" node="0&gt;15|0|0|18|0|1|0|0|0|7" />
+    <i3dMapping id="R2_morphMesh" node="0&gt;15|0|0|18|0|5|1" />
+    <i3dMapping id="R2_referencePoint" node="0&gt;15|0|0|18|0|1|0|0|0|1|2" />
+    <i3dMapping id="R2_rightLiftingParts" node="0&gt;15|0|0|18|0|1|0|3|1" />
+    <i3dMapping id="R2_rightLiftingPartsOriArm" node="0&gt;15|0|0|18|0|1|0|3|1|0" />
+    <i3dMapping id="R2_rightLiftingPartsRef" node="0&gt;15|0|0|18|0|1|0|6|1" />
+    <i3dMapping id="R2_rootJoint" node="0&gt;15|0|0|18|0|9" />
+    <i3dMapping id="R2_ropa_decals_177" node="0&gt;15|0|0|18|0|8|0" />
+    <i3dMapping id="R2_ropa_decals_93" node="0&gt;15|0|0|18|0|1|0|0|0|10" />
+    <i3dMapping id="R2_rotationElements" node="0&gt;15|0|0|18|0|1|0|4|0|0" />
+    <i3dMapping id="R2_rotationNode01" node="0&gt;15|0|0|18|0|2|0" />
+    <i3dMapping id="R2_rotationNode02" node="0&gt;15|0|0|18|0|2|1" />
+    <i3dMapping id="R2_rotationNode03" node="0&gt;15|0|0|18|0|2|2" />
+    <i3dMapping id="R2_rotationNode04" node="0&gt;15|0|0|18|0|2|3" />
+    <i3dMapping id="R2_rotationNode05" node="0&gt;15|0|0|18|0|2|4" />
+    <i3dMapping id="R2_rotationNode06" node="0&gt;15|0|0|18|0|2|5" />
+    <i3dMapping id="R2_rotationNode07" node="0&gt;15|0|0|18|0|2|6" />
+    <i3dMapping id="R2_rotationNode08" node="0&gt;15|0|0|18|0|2|7" />
+    <i3dMapping id="R2_rotationNode09" node="0&gt;15|0|0|18|0|2|8" />
+    <i3dMapping id="R2_rotationNode12" node="0&gt;15|0|0|18|0|2|9" />
+    <i3dMapping id="R2_rotationNode13" node="0&gt;15|0|0|18|0|2|10" />
+    <i3dMapping id="R2_rotationNode14" node="0&gt;15|0|0|18|0|2|11" />
+    <i3dMapping id="R2_rotationNode15" node="0&gt;15|0|0|18|0|2|12" />
+    <i3dMapping id="R2_rotationNode16" node="0&gt;15|0|0|18|0|2|13" />
+    <i3dMapping id="R2_rotationNodes" node="0&gt;15|0|0|18|0|2" />
+    <i3dMapping id="R2_rowDetectionHydraulics" node="0&gt;15|0|0|18|0|1|0|0|0|3" />
+    <i3dMapping id="R2_rowDetectionHydraulicsPunch" node="0&gt;15|0|0|18|0|1|0|0|0|3|0" />
+    <i3dMapping id="R2_rowDetectionHydraulicsRef" node="0&gt;15|0|0|18|0|1|0|0|0|2|1" />
+    <i3dMapping id="R2_rowDetectorArm1" node="0&gt;15|0|0|18|0|1|0|0|0|1" />
+    <i3dMapping id="R2_rowDetectorArm2" node="0&gt;15|0|0|18|0|1|0|0|0|1|0" />
+    <i3dMapping id="R2_rowDetectorArm3" node="0&gt;15|0|0|18|0|1|0|0|0|1|1" />
+    <i3dMapping id="R2_rowDetectorLiftingArm1" node="0&gt;15|0|0|18|0|1|0|0|0|2" />
+    <i3dMapping id="R2_rowDetectorLiftingArm1OriArm" node="0&gt;15|0|0|18|0|1|0|0|0|2|0" />
+    <i3dMapping id="R2_rowDetectorLiftingArm1RefFrame" node="0&gt;15|0|0|18|0|1|0|0|0|5" />
+    <i3dMapping id="R2_rowDetectors" node="0&gt;15|0|0|18|0|1|0|0|0|1|0|0" />
+    <i3dMapping id="R2_rrXL9_main_component1" node="0&gt;15|0|0|18" />
+    <i3dMapping id="R2_rrXL9_vis" node="0&gt;15|0|0|18|0" />
+    <i3dMapping id="R2_shakeRotatingPart" node="0&gt;15|0|0|18|0|1|0|6" />
+    <i3dMapping id="R2_sizeMarker" node="0&gt;15|0|0|18|0|4|1" />
+    <i3dMapping id="R2_sizeMarkerBack" node="0&gt;15|0|0|18|0|4|1|2" />
+    <i3dMapping id="R2_sizeMarkerLeft" node="0&gt;15|0|0|18|0|4|1|0" />
+    <i3dMapping id="R2_sizeMarkerRight" node="0&gt;15|0|0|18|0|4|1|1" />
+    <i3dMapping id="R2_skinnedMeshes" node="0&gt;15|0|0|18|1" />
+    <i3dMapping id="R2_soilEmitter" node="0&gt;15|0|0|18|0|5|0" />
+    <i3dMapping id="R2_sticker_decals_127" node="0&gt;15|0|0|18|0|1|0|11" />
+    <i3dMapping id="R2_sticker_decals_132" node="0&gt;15|0|0|18|0|1|1|1" />
+    <i3dMapping id="R2_sticker_decals_91" node="0&gt;15|0|0|18|0|1|0|0|0|8" />
+    <i3dMapping id="R2_turnLeft" node="0&gt;15|0|0|18|0|1|0|0|0|7|1|0" />
+    <i3dMapping id="R2_turnLights" node="0&gt;15|0|0|18|0|1|0|0|0|7|1" />
+    <i3dMapping id="R2_turnRight" node="0&gt;15|0|0|18|0|1|0|0|0|7|1|1" />
+    <i3dMapping id="R2_visuals" node="0&gt;15|0|0|18|0|8" />
+    <i3dMapping id="R2_wheelMountingBoneJoint" node="0&gt;15|0|0|18|0|1|0|4|2" />
+    <i3dMapping id="R2_workArea" node="0&gt;15|0|0|18|0|3" />
+    <i3dMapping id="R2_workAreaHeight" node="0&gt;15|0|0|18|0|3|2" />
+    <i3dMapping id="R2_workAreaStart" node="0&gt;15|0|0|18|0|3|0" />
+    <i3dMapping id="R2_workAreaWidth" node="0&gt;15|0|0|18|0|3|1" />
+    <i3dMapping id="R2_workingLightSquare_02_01" node="0&gt;15|0|0|18|0|7|0" />
+    <i3dMapping id="R2_workingLightSquare_02_02" node="0&gt;15|0|0|18|0|7|1" />
+    <i3dMapping id="R2_workingLightSquare_02_03" node="0&gt;15|0|0|18|0|7|2" />
+    <i3dMapping id="R2_workingLightSquare_02_04" node="0&gt;15|0|0|18|0|7|3" />
+    <i3dMapping id="R2_workingLightSquare_02_05" node="0&gt;15|0|0|18|0|7|4" />
+    <i3dMapping id="R2_workingLightSquare_02_06" node="0&gt;15|0|0|18|0|7|5" />
+    <i3dMapping id="centre" node="0&gt;0" />
+    <i3dMapping id="centre_seven_tubes_mirrored" node="0&gt;1" />
+    <i3dMapping id="centre_skin0" node="0&gt;0|0" />
+    <i3dMapping id="centre_skin1" node="0&gt;0|1" />
+    <i3dMapping id="centre_skin2" node="0&gt;0|2" />
+    <i3dMapping id="gmAnchorCheekL-1" node="0&gt;2" />
+    <i3dMapping id="gmAnchorCheekL1" node="0&gt;3" />
+    <i3dMapping id="gmAnchorCheekR-1" node="0&gt;4" />
+    <i3dMapping id="gmAnchorCheekR1" node="0&gt;5" />
+    <i3dMapping id="gmAnchorPinL" node="0&gt;6" />
+    <i3dMapping id="gmAnchorPinR" node="0&gt;7" />
+    <i3dMapping id="gmBarrelL" node="0&gt;17|0" />
+    <i3dMapping id="gmBarrelR" node="0&gt;18|0" />
+    <i3dMapping id="gmFlangeL" node="0&gt;14|0|0|0" />
+    <i3dMapping id="gmFlangeR" node="0&gt;15|0|0|0" />
+    <i3dMapping id="gmHingeL" node="0&gt;14|0|0" />
+    <i3dMapping id="gmHingeR" node="0&gt;15|0|0" />
+    <i3dMapping id="gmHoopEyeL" node="0&gt;14|0|0|1" />
+    <i3dMapping id="gmHoopEyeR" node="0&gt;15|0|0|1" />
+    <i3dMapping id="gmHoopL" node="0&gt;14|0|0|2" />
+    <i3dMapping id="gmHoopR" node="0&gt;15|0|0|2" />
+    <i3dMapping id="gmPinCheekL-1" node="0&gt;8" />
+    <i3dMapping id="gmPinCheekL1" node="0&gt;9" />
+    <i3dMapping id="gmPinCheekR-1" node="0&gt;10" />
+    <i3dMapping id="gmPinCheekR1" node="0&gt;11" />
+    <i3dMapping id="gmPinL" node="0&gt;12" />
+    <i3dMapping id="gmPinR" node="0&gt;13" />
+    <i3dMapping id="gmRodLugL" node="0&gt;14|0|0|3" />
+    <i3dMapping id="gmRodLugR" node="0&gt;15|0|0|3" />
+    <i3dMapping id="gmRodPinL" node="0&gt;14|0|0|4" />
+    <i3dMapping id="gmRodPinR" node="0&gt;15|0|0|4" />
+    <i3dMapping id="gmRod_L" node="0&gt;17|1|0" />
+    <i3dMapping id="gmRod_R" node="0&gt;18|1|0" />
+    <i3dMapping id="mk2FoldFrameL" node="0&gt;14" />
+    <i3dMapping id="mk2FoldFrameR" node="0&gt;15" />
+    <i3dMapping id="mk2FoldJointL" node="0&gt;14|0" />
+    <i3dMapping id="mk2FoldJointR" node="0&gt;15|0" />
+    <i3dMapping id="mk2RamAimL" node="0&gt;17" />
+    <i3dMapping id="mk2RamAimR" node="0&gt;18" />
+    <i3dMapping id="mk2RamRodStretchL" node="0&gt;17|1" />
+    <i3dMapping id="mk2RamRodStretchR" node="0&gt;18|1" />
+    <i3dMapping id="rrXL9MK2" node="0&gt;" />
+    <i3dMapping id="wbBoltL" node="0&gt;14|0|0|5" />
+    <i3dMapping id="wbBoltL.001" node="0&gt;14|0|0|6" />
+    <i3dMapping id="wbBoltL.002" node="0&gt;14|0|0|7" />
+    <i3dMapping id="wbBoltL.003" node="0&gt;14|0|0|8" />
+    <i3dMapping id="wbBoltR" node="0&gt;15|0|0|5" />
+    <i3dMapping id="wbBoltR.001" node="0&gt;15|0|0|6" />
+    <i3dMapping id="wbBoltR.002" node="0&gt;15|0|0|7" />
+    <i3dMapping id="wbBoltR.003" node="0&gt;15|0|0|8" />
+    <i3dMapping id="wbCheekRL" node="0&gt;14|0|0|9" />
+    <i3dMapping id="wbCheekRR" node="0&gt;15|0|0|9" />
+    <i3dMapping id="wbFrontAngleL" node="0&gt;14|0|0|10" />
+    <i3dMapping id="wbFrontAngleR" node="0&gt;15|0|0|10" />
+    <i3dMapping id="wbFrontLowL" node="0&gt;14|0|0|11" />
+    <i3dMapping id="wbFrontLowR" node="0&gt;15|0|0|11" />
+    <i3dMapping id="wbGussetL" node="0&gt;14|0|0|12" />
+    <i3dMapping id="wbGussetR" node="0&gt;15|0|0|12" />
+    <i3dMapping id="wbTopL" node="0&gt;14|0|0|13" />
+    <i3dMapping id="wbTopR" node="0&gt;15|0|0|13" />
+    <i3dMapping id="wbWeldL" node="0&gt;14|0|0|14" />
+    <i3dMapping id="wbWeldR" node="0&gt;15|0|0|14" />
+    <i3dMapping id="wingL_body" node="0&gt;14|0|0|15" />
+    <i3dMapping id="wingL_body_skin0" node="0&gt;14|0|0|15|0" />
+    <i3dMapping id="wingL_body_skin1" node="0&gt;14|0|0|15|1" />
+    <i3dMapping id="wingL_body_skin2" node="0&gt;14|0|0|15|2" />
+    <i3dMapping id="wingL_strip" node="0&gt;14|0|0|16" />
+    <i3dMapping id="wingR_body" node="0&gt;15|0|0|15" />
+    <i3dMapping id="wingR_body_skin0" node="0&gt;15|0|0|15|0" />
+    <i3dMapping id="wingR_body_skin1" node="0&gt;15|0|0|15|1" />
+    <i3dMapping id="wingR_strip" node="0&gt;15|0|0|16" />
+    <i3dMapping id="rrXL9MK2_main_component1" node="0&gt;" />
+    <i3dMapping id="mk2CollisionTopperL1" node="0&gt;14|0|0|17|0|1|0|0|0|13" />
+    <i3dMapping id="mk2CollisionSkidL1" node="0&gt;14|0|0|17|0|1|0|3|3" />
+    <i3dMapping id="mk2CollisionRearL1" node="0&gt;14|0|0|17|3" />
+    <i3dMapping id="mk2CollisionTopperL2" node="0&gt;14|0|0|18|0|1|0|0|0|13" />
+    <i3dMapping id="mk2CollisionSkidL2" node="0&gt;14|0|0|18|0|1|0|3|3" />
+    <i3dMapping id="mk2CollisionRearL2" node="0&gt;14|0|0|18|3" />
+    <i3dMapping id="mk2CollisionTopperR1" node="0&gt;15|0|0|17|0|1|0|0|0|13" />
+    <i3dMapping id="mk2CollisionSkidR1" node="0&gt;15|0|0|17|0|1|0|3|3" />
+    <i3dMapping id="mk2CollisionRearR1" node="0&gt;15|0|0|17|3" />
+    <i3dMapping id="mk2CollisionTopperR2" node="0&gt;15|0|0|18|0|1|0|0|0|13" />
+    <i3dMapping id="mk2CollisionSkidR2" node="0&gt;15|0|0|18|0|1|0|3|3" />
+    <i3dMapping id="mk2CollisionRearR2" node="0&gt;15|0|0|18|3" />
+    <i3dMapping id="mk2CollisionTopperC" node="0&gt;16|0|1|0|0|0|13" />
+    <i3dMapping id="mk2CollisionSkidC" node="0&gt;16|0|1|0|3|3" />
+    <i3dMapping id="mk2WorkStartL" node="0&gt;14|0|0|19" />
+    <i3dMapping id="mk2WorkWidthL" node="0&gt;14|0|0|20" />
+    <i3dMapping id="mk2WorkHeightL" node="0&gt;14|0|0|21" />
+    <i3dMapping id="mk2GroundL" node="0&gt;14|0|0|22" />
+    <i3dMapping id="mk2SugarcaneCutterEffectLeftL" node="0&gt;14|0|0|23" />
+    <i3dMapping id="mk2SugarcaneCutterEffectRightL" node="0&gt;14|0|0|24" />
+    <i3dMapping id="mk2SugarcanePrepareEffectLeftL" node="0&gt;14|0|0|25" />
+    <i3dMapping id="mk2SugarcanePrepareEffectRightL" node="0&gt;14|0|0|26" />
+    <i3dMapping id="mk2WorkStartR" node="0&gt;15|0|0|19" />
+    <i3dMapping id="mk2WorkWidthR" node="0&gt;15|0|0|20" />
+    <i3dMapping id="mk2WorkHeightR" node="0&gt;15|0|0|21" />
+    <i3dMapping id="mk2GroundR" node="0&gt;15|0|0|22" />
+    <i3dMapping id="mk2SugarcaneCutterEffectLeftR" node="0&gt;15|0|0|23" />
+    <i3dMapping id="mk2SugarcaneCutterEffectRightR" node="0&gt;15|0|0|24" />
+    <i3dMapping id="mk2SugarcanePrepareEffectLeftR" node="0&gt;15|0|0|25" />
+    <i3dMapping id="mk2SugarcanePrepareEffectRightR" node="0&gt;15|0|0|26" />
+    <i3dMapping id="mk2WorkStartC" node="0&gt;19" />
+    <i3dMapping id="mk2WorkWidthC" node="0&gt;20" />
+    <i3dMapping id="mk2WorkHeightC" node="0&gt;21" />
+    <i3dMapping id="mk2GroundC" node="0&gt;22" />
+    <i3dMapping id="mk2SugarcaneCutterEffectLeftC" node="0&gt;23" />
+    <i3dMapping id="mk2SugarcaneCutterEffectRightC" node="0&gt;24" />
+    <i3dMapping id="mk2SugarcanePrepareEffectLeftC" node="0&gt;25" />
+    <i3dMapping id="mk2SugarcanePrepareEffectRightC" node="0&gt;26" />
+    <i3dMapping id="mk2AreaLeft" node="0&gt;27" />
+    <i3dMapping id="mk2AreaRight" node="0&gt;28" />
+    <i3dMapping id="mk2AreaBack" node="0&gt;29" />
+    <i3dMapping id="mk2SizeLeft" node="0&gt;30" />
+    <i3dMapping id="mk2SizeRight" node="0&gt;31" />
+    <i3dMapping id="mk2SizeBack" node="0&gt;32" />
+    <i3dMapping id="mk2AICollision" node="0&gt;33" />
+    <i3dMapping id="C_frontLightLow" node="0&gt;16|0|1|0|0|0|7|0|0" />
+    <i3dMapping id="C_frontLightHigh" node="0&gt;16|0|1|0|0|0|7|0|1" />
+    <i3dMapping id="C_frontLightHigh2" node="0&gt;16|0|1|0|0|0|7|0|1|0" />
+    <i3dMapping id="C_turnLightLeftFront" node="0&gt;16|0|1|0|0|0|7|1|0|0" />
+    <i3dMapping id="C_turnLightRightFront" node="0&gt;16|0|1|0|0|0|7|1|1|0" />
+  </i3dMappings>
+  <annotation>RRXL9 MK2 staged configuration, steps 2–4; full vehicle/shop integration pending.</annotation>
+  <workAreas>
+    <workArea type="fruitPreparer" functionName="processFruitPreparerArea" disableBackwards="false">
+      <area startNode="mk2WorkStartC" widthNode="mk2WorkWidthC" heightNode="mk2WorkHeightC" />
+      <groundReferenceNode index="1" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="cutter" functionName="processCutterArea">
+      <area startNode="mk2WorkStartC" widthNode="mk2WorkWidthC" heightNode="mk2WorkHeightC" />
+      <groundReferenceNode index="1" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="haulmDrop" functionName="processHaulmDropArea" requiresGroundContact="false" disableBackwards="false" needsSetIsTurnedOn="false" requiresOwnedFarmland="false">
+      <area startNode="mk2WorkStartC" widthNode="mk2WorkWidthC" heightNode="mk2WorkHeightC" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="fruitPreparer" functionName="processFruitPreparerArea" disableBackwards="false">
+      <area startNode="mk2WorkStartL" widthNode="mk2WorkWidthL" heightNode="mk2WorkHeightL" />
+      <groundReferenceNode index="2" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="cutter" functionName="processCutterArea">
+      <area startNode="mk2WorkStartL" widthNode="mk2WorkWidthL" heightNode="mk2WorkHeightL" />
+      <groundReferenceNode index="2" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="haulmDrop" functionName="processHaulmDropArea" requiresGroundContact="false" disableBackwards="false" needsSetIsTurnedOn="false" requiresOwnedFarmland="false">
+      <area startNode="mk2WorkStartL" widthNode="mk2WorkWidthL" heightNode="mk2WorkHeightL" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="fruitPreparer" functionName="processFruitPreparerArea" disableBackwards="false">
+      <area startNode="mk2WorkStartR" widthNode="mk2WorkWidthR" heightNode="mk2WorkHeightR" />
+      <groundReferenceNode index="3" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="cutter" functionName="processCutterArea">
+      <area startNode="mk2WorkStartR" widthNode="mk2WorkWidthR" heightNode="mk2WorkHeightR" />
+      <groundReferenceNode index="3" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+    <workArea type="haulmDrop" functionName="processHaulmDropArea" requiresGroundContact="false" disableBackwards="false" needsSetIsTurnedOn="false" requiresOwnedFarmland="false">
+      <area startNode="mk2WorkStartR" widthNode="mk2WorkWidthR" heightNode="mk2WorkHeightR" />
+      <folding minLimit="0" maxLimit="0" />
+      <onlyActiveWhenLowered value="true" />
+    </workArea>
+  </workAreas>
+  <groundReferenceNodes>
+    <groundReferenceNode node="mk2GroundC" threshold=".4" onlyActiveWhenLowered="true" />
+    <groundReferenceNode node="mk2GroundL" threshold=".4" onlyActiveWhenLowered="true" />
+    <groundReferenceNode node="mk2GroundR" threshold=".4" onlyActiveWhenLowered="true" />
+  </groundReferenceNodes>
+  <turnOnVehicle turnOffIfNotAllowed="true" turnedOnByAttacherVehicle="true">
+    <sounds>
+      <start template="harvesterToolRopaStart" volumeScale="1.3" />
+      <work template="harvesterToolRopaWork" volumeScale="1.3" />
+      <stop template="harvesterToolRopaStop" volumeScale="1.3" />
+    </sounds>
+  </turnOnVehicle>
+  <proBeltMaterials>
+    <fillType name="CARROT" dirt="effects/belt/carrot/carrotDirt_diffuse.dds" clean="effects/belt/carrot/carrotClean_diffuse.dds" normal="effects/belt/carrot/carrot_normal.dds" specular="effects/belt/carrot/carrot_specular.dds" />
+    <fillType name="PARSNIP" dirt="effects/belt/parsnip/parsnipDirt_diffuse.dds" clean="effects/belt/parsnip/parsnipClean_diffuse.dds" normal="effects/belt/parsnip/parsnip_normal.dds" specular="effects/belt/parsnip/parsnip_specular.dds" />
+    <fillType name="GREENBEAN" dirt="effects/belt/greenbean/greenbeanDirt_diffuse.dds" clean="effects/belt/greenbean/greenbeanClean_diffuse.dds" normal="effects/belt/greenbean/greenbean_normal.dds" specular="effects/belt/greenbean/greenbean_specular.dds" />
+    <fillType name="PEA" dirt="effects/belt/pea/peaDirt_diffuse.dds" clean="effects/belt/pea/peaClean_diffuse.dds" normal="effects/belt/pea/pea_normal.dds" specular="effects/belt/pea/pea_specular.dds" />
+    <fillType name="SPINACH" dirt="effects/belt/spinach/spinachDirt_diffuse.dds" clean="effects/belt/spinach/spinachClean_diffuse.dds" normal="effects/belt/spinach/spinach_normal.dds" specular="effects/belt/spinach/spinach_specular.dds" />
+    <fillType name="SUGARCANE" dirt="effects/belt/sugarcane/sugarCaneDirt_diffuse.dds" clean="effects/belt/sugarcane/sugarCaneClean_diffuse.dds" normal="effects/belt/sugarcane/sugarCane_normal.dds" specular="effects/belt/sugarcane/sugarCane_specular.dds" />
+  </proBeltMaterials>
+  <ai>
+    <areaMarkers leftNode="mk2AreaLeft" rightNode="mk2AreaRight" backNode="mk2AreaBack" />
+    <sizeMarkers leftNode="mk2SizeLeft" rightNode="mk2SizeRight" backNode="mk2SizeBack" />
+    <collisionTrigger node="mk2AICollision" width="10.7" height="5.6" />
+    <overlap value="0" />
+    <agentAttachment width="10.7" height="5.6" length="5.0" lengthOffset="-0.35" />
+  </ai>
+</vehicle>
