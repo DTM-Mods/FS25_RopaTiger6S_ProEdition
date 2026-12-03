@@ -11,7 +11,7 @@ What to enter in the GIANTS ModHub upload form for this mod. Each text box below
 | Title English | Ropa Tiger 6S ProEdition |
 | Title German | Ropa Tiger 6S ProEdition |
 | Title French | Ropa Tiger 6S ProEdition |
-| Version | `1` `2` `1` `1` |
+| Version | `1` `2` `1` `4` |
 | Author | DTM Mods, PropaineX |
 | Manufacturer | Ropa |
 | Category 1 | Rootcrops > Beet Harvesters |
