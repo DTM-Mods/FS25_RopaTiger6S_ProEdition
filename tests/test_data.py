@@ -231,6 +231,31 @@ def test_docs():
     check("(%s, %s or %s)" % tuple(tints) in readme, "MOD-160 the README's window tints Light, Medium or Dark")
 
 
+def test_modhub_sheet():
+    from PIL import Image
+    sheet = read("modhub/README.md")
+    title = en(MD.find("title"))
+    rows = dict(re.findall(r"^\| ([^|]+?) \| ([^|]+?) \|$", sheet, re.M))
+    check(all(rows.get("Title %s" % lang) == title for lang in ("English", "German", "French"))
+          and all(re.search(r"^## Title %s\n```text\n%s\n```" % (lang, re.escape(title)), sheet, re.M)
+                  for lang in ("English", "German", "French")),
+          "MOD-170 the ModHub sheet gives modDesc's title for English, German and French")
+    check(rows.get("Author") == MD.findtext("author"), "MOD-170 the ModHub sheet names modDesc's author")
+    boxes = " ".join("`%s`" % d for d in MD.findtext("version").split("."))
+    check(rows.get("Version") == boxes, "MOD-170 the ModHub sheet gives modDesc's version %s (got %s)"
+          % (boxes, rows.get("Version")))
+    for lang, text in (("English", en(MD.find("description"))), ("German", de(MD.find("description")))):
+        body = text.strip().split("\n\nChangelog")[0].strip()
+        m = re.search(r"^## Description %s\n```text\n(.*?)\n```" % lang, sheet, re.M | re.S)
+        check(m is not None and m.group(1).strip() == body,
+              "MOD-170 the ModHub sheet's %s description is modDesc's without the changelog" % lang)
+    check(Image.open(path("modhub", "icon_512.png")).size == (512, 512), "MOD-170 the ModHub icon is 512x512")
+    shots = sorted(f for f in os.listdir(path("modhub", "screenshots")) if f.endswith(".jpg"))
+    check(shots == ["%d.jpg" % i for i in range(1, 7)]
+          and all(Image.open(path("modhub", "screenshots", f)).size == (1600, 900) for f in shots),
+          "MOD-170 six ModHub screenshots 1.jpg to 6.jpg, 1600x900")
+
+
 def test_zip():
     build = read(".github/workflows/build.yml")
     readme = read("README.md")
@@ -544,6 +569,12 @@ def test_tiger_wheels():
     check(len(comp) == 3 and all(c.get("maxAngle") == "8" for c in comp)
           and [(c.get("wheel1"), c.get("wheel2")) for c in comp] == [("1", "2"), ("3", "4"), ("5", "6")],
           "TIGER-140 slope compensation on three axles, 8 degrees")
+    parts = [(p.get("linkNode"), p.get("filename").split("/")[-1]) for p in TIGER.findall(
+        "dynamicallyLoadedParts/dynamicallyLoadedPart")]
+    maps = mapping_ids(TIGER)
+    check(sorted(f for _, f in parts) == ["wheelChock03.i3d"] * 4 + ["wheelChockSupport01.i3d"] * 4
+          and all(maps[n].startswith("1>") for n, _ in parts),
+          "TIGER-150 four wheel chocks in four chock supports, on the back component")
 
 
 def test_tiger_hitches():
@@ -601,6 +632,15 @@ def test_tiger_cab():
     check(snd == "sounds/tiger6S.xml" and len(loop) == 1 and attrs(loop[0]) == {
         "template": "engineLarge", "file": "sounds/tiger6S_loop.gls", "volumeScale": "1.5"},
           "TIGER-420 the engine loop is the mod's tiger6S_loop.gls (engineLarge, 1.5)")
+    sw = TIGER.find("drivable/steeringWheel")
+    check(attrs(sw) == {"node": "steeringWheel", "indoorRotation": "540", "outdoorRotation": "30"},
+          "TIGER-440 the steering wheel turns 540 degrees inside, 30 outside")
+    pedals = {d.get("valueType"): d.get("node") for d in TIGER.findall("drivable/dashboards/dashboard")}
+    check(pedals.get("accelerationAxis") == "gasPedal" and pedals.get("decelerationAxis") == "brakePedal",
+          "TIGER-440 the gas and brake pedals follow the input")
+    susp = TIGER.findall("suspensions/suspension")
+    check(len(susp) == 2 and susp[0].get("node") == "seat" and susp[1].get("useCharacterTorso") == "true",
+          "TIGER-440 the seat and the driver's upper body are suspended")
 
 
 def test_tiger_engine():
@@ -648,6 +688,12 @@ def test_tiger_tank():
           and comb.find("swath").get("available") == "false", "TIGER-650 no chopper, no swath, works in rain")
     mats = [e.get("materialType") for e in comb.findall("fillEffect/effectNode") if e.get("materialType")]
     check(mats == ["belt_cropDirt", "belt_cropClean"], "TIGER-650 crop belts belt_cropDirt and belt_cropClean")
+    vols = TIGER.findall("fillVolume/fillVolumeConfigurations/fillVolumeConfiguration/volumes/volume")
+    check(len(vols) == 1 and vols[0].get("fillUnitIndex") == "1" and vols[0].get("maxAllowedHeapAngle") == "25",
+          "TIGER-660 the tank shows a heap on fill unit 1, up to 25 degrees")
+    check(len(TIGER.findall("fillVolume/loadInfos/loadInfo/node")) == 2
+          and len(TIGER.findall("fillVolume/unloadInfos/unloadInfo/node")) == 3,
+          "TIGER-660 two load points and three unload areas")
 
 
 def test_tiger_ai_wear():
@@ -745,6 +791,14 @@ def test_header_fold_ai_wear():
     check(("liftingUnit", "-90 0 0") in rot and ("rowDetectorArm1", "-148 0 0") in rot,
           "HDR-200 row detector arms swing up and the lifting unit turns 90 degrees")
     check(fp.get("turnOnFoldMinLimit") == "0" and fp.get("turnOnFoldMaxLimit") == "0.1", "HDR-200 turns on unfolded")
+    srp = HDR.findall("speedRotatingParts/speedRotatingPart")
+    check([attrs(p) for p in srp] == [{"node": "grabbingWheel", "radius": "0.421", "groundReferenceNodeIndex": "1",
+                                       "foldMinLimit": "0", "foldMaxLimit": "0.1"}],
+          "HDR-210 the depth wheel rolls with the ground while unfolded")
+    rmp = HDR.findall("randomlyMovingParts/randomlyMovingPart")
+    check([p.get("node") for p in rmp] == ["cutter%sRefRot" % n for n in ("12", "34", "56", "78", "09")]
+          and all(p.get("rotMax") == "2" and p.get("isSpeedDependent") == "true" for p in rmp),
+          "HDR-210 five lifting units shake up to 2 degrees, with speed")
     ai = HDR.find("ai")
     am, sm = ai.find("areaMarkers"), ai.find("sizeMarkers")
     check(all(x.get(k) for x in (am, sm) for k in ("leftNode", "rightNode", "backNode")),

@@ -37,6 +37,9 @@ shows the game's cane cutting effects.
 ## Folding
 - **HDR-200** One folding configuration with the animation `folding`: the row detector arms swing up and the lifting
   unit turns 90 degrees; the header can be turned on only unfolded (folding 0 to 0.1).
+- **HDR-210** Its depth wheel (`grabbingWheel`, radius 0.421 m) rolls with the ground while the header is unfolded
+  (folding 0 to 0.1), and its five lifting units (`cutter12RefRot`, `cutter34RefRot`, `cutter56RefRot`,
+  `cutter78RefRot` and `cutter09RefRot`) shake by up to 2 degrees, faster with speed.
 
 ## AI helper
 - **HDR-300** An AI helper can work with it: left, right and back area and size markers, a collision trigger 6.1 m

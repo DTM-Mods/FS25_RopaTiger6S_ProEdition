@@ -45,6 +45,10 @@ header trailer, with four small specializations of its own.
 - **MOD-150** PATCH_NOTES.md lists the current version first.
 - **MOD-160** The README's figures match the vehicle data: the 57.5 m³ tank (the Boosted tank), the 996 hp Tiger
   ProEdition engine and the window tints Light, Medium and Dark.
+- **MOD-170** The ModHub upload sheet `modhub/README.md` gives modDesc's English title (for English, German and
+  French), its author and its version (one box per digit), and the English and German descriptions of modDesc.xml
+  without the changelog, word for word; its icon `modhub/icon_512.png` is 512x512 and its six screenshots
+  `modhub/screenshots/1.jpg` to `6.jpg` are 1600x900.
 
 ## The zip
 - **MOD-200** The build's zip is named after the repository, `FS25_RopaTiger6S_ProEdition.zip` (build.yml sets no

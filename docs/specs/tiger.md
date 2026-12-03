@@ -26,6 +26,8 @@ its tank with a pipe. It is the base-game Ropa Tiger 6S with the ProEdition tank
   wheels 15 degrees, swing the left or right safety bar out (`safetyBarLeft`, `safetyBarRight`) and are only
   available with the bunker unfolded (folding 0 to 0); the AI helper drives in mode 2.
 - **TIGER-140** Slope compensation levels each of the three axles by up to 8 degrees.
+- **TIGER-150** It carries four of the game's wheel chocks (`wheelChock03`) in four chock supports
+  (`wheelChockSupport01`), all on its back component.
 
 ## Hitches and hoses
 - **TIGER-200** At the front it has one attacher joint of the type `cutter` (lowered 0.91 m, raised 1.48 m above the
@@ -47,6 +49,8 @@ its tank with a pipe. It is the base-game Ropa Tiger 6S with the ProEdition tank
   to 1).
 - **TIGER-420** The engine sounds come from `sounds/tiger6S.xml`, whose engine loop is the mod's
   `sounds/tiger6S_loop.gls` (template `engineLarge`, volume scale 1.5).
+- **TIGER-440** At full lock the steering wheel is turned 540 degrees in the cab view (30 in the outside view), the
+  gas and brake pedals move with the driver's input, and the seat and the driver's upper body are suspended.
 - **TIGER-430** In the game the Tiger looks, sounds and drives like the base-game Ropa Tiger 6S. [manual]
 
 ## Engine and brakes
@@ -68,6 +72,8 @@ its tank with a pipe. It is the base-game Ropa Tiger 6S with the ProEdition tank
   bunker belts scroll (they stop for every player when unloading ends, PIPE).
 - **TIGER-650** It has no chopper and no swath, harvests in the rain, and its loading belts show the crop with the
   belt materials `belt_cropDirt` and `belt_cropClean` (BELT).
+- **TIGER-660** The tank shows its load as a heap (fill volume on fill unit 1, heap angle up to 25 degrees), filled
+  at two load points and emptied from three unload areas.
 
 ## AI helper
 - **TIGER-700** An AI helper can drive it: front wheels as agent front wheels, a collision trigger 3.2 m wide and

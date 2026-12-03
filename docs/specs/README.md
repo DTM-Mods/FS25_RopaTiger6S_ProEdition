@@ -9,7 +9,7 @@ struck through and stays (`~~**CFG-012**~~ Retired in 1.3.0.0, replaced by CFG-0
 
 | File | Area | IDs |
 |------|------|-----|
-| [mod.md](mod.md) | The mod package: modDesc.xml (title, author, types, description), the docs' figures and what the zip ships | `MOD-` |
+| [mod.md](mod.md) | The mod package: modDesc.xml (title, author, types, description), the docs' figures, the ModHub upload sheet and what the zip ships | `MOD-` |
 | [store.md](store.md) | The three shop entries: names, brand, categories, prices, specs, images | `STORE-` |
 | [configs.md](configs.md) | The shop configurations: tanks, engines, window tint, logos and the colors of all three machines | `CFG-` |
 | [tiger.md](tiger.md) | The Tiger 6S ProEdition's vehicle data: body, wheels, steering, hitches, lights, cab, tank, pipe, AI, wear | `TIGER-` |
