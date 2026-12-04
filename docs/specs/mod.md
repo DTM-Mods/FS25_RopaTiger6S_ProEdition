@@ -61,9 +61,14 @@ script (SAVE) of its own.
   copied into the mod, and the RRXL9 MK2 is a model of its own.
 
 ## The zip
-- **MOD-200** The build's zip is named after the repository, `FS25_RopaTiger6S_ProEdition.zip` (build.yml sets no
+- ~~**MOD-200** The build's zip is named after the repository, `FS25_RopaTiger6S_ProEdition.zip` (build.yml sets no
   `zip-name`), also with the title "Ropa Tiger S PRX": savegames know the mod by its zip name, so a renamed zip
-  would be another mod to them (DTM-Mods/.github `ci/README.md`: never change it for a released mod).
+  would be another mod to them (DTM-Mods/.github `ci/README.md`: never change it for a released mod).~~ Replaced by
+  MOD-201 (2026-12-04): the server has run the mod as `FS25_Ropa_Tiger6S_PRX.zip` since 2026-11-22, so that is the
+  name the savegames know.
+- **MOD-201** The build's zip is `FS25_Ropa_Tiger6S_PRX.zip` (build.yml `zip-name: FS25_Ropa_Tiger6S_PRX`), the name
+  the DTM server has run since 2026-11-22: savegames know the mod by its zip name, so it doesn't change again. The
+  repository keeps its name.
 - **MOD-210** The zip leaves out the 46 textures that are identical to the game's own (listed in `.modignore`); the
   i3d files load each of them from the game, `$data/vehicles/ropa/tiger6S/`, `$data/vehicles/ropa/rrXL9/` or
   `$data/vehicles/ropa/rrXLTrailer/`, and from nowhere in the mod.

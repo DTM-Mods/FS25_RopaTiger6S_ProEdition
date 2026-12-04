@@ -65,9 +65,9 @@ The MK2 is new in 1.3.1.1 and still needs testing in the game: buying, attaching
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/installation.jpg" alt="Installation" width="100%">
 </p>
 
-Download `FS25_RopaTiger6S_ProEdition.zip` from the [latest release](https://github.com/DTM-Mods/FS25_RopaTiger6S_ProEdition/releases/latest) and put it, without unzipping or renaming it, in `Documents/My Games/FarmingSimulator2025/mods`.
+Download `FS25_Ropa_Tiger6S_PRX.zip` from the [latest release](https://github.com/DTM-Mods/FS25_RopaTiger6S_ProEdition/releases/latest) and put it, without unzipping or renaming it, in `Documents/My Games/FarmingSimulator2025/mods`.
 
-The mod list shows it as **Ropa Tiger S PRX** since 1.3.1.1; the zip keeps its name, so savegames keep their machines.
+The mod list shows it as **Ropa Tiger S PRX**. The zip has been `FS25_Ropa_Tiger6S_PRX.zip` since 2026-11-22 (it was `FS25_RopaTiger6S_ProEdition.zip`); machines saved under the old name load into it (save compatibility, see docs/specs/save.md).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/license.jpg" alt="License" width="100%">

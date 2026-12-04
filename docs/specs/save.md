@@ -1,8 +1,8 @@
 # Save compatibility (SAVE)
 The extra source file `scripts/RopaLegacySaveCompatibility.lua` (since 1.3.1.1; built as 1.2.2.0, never released
 before). It was written for a renamed zip: under another mod name it lets savegames that hold machines of
-`FS25_RopaTiger6S_ProEdition` load them from the running mod. The released zip keeps that name (MOD-200), so in the
-released mod the script does nothing.
+`FS25_RopaTiger6S_ProEdition` load them from the running mod. The released zip is `FS25_Ropa_Tiger6S_PRX.zip`
+(MOD-201), so in the released mod the script moves machines saved under the old name into it.
 
 - **SAVE-010** modDesc.xml loads the script as its only extra source file.
 - **SAVE-020** While the mod runs under its zip name `FS25_RopaTiger6S_ProEdition` (or without a mod name), the script

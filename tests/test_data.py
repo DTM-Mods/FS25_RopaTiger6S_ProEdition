@@ -285,10 +285,10 @@ def test_modhub_sheet():
 def test_zip():
     build = read(".github/workflows/build.yml")
     readme = read("README.md")
-    check(re.search(r"^\s*zip-name:", build, re.M) is None
+    check(re.findall(r"^\s*zip-name:\s*(\S+)", build, re.M) == ["FS25_Ropa_Tiger6S_PRX"]
           and "github.com/DTM-Mods/FS25_RopaTiger6S_ProEdition/releases" in readme
-          and "`FS25_RopaTiger6S_ProEdition.zip`" in readme,
-          "MOD-200 no zip-name: the zip is named after the repository FS25_RopaTiger6S_ProEdition")
+          and "Download `FS25_Ropa_Tiger6S_PRX.zip`" in readme,
+          "MOD-201 zip-name FS25_Ropa_Tiger6S_PRX, the live name; the README tells players that name")
     text = read(".modignore")
     identical = [l.strip() for l in text.split("# identical")[1].splitlines()[1:] if l.strip()]
     check(len(identical) == 46, "MOD-210 46 textures identical to the game's are listed in .modignore")

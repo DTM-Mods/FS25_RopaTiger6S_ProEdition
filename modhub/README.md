@@ -11,7 +11,7 @@ What to enter in the GIANTS ModHub upload form for this mod. Each text box below
 | Title English | Ropa Tiger S PRX |
 | Title German | Ropa Tiger S PRX |
 | Title French | Ropa Tiger S PRX |
-| Version | `1` `3` `1` `1` |
+| Version | `1` `3` `1` `2` |
 | Author | DTM Mods, PropaineX |
 | Manufacturer | Ropa |
 | Category 1 | Rootcrops > Beet Harvesters |

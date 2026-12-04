@@ -4,6 +4,12 @@
 
 # Patch notes
 
+## 1.3.1.2 - 2026-12-04 - released
+
+- The zip is `FS25_Ropa_Tiger6S_PRX.zip` again, the name the DTM server has run since 2026-11-22 (MOD-201); 1.3.1.1
+  had gone back to `FS25_RopaTiger6S_ProEdition.zip`, which savegames on the server no longer know. Machines saved
+  under the old name load into the PRX zip (save compatibility, SAVE-030).
+
 ## 1.3.1.1 - 2026-12-04 - RRXL9 MK2 test build
 
 The first build with the RRXL9 MK2 that goes out (1.2.2.0 to 1.3.1.0 below were local builds only). Untested in game.

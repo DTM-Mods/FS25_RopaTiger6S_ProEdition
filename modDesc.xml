@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="116">
     <author>DTM Mods, PropaineX</author>
-    <version>1.3.1.1</version>
+    <version>1.3.1.2</version>
 
     <title>
         <en>Ropa Tiger S PRX</en>
@@ -45,9 +45,9 @@ RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m; it harvests t
 
 Multiplayer: every player needs the mod.
 
-Changelog 1.3.1.1:
+Changelog 1.3.1.2:
 - New: the RRXL9 MK2, a 9.45 m header with folding wings, as its own shop item. Its wing crop flow feeds inward to the center intake.
-- The mod list shows the title Ropa Tiger S PRX. The zip keeps its name, so savegames keep their machines.
+- The mod list shows the title Ropa Tiger S PRX. The zip is FS25_Ropa_Tiger6S_PRX.zip, the name the server already uses; machines saved under the old name FS25_RopaTiger6S_ProEdition load into it.
 - Belt crops: no texture copy is made when a machine has no part to hold it.
 - Paint: an entry with an empty node list now gives an XML warning instead of painting nothing.]]></en>
         <de><![CDATA[Tiger 6S ProEdition
@@ -87,9 +87,9 @@ RRXL9 MK2: ein breiteres Schneidwerk mit klappbaren Flügeln, 21 Reihen auf 9,45
 
 Multiplayer: Jeder Spieler braucht den Mod.
 
-Changelog 1.3.1.1:
+Changelog 1.3.1.2:
 - Neu: das RRXL9 MK2, ein 9,45 m breites Schneidwerk mit klappbaren Flügeln, als eigener Shopartikel. Die Flügel fördern das Erntegut nach innen zum Einzug in der Mitte.
-- Die Modliste zeigt den Titel Ropa Tiger S PRX. Die ZIP behält ihren Namen, Spielstände behalten ihre Maschinen.
+- Die Modliste zeigt den Titel Ropa Tiger S PRX. Die ZIP heißt FS25_Ropa_Tiger6S_PRX.zip, wie schon auf dem Server; Maschinen, die unter dem alten Namen FS25_RopaTiger6S_ProEdition gespeichert wurden, werden darin geladen.
 - Bänder: Es wird keine Texturkopie mehr erstellt, wenn eine Maschine kein Teil hat, das sie hält.
 - Lackierung: Ein Eintrag mit leerer Knotenliste gibt jetzt eine XML-Warnung aus, statt nichts zu lackieren.]]></de>
     </description>
