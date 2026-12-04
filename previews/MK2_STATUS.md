@@ -2,14 +2,14 @@
 
 ## Step 5 completed — vehicle XML and shop (2026-11-21, Codex)
 
-- RRXL9 MK2 is now a separate registered store item: $139000,9.45m,15kph,10cutter/4preparer crops. Full XML `RRXL9 MK2/rrXL9_MK2.xml`; actual-model shop image `store_rrXL9_MK2.dds`. Regular tractor/header/trailer retained.
+- RRXL9 MK2 is now a separate registered store item: $139000,9.45m,15kph,10cutter/4preparer crops. Full XML `rrXL9MK2/rrXL9_MK2.xml`; actual-model shop image `store_rrXL9_MK2.dds`. Regular tractor/header/trailer retained.
 - Five original native light nodes restored without changing old model nodes/meshes/bindings/physics;1012aliases,79shapes,18materials. Full-XML native work/motion/physics/material tests and schemas pass. Package explicitly includes the four MK2 runtime files and modDesc store entry.
 - Installed mods-only FS25_Ropa_Tiger6S_PRX.zip1.3.0.0,52files,SHA256402488954711192e94e389a75cb8fe454e2da611ac19b2b88ce2020862744abb. Current mod-selection title Ropa Tiger S PRX. Prior locked/name-fix/excluded-MK2 notes are historical.
 - Step6(TestRunner+actual gameplay) remains; no in-game purchase/harvest/MP verification claimed. See source/mk2_step5/README.md and HANDOFF.md.
 
 ## Step 4 completed — harvesting, effects and AI (2026-11-21, Codex)
 
-- Current source model/configuration: `RRXL9 MK2/rrXL9_MK2.i3d`, `.i3d.shapes`, `_motion.xml`. The fragment combines steps 2–4; it is not a shop vehicle. Start with `HANDOFF.md` and `source/mk2_step4/README.md`. Current hashes: `source/mk2_step4/build/published_working_receipt.json`.
+- Current source model/configuration: `rrXL9MK2/rrXL9_MK2.i3d`, `.i3d.shapes`, `_motion.xml`. The fragment combines steps 2–4; it is not a shop vehicle. Start with `HANDOFF.md` and `source/mk2_step4/README.md`. Current hashes: `source/mk2_step4/build/published_working_receipt.json`.
 - Crop support comes exactly from the regular Pro Edition `rrXL9/rrXL9.xml`, as explicitly requested: 10 cutter crops, four preparer crops and all six custom belt-material entries. The regular header and existing runtime Lua are unchanged.
 - Three adjoining sections (9 + 6 + 6 rows) total9.45m, with nine work areas and three ground references. Work requires fully unfolded/lowered state. Section markers follow the wings; AI area markers span9.45m and agent/collision dimensions cover the inherited fold envelope.
 - Three crop-belt meshes, six particle emitters and twelve cane links cover the wider layout. All prior visual geometry, skin bindings, collision meshes/properties and976 aliases remain; now79shapes,18materials,1007aliases.
@@ -19,7 +19,7 @@
 
 ## Step 3 completed — attachment and physics (2026-11-21, Codex)
 
-- Current model/configuration: `RRXL9 MK2/rrXL9_MK2.i3d`, `.i3d.shapes` and `_motion.xml`. The fragment now combines steps 2/3, including base/component, full attachment and animated COM. It is not a standalone shop vehicle. Read `HANDOFF.md` and `source/mk2_step3/README.md` first.
+- Current model/configuration: `rrXL9MK2/rrXL9_MK2.i3d`, `.i3d.shapes` and `_motion.xml`. The fragment now combines steps 2/3, including base/component, full attachment and animated COM. It is not a standalone shop vehicle. Read `HANDOFF.md` and `source/mk2_step3/README.md` first.
 - Added one dynamic compound root and 15 authored convex hulls following centre/wing/support controls. Original visual meshes, materials, bindings and sibling indices preserved. Retained all 961 old mapping aliases; now 976 aliases.
 - Original Tiger input joint and 0.82122 m lower-arm references retained. Engineering-estimate mass 6,200 kg, with native folding COM tracks from `(0, .65, -.7)` to `(0, 2.212786, -.468172)`. Raise before folding; unfold before detaching.
 - VERIFIED native Editor: 135 compound collision queries, mass/COM readback, 1515 collider transform samples and all prior motion regressions. Static checks: installed schemas, references, mesh/binding preservation and 101 fold positions across three support states/2124 lift scenarios. Minimum proxy ground clearance in that geometric sweep: 0.050066 m. This is not runtime attachment/stability validation; gameplay remains UNTESTED.
@@ -28,7 +28,7 @@
 
 ## Step 2 completed — motion rig (2026-11-21, Codex)
 
-- Current runtime asset remains `RRXL9 MK2/rrXL9_MK2.i3d` + `.i3d.shapes`, now rigged. Motion configuration: `RRXL9 MK2/rrXL9_MK2_motion.xml` (merge into the vehicle XML in step 5; not a standalone shop vehicle). Source: `source/mk2_step2/README.md`. Step 1 asset snapshot preserved in `source/mk2_step2/build/step1_baseline/`; approved Blender design saves unchanged.
+- Current runtime asset remains `rrXL9MK2/rrXL9_MK2.i3d` + `.i3d.shapes`, now rigged. Motion configuration: `rrXL9MK2/rrXL9_MK2_motion.xml` (merge into the vehicle XML in step 5; not a standalone shop vehicle). Source: `source/mk2_step2/README.md`. Step 1 asset snapshot preserved in `source/mk2_step2/build/step1_baseline/`; approved Blender design saves unchanged.
 - Recovered original 77 bone bindings through GIANTS Editor's supported ASCII save and existing legitimate OBJ rest-pose export. No protected shape file was read/decoded directly. Native rest-coordinate agreement max 1.261e-5 m; all new mesh binding surface matches below 0.2 mm.
 - Preserves all 11 complete topper units, native arm linkages, roller controls, random ground-following reference controls and original two-weight hose influences. Source section cuts retain some small adjacent-unit fragments with their actual donor bindings; these are not extra complete topper units.
 - Both wings use single-axis fold joints on the approved 10-degree tilted / 5-degree turned axes. Native folding sequence retracts the central feelers then folds both wings through 90 degrees over five seconds. Old lift-the-header tip-up animation/cylinder logic omitted. Native Cylindered aim/scale controls track both ram rods to flange pins, matching the approved mock-up's changing exposed rod lengths.
@@ -40,7 +40,7 @@
 
 ## Step 1 completed — game-model asset (2026-11-21, Codex)
 
-- Runtime model: `RRXL9 MK2/rrXL9_MK2.i3d` + `rrXL9_MK2.i3d.shapes`; material/UV source `RRXL9_MK2_game_ready_v1.blend`. Approved original header/middle saves unchanged.
+- Runtime model: `rrXL9MK2/rrXL9_MK2.i3d` + `rrXL9_MK2.i3d.shapes`; material/UV source `RRXL9_MK2_game_ready_v1.blend`. Approved original header/middle saves unchanged.
 - 50 shapes, 16 distinct native vehicleShader materials, 102 material slots. Model width 10.12576 m. Original paint colorScale values retained for ProPaint; native shader paint and scratches/dirt/snow/wetness controls exposed. No debug red materials, cameras or preview ground in exported asset.
 - Restored 63,472 body-face material assignments from original GE OBJ; exact counts are in `source/mk2_step1/build/geometry_report.json`. Earlier OBJ splitter saw 17 disconnected vertex ranges for 11 body materials and fell back to yellow. Recovered first 10 native ranges plus final chrome range (six isolated triangles +176 triangles). Three additional original materials recovered. All approved mesh vertex hashes unchanged.
 - Restored mirrored centre tube assembly UV0 from v15 source triangles (max surface error 2.962e-7 m); projected UVs on new fabrication plates. Two curve hoops converted to meshes. Original body/wing UV0 retained.
@@ -48,7 +48,7 @@
 - Build tools: `source/mk2_step1/README.md`. Hidden/minimized Editor startup stalled; normal scratch window completed in ~5 seconds and closed normally. Do not claim those earlier stalled attempts were validation.
 - Step 2 animation/moving-tool rigging, step 3 physics/attachment, step 4 harvesting, step 5 shop/XML integration, and in-game/MP testing remain pending. No ZIP/install/upload or release-version bump; this asset is not registered in the shop yet.
 
-- USER SAVED BASELINE (2026-11-21, Codex): user approved saving header with changed centre tube/bracket sides and both small pieces removed. Full working design: `RRXL9 MK2/RRXL9_MK2_header_v1.blend`; isolated middle: `RRXL9 MK2/RRXL9_MK2_middle_v1.blend`. Based on v23; middle contains ONLY `centre` (169046 vertices) and `centre_seven_tubes_mirrored` (1726 vertices). VERIFIED both saves reopen; isolated-middle mesh SHA-256 matches full-header mesh geometry. Full save restores visibility for complete header. No runtime integration/export, ZIP, install or upload. Save manifest `RRXL9 MK2/saved_header_v1.json`.
+- USER SAVED BASELINE (2026-11-21, Codex): user approved saving header with changed centre tube/bracket sides and both small pieces removed. Full working design: `rrXL9MK2/RRXL9_MK2_header_v1.blend`; isolated middle: `rrXL9MK2/RRXL9_MK2_middle_v1.blend`. Based on v23; middle contains ONLY `centre` (169046 vertices) and `centre_seven_tubes_mirrored` (1726 vertices). VERIFIED both saves reopen; isolated-middle mesh SHA-256 matches full-header mesh geometry. Full save restores visibility for complete header. No runtime integration/export, ZIP, install or upload. Save manifest `rrXL9MK2/saved_header_v1.json`.
 
 - CURRENT WORKING PREVIEW (2026-11-21, Codex): `mk2_build_v1/mk2_gooseneck_arch_v23.blend`, based on v22. User explicitly requested deletion of the small shadow-casting piece and the nearby short plate just highlighted red. Removed only their 6 + 41 = 47 vertices from `centre`. All remaining centre vertices and all other meshes verified unchanged. Same close-up/camera as `centre_seven_tubes_closeup_v1.png`; result `centre_seven_tubes_shadow_parts_removed_v1.png` opened in editor. v22 preserved. Reproducer `remove_shadow_piece_and_plate.py`, report `removed_shadow_parts_v1.json`. VERIFIED headless Blender geometry; runtime integration/gameplay UNTESTED.
 

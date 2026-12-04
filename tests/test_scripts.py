@@ -1,4 +1,4 @@
-"""Offline tests of the mod's four scripts (docs/specs: PAINT, TINT, BELT, PIPE). Loads the real scripts, in
+"""Offline tests of the mod's five scripts (docs/specs: PAINT, TINT, BELT, PIPE, SAVE). Loads the real scripts, in
 modDesc order, into Lua 5.1 (lupa; another Lua of lupa when 5.1 is missing) after tests/stubs.lua, runs the made-up
 scenarios in tests/script_scenarios.lua, then runs the scripts on the real machines: the vehicle XML files and the
 node trees and materials of their i3d files.
@@ -23,6 +23,7 @@ PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TESTS = os.path.join(PROJ, "tests")
 MOD = ET.parse(os.path.join(PROJ, "modDesc.xml")).getroot()
 SCRIPTS = [s.get("filename") for s in MOD.findall("specializations/specialization")]
+EXTRA = [s.get("filename") for s in MOD.findall("extraSourceFiles/sourceFile")]
 # GIANTS Lua knows `continue`; same transformation as .github/ci/fs25_mod.py (line numbers stay)
 CONTINUE_RE = re.compile(r"(?<![\w.:'\"])continue(?![\w])")
 
@@ -357,6 +358,100 @@ def test_no_safety_net():
     check(int(g.logged("warning", "belt safety net not installed")) == 0, "BELT-210 with the game's class no warning")
 
 
+# ------------------------------------------------------------------------------------------------ save compatibility
+LEGACY = "FS25_RopaTiger6S_ProEdition"
+COMPAT_WORLD = r"""
+VehicleSystem = {}
+ORIGINAL_CALLS = {}
+function VehicleSystem.loadVehicleFromXML(self, xmlFile, key, a, b)
+    table.insert(ORIGINAL_CALLS, {self = self, xmlFile = xmlFile, key = key, a = a, b = b})
+    return "loaded", "second"
+end
+ORIGINAL_LOAD = VehicleSystem.loadVehicleFromXML
+function isOriginal() return VehicleSystem.loadVehicleFromXML == ORIGINAL_LOAD end
+STORE_ITEMS = {}
+g_storeManager = {getItemByXMLFilename = function(self, f)
+    if STORE_ITEMS[f] then return {xmlFilename = f} end
+    return nil
+end}
+NetworkUtil = {convertFromNetworkFilename = function(f) return (string.gsub(f, "^%$moddir%$", "MODS/")) end}
+function savedVehicle(filename)
+    local v = {["vehicles.vehicle(3)#filename"] = filename, ["vehicles.vehicle(3)#modName"] = "OLD",
+               ["vehicles.vehicle(3)#id"] = "7"}
+    return {values = v, getValue = function(self, k) return self.values[k] end,
+            setValue = function(self, k, val) self.values[k] = val end}
+end
+function loadSaved(filename)
+    local xml = savedVehicle(filename)
+    local r1, r2 = VehicleSystem.loadVehicleFromXML("SYSTEM", xml, "vehicles.vehicle(3)", "argA", "argB")
+    return xml, r1, r2
+end
+"""
+
+
+def compat_runtime(mod_name, store_items=()):
+    lua = lupa_rt.LuaRuntime(unpack_returned_tuples=True)
+    lua.execute(lua_source(os.path.join(TESTS, "stubs.lua")))
+    lua.execute(COMPAT_WORLD)
+    g = lua.globals()
+    g.g_currentModName = mod_name
+    for item in store_items:
+        g.STORE_ITEMS[item] = True
+    for rel in EXTRA:
+        lua.execute(lua_source(os.path.join(PROJ, rel)))
+    return lua
+
+
+def test_save_compat():
+    check(EXTRA == ["scripts/RopaLegacySaveCompatibility.lua"], "SAVE-010 modDesc loads the script as its extra source")
+    for name in (LEGACY, None, ""):
+        g = compat_runtime(name).globals()
+        check(g.isOriginal() is True,
+              "SAVE-020 under the zip name (mod name %r) the game's loader stays its own" % name)
+    new = "FS25_Ropa_Tiger6S_PRX"
+    paths = ("tiger6S.xml", "rrXL9/rrXL9.xml", "rrXLTrailer/rrXLTrailer.xml")
+    g = compat_runtime(new, ["MODS/%s/%s" % (new, p) for p in paths]).globals()
+    check(g.isOriginal() is False, "SAVE-030 under another name the loader is wrapped")
+    for p, saved in (("tiger6S.xml", "$moddir$%s/tiger6S.xml" % LEGACY),
+                     ("rrXL9/rrXL9.xml", "$moddir$%s\\rrXL9\\rrXL9.xml" % LEGACY),
+                     ("rrXLTrailer/rrXLTrailer.xml", "$moddir$%s/rrXLTrailer/rrXLTrailer.xml" % LEGACY)):
+        xml, r1, r2 = g.loadSaved(saved)
+        v = xml["values"]
+        check(v["vehicles.vehicle(3)#filename"] == "$moddir$%s/%s" % (new, p)
+              and v["vehicles.vehicle(3)#modName"] == new and v["vehicles.vehicle(3)#id"] == "7",
+              "SAVE-030 %s of the old mod loads from the running mod (got %s)" % (saved, v["vehicles.vehicle(3)#filename"]))
+        check(int(g.logged("info", "%s: loading existing Ropa '%s' from renamed mod '%s'" % (new, p, LEGACY))) == 1,
+              "SAVE-030 the info line for %s" % p)
+        check((r1, r2) == ("loaded", "second"), "SAVE-050 the game's result is returned for %s" % p)
+    calls = list(g.ORIGINAL_CALLS.values())
+    check(len(calls) == 3 and all(c.self == "SYSTEM" and c.key == "vehicles.vehicle(3)" and c.a == "argA"
+                                  and c.b == "argB" for c in calls),
+          "SAVE-050 every call goes on to the game's loader with the same arguments")
+    for other in ("$moddir$FS25_SomeOtherMod/tiger6S.xml", "$moddir$%s/rrXL9MK2/rrXL9_MK2.xml" % LEGACY,
+                  "$moddir$%s/rrXL9/other.xml" % LEGACY, "data/vehicles/ropa/tiger6S/tiger6S.xml", None):
+        xml, r1, _ = g.loadSaved(other)
+        check(xml["values"]["vehicles.vehicle(3)#filename"] == other
+              and xml["values"]["vehicles.vehicle(3)#modName"] == "OLD" and r1 == "loaded",
+              "SAVE-030 %r is left alone" % other)
+    check(len(list(g.ORIGINAL_CALLS.values())) == 8, "SAVE-050 the left-alone vehicles load through the game's loader too")
+    # SAVE-040 the old mod is loaded too / no replacement store item
+    g = compat_runtime(new, ["MODS/%s/tiger6S.xml" % LEGACY, "MODS/%s/tiger6S.xml" % new]).globals()
+    xml, _, _ = g.loadSaved("$moddir$%s/tiger6S.xml" % LEGACY)
+    check(xml["values"]["vehicles.vehicle(3)#filename"] == "$moddir$%s/tiger6S.xml" % LEGACY
+          and int(g.logged("info", "loading existing Ropa")) == 0,
+          "SAVE-040 with the old mod loaded too, the vehicle stays with the old mod")
+    g = compat_runtime(new, []).globals()
+    xml, r1, _ = g.loadSaved("$moddir$%s/rrXL9/rrXL9.xml" % LEGACY)
+    check(xml["values"]["vehicles.vehicle(3)#filename"] == "$moddir$%s/rrXL9/rrXL9.xml" % LEGACY and r1 == "loaded"
+          and int(g.logged("error", "%s: cannot migrate existing Ropa 'rrXL9/rrXL9.xml': replacement store item is "
+                                    "unavailable" % new)) == 1,
+          "SAVE-040 no store item in the running mod: the error, nothing changed")
+    with open(os.path.join(PROJ, EXTRA[0]), encoding="utf-8") as fh:
+        code = "\n".join(l.split("--")[0] for l in fh.read().splitlines())
+    check(not any(w in code for w in ("saveXMLFile", "saveToXMLFile", "createXMLFile", "io.open", "io.write")),
+          "SAVE-050 the script writes no file")
+
+
 def run_scenarios():
     lua = new_runtime()
     lua.execute(lua_source(os.path.join(TESTS, "script_scenarios.lua")))
@@ -369,7 +464,8 @@ def run_scenarios():
 
 
 def main():
-    for t in (run_scenarios, test_paint_real, test_paint_data, test_tint_real, test_belts_real, test_no_safety_net):
+    for t in (run_scenarios, test_paint_real, test_paint_data, test_tint_real, test_belts_real, test_no_safety_net,
+              test_save_compat):
         try:
             t()
         except Exception as e:  # a Lua error is a failure, the other tests still run

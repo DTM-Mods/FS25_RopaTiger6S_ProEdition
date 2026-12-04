@@ -31,31 +31,23 @@
 ProEdition copies of the base-game **Ropa Tiger 6S** self-propelled beet harvester, its **RR-XL 9x45** header and the header trailer. The models, textures, sounds and settings are the same as the base-game machines, listed in the shop next to the originals:
 
 - **Beet Harvesters:** "Tiger 6S ProEdition"
-- **Beet Harvester Headers:** "RR-XL 9x45 ProEdition" and the "ProEdition" header trailer
+- **Beet Harvester Headers:** "RR-XL 9x45 ProEdition" and the "ProEdition" header trailer, plus the new "RRXL9 MK2" (a model of its own, see below)
 
 ### What's different
 
 - The header harvests, and the Tiger holds, **every root crop and vegetable** in the base game, plus **sugar cane**: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane (topped and cut, with the game's cane cutting effects and cane on the belts).
-- **Tiger shop options:** the ProEdition 57.5 m³ tank, the 996 hp Tiger ProEdition engine, a cab window tint (Light, Medium or Dark), side and rear logos on or off, and three colors: main color theme, mechanical parts (belts and cleaning section) and rims.
+- **Tiger shop options:** three tanks (Normal 43 m³, Boosted 57.5 m³, Extreme 63 m³), the 996 hp Tiger ProEdition engine, a cab window tint (Light, Medium or Dark), side and rear logos on or off, and three colors: main color theme, mechanical parts (belts and cleaning section) and rims.
 - **Header and trailer:** the same main color theme and black color group as the Tiger, so all three machines match; the trailer also has a rim color.
 
 ### Multiplayer
 
 Works in multiplayer; every player needs the mod. The unloading and bunker belts stop for every player when unloading ends (fixes a base-game issue where they kept running on servers).
 
-### RRXL9 MK2 — 1.3.0.0
+### RRXL9 MK2
 
-**RRXL9 MK2** is a separate shop item in the same beet-harvester header category as the regular Ropa header. It costs **$139,000**, works **9.45 m** wide at **15 kph**, and folds its wings for transport. It keeps the regular Pro Edition header's ten crops and paint options. The original tractor, header and trailer remain available.
+**RRXL9 MK2** is a wider header of its own, in the shop next to the RR-XL 9x45 ProEdition: **9.45 m** and 21 rows, folding wings for transport, **$139,000**, working at up to 15 kph. It harvests the same ten crops and has the same colors as the RR-XL 9x45 ProEdition; its wings feed the crop inward to the center intake. The Tiger, the regular header and the trailer stay as they are.
 
-The MK2 has completed source/shop integration and native checks. Actual purchase, attachment, harvesting, AI, save/reload and multiplayer still need in-game validation. Use the updated build and reload the mod/game for the new shop entry to appear.
-
-Wing crop effects feed inward to the centre; the centre feeds back into the harvester. Version 1.3.1.0 also fixes the folding hydraulic cylinders. In-game confirmation remains pending.
-
-### Next ZIP name and existing saves
-
-The current source build, **1.3.1.0**, uses **`FS25_Ropa_Tiger6S_PRX.zip`**. Replace the old `FS25_RopaTiger6S_ProEdition.zip` with it and enable the renamed mod when loading an existing save. FS25 may show an old-mod-missing notice on the first load; the renamed mod must be selected for compatibility to run.
-
-The compatibility loader redirects previously bought Tiger tractors, regular headers and header trailers to their same vehicle XMLs in the renamed mod. It keeps their saved IDs, configurations, positions, ownership, contents and attachments. Regular headers stay regular headers. The next normal game save records the new vehicle paths. If both mod names are enabled, existing vehicles stay with the old mod until that mod is removed. Verified with offline game-loader tests; **in-game migration remains untested**.
+The MK2 is new in 1.3.1.1 and still needs testing in the game: buying, attaching, folding, harvesting, AI helpers, save and reload, and multiplayer.
 
 <!-- dtm-screenshots -->
 
@@ -75,7 +67,7 @@ The compatibility loader redirects previously bought Tiger tractors, regular hea
 
 Download `FS25_RopaTiger6S_ProEdition.zip` from the [latest release](https://github.com/DTM-Mods/FS25_RopaTiger6S_ProEdition/releases/latest) and put it, without unzipping or renaming it, in `Documents/My Games/FarmingSimulator2025/mods`.
 
-That is the currently released filename; the unreleased 1.2.2.0 build uses the new filename described above.
+The mod list shows it as **Ropa Tiger S PRX** since 1.3.1.1; the zip keeps its name, so savegames keep their machines.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/DTM-Mods/.github/main/assets/license.jpg" alt="License" width="100%">

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <vehicle type="ropaHeaderPro">
   <base>
-    <filename>RRXL9 MK2/rrXL9_MK2.i3d</filename>
+    <filename>rrXL9MK2/rrXL9_MK2.i3d</filename>
     <size width="10.7" length="5.0" height="5.6" lengthOffset=".47" />
     <components>
       <component centerOfMass="0 0.65 -0.7" mass="6200" solverIterationCount="10" />

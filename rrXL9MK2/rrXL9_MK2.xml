@@ -9,7 +9,7 @@
     <functions>
       <function>$l10n_function_cutter</function>
     </functions>
-    <image>RRXL9 MK2/store_rrXL9_MK2.dds</image>
+    <image>rrXL9MK2/store_rrXL9_MK2.dds</image>
     <price>139000</price>
     <lifetime>600</lifetime>
     <rotation>0</rotation>
@@ -22,7 +22,7 @@
     <typeDesc>$l10n_typeDesc_cutter</typeDesc>
     <schemaOverlay attacherJointPosition="0 0" name="CUTTER" />
     <mapHotspot type="CUTTER" />
-    <filename>RRXL9 MK2/rrXL9_MK2.i3d</filename>
+    <filename>rrXL9MK2/rrXL9_MK2.i3d</filename>
     <size width="10.7" length="5.0" height="5.6" lengthOffset=".47" />
     <components>
       <component centerOfMass="0 0.65 -0.7" mass="6200" solverIterationCount="10" />

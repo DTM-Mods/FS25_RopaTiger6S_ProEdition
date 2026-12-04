@@ -45,6 +45,11 @@ function ProPaint:onLoadFinished(savegame)
     local paints = {}
     self.xmlFile:iterate("vehicle.proPaint.paint", function(_, key)
         local nodes = ProPaint.getNameSet(self.xmlFile:getValue(key .. "#nodes"))
+        if nodes ~= nil and next(nodes) == nil then
+            -- an empty list would match no shape: say so instead of silently painting nothing
+            Logging.xmlWarning(self.xmlFile, "Empty nodes in '%s'", key)
+            return
+        end
         local colorStr = self.xmlFile:getValue(key .. "#colorScale")
         local color = colorStr ~= nil and string.getVector(colorStr) or nil
         if (colorStr ~= nil or nodes == nil) and (color == nil or #color < 3) then

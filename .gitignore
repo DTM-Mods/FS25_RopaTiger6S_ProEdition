@@ -31,6 +31,6 @@ debug.log
 /previews/mk2_build_v1/
 /previews/mk2_*_mockup_v1/
 /previews/mk2_shop_v1/
-/RRXL9 MK2/inspect_*.py
-/RRXL9 MK2/*_inspection.json
-/RRXL9 MK2/saved_header_*.json
+/rrXL9MK2/inspect_*.py
+/rrXL9MK2/*_inspection.json
+/rrXL9MK2/saved_header_*.json

@@ -14,6 +14,8 @@ each vehicle XML says which colors go where.
   (`configName`, default `baseColor`), and uses that configuration's chosen material.
 - **PAINT-110** An entry whose `colorScale` has fewer than three numbers, or that has neither a `colorScale` nor
   `nodes`, is skipped with the XML warning "Invalid colorScale '<value>' in '<key>'".
+- **PAINT-115** An entry whose `nodes` names no shape (empty or only spaces) is skipped with the XML warning "Empty
+  nodes in '<key>'" (before 1.3.1.1 it was taken and silently painted nothing).
 - **PAINT-120** An entry with `skipFirst` is skipped while the first option of its configuration is chosen (or none is
   set), so "Stock" keeps the i3d's own shades.
 - **PAINT-130** An entry whose configuration has no material is skipped; when no entry is left, nothing is painted.

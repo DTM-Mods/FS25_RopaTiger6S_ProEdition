@@ -119,18 +119,21 @@ function ProBeltMaterials.checkSession()
     ProBeltMaterials.holderNode = nil
 end
 
---- Puts the material on a hidden shape so the engine does not free it.
-function ProBeltMaterials.keepMaterial(vehicle, materialId)
+--- The vehicle's shape whose copy will hold a new material, or nil (with a warning) when it has none.
+function ProBeltMaterials.findTemplate(vehicle)
+    local template = findShape(vehicle.rootNode, true) or findShape(vehicle.rootNode, false)
+    if template == nil then
+        Logging.warning("ProBeltMaterials: no shape found on '%s' to hold the belt materials", tostring(vehicle.configFileName))
+    end
+    return template
+end
+
+--- Puts the material on a hidden copy of the template shape so the engine does not free it.
+function ProBeltMaterials.keepMaterial(template, materialId)
     if ProBeltMaterials.holderNode == nil or not entityExists(ProBeltMaterials.holderNode) then
         ProBeltMaterials.holderNode = createTransformGroup("proBeltMaterialHolder")
         link(getRootNode(), ProBeltMaterials.holderNode)
         setVisibility(ProBeltMaterials.holderNode, false)
-    end
-
-    local template = findShape(vehicle.rootNode, true) or findShape(vehicle.rootNode, false)
-    if template == nil then
-        Logging.warning("ProBeltMaterials: no shape found on '%s' to hold the belt materials", tostring(vehicle.configFileName))
-        return false
     end
 
     local shape = clone(template, false, false, false)
@@ -140,7 +143,6 @@ function ProBeltMaterials.keepMaterial(vehicle, materialId)
         delete(getChildAt(shape, i))
     end
     setMaterial(shape, materialId, 0)
-    return true
 end
 
 function ProBeltMaterials.addMaterial(vehicle, fillTypeIndex, materialType, diffuse, normal, specular)
@@ -165,6 +167,13 @@ function ProBeltMaterials.addMaterial(vehicle, fillTypeIndex, materialType, diff
         return
     end
 
+    -- look for the holder before copying: an unheld copy would be freed and break the belt, so without a
+    -- shape the crop keeps no material and nothing is copied
+    local template = ProBeltMaterials.findTemplate(vehicle)
+    if template == nil then
+        return
+    end
+
     materialId = setMaterialDiffuseMapFromFile(materialId, diffuse, true, true, false)
     if normal ~= nil then
         materialId = setMaterialNormalMapFromFile(materialId, normal, true, false, false)
@@ -173,9 +182,7 @@ function ProBeltMaterials.addMaterial(vehicle, fillTypeIndex, materialType, diff
         materialId = setMaterialGlossMapFromFile(materialId, specular, true, false, false)
     end
 
-    if not ProBeltMaterials.keepMaterial(vehicle, materialId) then
-        return -- an unheld material would be freed and break the belt, so the crop keeps no material
-    end
+    ProBeltMaterials.keepMaterial(template, materialId)
 
     g_materialManager:addMaterial(fillTypeIndex, g_materialManager:getMaterialTypeByName(materialType), index, materialId)
 

@@ -17,6 +17,7 @@ Logging = {
     warning = function(f, ...) table.insert(LOG, {level = "warning", text = fmt(f, ...)}) end,
     info = function(f, ...) table.insert(LOG, {level = "info", text = fmt(f, ...)}) end,
     xmlWarning = function(xmlFile, f, ...) table.insert(LOG, {level = "xmlWarning", text = fmt(f, ...)}) end,
+    error = function(f, ...) table.insert(LOG, {level = "error", text = fmt(f, ...)}) end,
 }
 function logged(level, pattern)
     local n = 0

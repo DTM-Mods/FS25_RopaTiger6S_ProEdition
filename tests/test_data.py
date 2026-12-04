@@ -35,6 +35,8 @@ MD = ET.parse(path("modDesc.xml")).getroot()
 TIGER = ET.parse(path("tiger6S.xml")).getroot()
 HDR = ET.parse(path("rrXL9", "rrXL9.xml")).getroot()
 TRL = ET.parse(path("rrXLTrailer", "rrXLTrailer.xml")).getroot()
+MK2 = ET.parse(path("rrXL9MK2", "rrXL9_MK2.xml")).getroot()
+COMPAT = "scripts/RopaLegacySaveCompatibility.lua"
 I3D = {"tiger": ET.parse(path("tiger6S.i3d")).getroot(),
        "hdr": ET.parse(path("rrXL9", "rrXL9.i3d")).getroot(),
        "trl": ET.parse(path("rrXLTrailer", "rrXLTrailer.i3d")).getroot()}
@@ -89,7 +91,7 @@ def anim(veh, name):
 
 # ------------------------------------------------------------------------------------------------------ MOD
 def test_moddesc():
-    check(en(MD.find("title")) == "Ropa Tiger 6S ProEdition", "MOD-010 the mod list title")
+    check(en(MD.find("title")) == "Ropa Tiger S PRX", "MOD-010 the mod list title")
     check(MD.findtext("author") == "DTM Mods, PropaineX", "MOD-010 the author is 'DTM Mods, PropaineX'")
     check(MD.get("descVersion") == "116", "MOD-020 descVersion is 116")
     mp = MD.find("multiplayer")
@@ -98,8 +100,8 @@ def test_moddesc():
     check(icon == "icon_tiger6S.dds", "MOD-040 the mod icon is icon_tiger6S.dds")
     check(shipped(icon) and dds(icon) == (512, 512, 0, b"DXT1"), "MOD-040 the icon is 512x512 DXT1 without mipmaps")
     items = [e.get("xmlFilename") for e in MD.iter("storeItem")]
-    check(items == ["tiger6S.xml", "rrXL9/rrXL9.xml", "rrXLTrailer/rrXLTrailer.xml"],
-          "MOD-050 three store items in order: Tiger, header, trailer")
+    check(items == ["tiger6S.xml", "rrXL9/rrXL9.xml", "rrXLTrailer/rrXLTrailer.xml", "rrXL9MK2/rrXL9_MK2.xml"],
+          "MOD-050 four store items in order: Tiger, header, trailer, RRXL9 MK2")
     specs = [attrs(s) for s in MD.findall("specializations/specialization")]
     check(specs == [{"name": "windowTint", "className": "WindowTint", "filename": "scripts/WindowTint.lua"},
                     {"name": "proPaint", "className": "ProPaint", "filename": "scripts/ProPaint.lua"},
@@ -120,10 +122,13 @@ def test_moddesc():
               "MOD-070 %s = %s + %s, class Vehicle" % (name, parent, sp))
     check(TIGER.get("type") == "ropaTigerPro" and HDR.get("type") == "ropaHeaderPro"
           and TRL.get("type") == "ropaHeaderTrailerPro", "MOD-070 the three vehicle XML files use these types")
-    check(MD.find("l10n") is None and MD.find("inputBinding") is None and MD.find("actions") is None
-          and MD.find("extraSourceFiles") is None, "MOD-080 no l10n, input bindings, actions or extra sources")
+    check(MD.find("l10n") is None and MD.find("inputBinding") is None and MD.find("actions") is None,
+          "MOD-080 no l10n, input bindings or actions")
+    extra = [s.get("filename") for s in MD.findall("extraSourceFiles/sourceFile")]
+    check(extra == [COMPAT] and len(MD.findall("extraSourceFiles")) == 1,
+          "MOD-080 SAVE-010 the only extra source file is the save compatibility script (got %s)" % extra)
     check(not os.path.isdir(path("translations")) and not os.path.isdir(path("l10n")), "MOD-080 no l10n folder")
-    for f in ("WindowTint", "ProPaint", "ProBeltMaterials", "PipeBeltStop"):
+    for f in ("WindowTint", "ProPaint", "ProBeltMaterials", "PipeBeltStop", "RopaLegacySaveCompatibility"):
         lua = read("scripts/%s.lua" % f)
         code = "\n".join(l.split("--")[0] for l in lua.splitlines())
         check("addConsoleCommand" not in code and "registerActionEvent" not in code and "InputAction" not in code,
@@ -155,23 +160,30 @@ def tiger_template():
 
 def test_description():
     d_en, d_de = en(MD.find("description")), de(MD.find("description"))
-    blocks_en = d_en.strip().split("\n\n")[:3]
-    blocks_de = d_de.strip().split("\n\n")[:3]
+    blocks_en = d_en.strip().split("\n\n")[:4]
+    blocks_de = d_de.strip().split("\n\n")[:4]
     keys_en = [[l.split(":")[0] for l in b.splitlines()] for b in blocks_en]
     check(keys_en == [["Tiger 6S ProEdition", "Category", "Price", "Power", "Max. speed", "Working speed", "Capacity"],
                       ["RR-XL 9x45 ProEdition", "Category", "Price", "Working width", "Working speed"],
-                      ["RR-XL 9x45 header trailer ProEdition", "Category", "Price"]],
-          "MOD-100 the English description starts with the three vehicle templates in order")
+                      ["RR-XL 9x45 header trailer ProEdition", "Category", "Price"],
+                      ["RRXL9 MK2", "Category", "Price", "Working width", "Working speed"]],
+          "MOD-100 the English description starts with the four vehicle templates in order")
     keys_de = [[l.split(":")[0] for l in b.splitlines()] for b in blocks_de]
     check(keys_de == [["Tiger 6S ProEdition", "Shopkategorie", "Preis", "Leistung", "Höchstgeschwindigkeit",
                        "Arbeitsgeschwindigkeit", "Kapazität"],
                       ["RR-XL 9x45 ProEdition", "Shopkategorie", "Preis", "Arbeitsbreite", "Arbeitsgeschwindigkeit"],
-                      ["RR-XL 9x45 Schneidwerkswagen ProEdition", "Shopkategorie", "Preis"]],
+                      ["RR-XL 9x45 Schneidwerkswagen ProEdition", "Shopkategorie", "Preis"],
+                      ["RRXL9 MK2", "Shopkategorie", "Preis", "Arbeitsbreite", "Arbeitsgeschwindigkeit"]],
           "MOD-100 the German description has the same blocks and lines")
-    check(blocks_en[0].splitlines()[0] == store(TIGER).findtext("name")
-          and blocks_en[1].splitlines()[0] == store(HDR).findtext("name"),
+    check(len(blocks_en) == len(blocks_de) == 4
+          and blocks_en[0].splitlines()[0] == blocks_de[0].splitlines()[0] == store(TIGER).findtext("name")
+          and blocks_en[1].splitlines()[0] == blocks_de[1].splitlines()[0] == store(HDR).findtext("name")
+          and blocks_en[3].splitlines()[0] == blocks_de[3].splitlines()[0] == store(MK2).findtext("name"),
           "MOD-100 the block titles are the shop names")
     t_price, hp_std, hp_pro, vmax, work, caps, h_price, width, h_work, r_price = tiger_template()
+    m_price = int(store(MK2).findtext("price"))
+    m_width = store(MK2).findtext("specs/workingWidth")
+    m_work = int(MK2.find("base/speedLimit").get("value"))
 
     def de_num(n):
         return "{:,}".format(n).replace(",", ".")
@@ -183,7 +195,9 @@ def test_description():
                ["RR-XL 9x45 ProEdition", "Category: Beet Harvester Headers", "Price: ${:,}".format(h_price),
                 "Working width: %s m" % width, "Working speed: %d kph" % h_work],
                ["RR-XL 9x45 header trailer ProEdition", "Category: Beet Harvester Headers",
-                "Price: ${:,}".format(r_price)]]
+                "Price: ${:,}".format(r_price)],
+               ["RRXL9 MK2", "Category: Beet Harvester Headers", "Price: ${:,}".format(m_price),
+                "Working width: %s m" % m_width, "Working speed: %d kph" % m_work]]
     check([b.splitlines() for b in blocks_en] == want_en, "MOD-110 the English template figures match the data")
     want_de = [["Tiger 6S ProEdition", "Shopkategorie: Rübenroder", "Preis: %s €" % de_num(t_price),
                 "Leistung: %d PS (%d PS mit dem Motor Tiger ProEdition)" % (hp_std, hp_pro),
@@ -192,11 +206,16 @@ def test_description():
                ["RR-XL 9x45 ProEdition", "Shopkategorie: Rübenroder-Schneidwerke", "Preis: %s €" % de_num(h_price),
                 "Arbeitsbreite: %s m" % width.replace(".", ","), "Arbeitsgeschwindigkeit: %d km/h" % h_work],
                ["RR-XL 9x45 Schneidwerkswagen ProEdition", "Shopkategorie: Rübenroder-Schneidwerke",
-                "Preis: %s €" % de_num(r_price)]]
+                "Preis: %s €" % de_num(r_price)],
+               ["RRXL9 MK2", "Shopkategorie: Rübenroder-Schneidwerke", "Preis: %s €" % de_num(m_price),
+                "Arbeitsbreite: %s m" % m_width.replace(".", ","), "Arbeitsgeschwindigkeit: %d km/h" % m_work]]
     check([b.splitlines() for b in blocks_de] == want_de, "MOD-110 the German template figures match the data")
     check((t_price, hp_std, hp_pro, vmax, work, caps, h_price, width, h_work, r_price)
           == (699000, 796, 996, 40, 15, [43000, 57500, 63000], 79000, "5.5", 15, 9000),
           "MOD-110 the data behind the template: 699000, 796/996 hp, 40, 15, 43/57.5/63 m3, 79000, 5.5, 15, 9000")
+    check((m_price, m_width, m_work) == (139000, "9.45", 15) and store(MK2).findtext("category") == "beetHarvesterCutters",
+          "MOD-110 the MK2 data behind the template: 139000, 9.45 m, 15 km/h, Beet Harvester Headers")
+    check("$" not in d_de.split("\nChangelog")[0], "MOD-110 the German prices are in euros")
     check(store(TIGER).findtext("category") == "beetHarvesters"
           and store(HDR).findtext("category") == store(TRL).findtext("category") == "beetHarvesterCutters",
           "MOD-110 the categories behind 'Beet Harvesters' and 'Beet Harvester Headers'")
@@ -205,7 +224,8 @@ def test_description():
                   "Normal 43 m³", "Boosted 57.5 m³", "Extreme 63 m³", "996 hp Tiger ProEdition engine",
                   "window tint (Light, Medium or Dark)", "side logo and rear logo", "main color theme",
                   "mechanical parts color", "rim color", "black color group (#1)",
-                  "the trailer also has a rim color", "every player needs the mod"):
+                  "the trailer also has a rim color", "every player needs the mod",
+                  "RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m"):
         check(words in body, "MOD-120 the English description says '%s'" % words)
     version = MD.findtext("version")
     for lang, text in (("en", d_en), ("de", d_de)):
@@ -221,9 +241,9 @@ def test_docs():
     caps = [c.find("fillUnits/fillUnit").get("capacity")
             for c in TIGER.findall("fillUnit/fillUnitConfigurations/fillUnitConfiguration")]
     names = [c.get("name") for c in TIGER.findall("fillUnit/fillUnitConfigurations/fillUnitConfiguration")]
-    m = re.search(r"([\d.]+) m³ tank", readme)
-    check(m is not None and float(m.group(1)) * 1000 == float(caps[names.index("Boosted")]),
-          "MOD-160 the README's 57.5 m³ tank is the Boosted tank")
+    want = ", ".join("%s %s m³" % (n, ("%g" % (float(c) / 1000))) for n, c in zip(names, caps))
+    check(names == ["Normal", "Boosted", "Extreme"] and "three tanks (%s)" % want in readme,
+          "MOD-160 the README names the three tanks with their sizes (%s)" % want)
     m = re.search(r"(\d+) hp Tiger ProEdition engine", readme)
     hp = {c.get("name"): c.get("hp") for c in TIGER.findall("motorized/motorConfigurations/motorConfiguration")}
     check(m is not None and m.group(1) == hp.get("Tiger ProEdition"), "MOD-160 the README's 996 hp engine")
@@ -254,6 +274,12 @@ def test_modhub_sheet():
     check(shots == ["%d.jpg" % i for i in range(1, 7)]
           and all(Image.open(path("modhub", "screenshots", f)).size == (1600, 900) for f in shots),
           "MOD-170 six ModHub screenshots 1.jpg to 6.jpg, 1600x900")
+    check(sheet.splitlines()[0] == "# ModHub upload: %s" % title, "MOD-180 the sheet's title line is modDesc's title")
+    before = sheet.split("## Before uploading", 1)[-1]
+    check("## Before uploading" in sheet and '("%s")' % title in before, "MOD-180 the notes name the mod by its title")
+    check("textures and sounds are copied" not in before and "loaded from the game (`$data`), not copied" in before,
+          "MOD-180 the notes say the identical textures load from the game, not copied into the mod")
+    check("RRXL9 MK2" in before and "model of its own" in before, "MOD-180 the notes say the RRXL9 MK2 is a model of its own")
 
 
 def test_zip():
@@ -305,12 +331,91 @@ def test_files_shipped():
             if k in ("filename", "file") and not v.startswith("$"):
                 names.append(v)
     names += [s.get("filename") for s in MD.iter("specialization") if s.get("filename")]
+    names += [s.get("filename") for s in MD.findall("extraSourceFiles/sourceFile")]
     for n in names:
         check(shipped(n), "MOD-230 %s is shipped" % n)
     check(sum(n.startswith("effects/belt/") for n in set(names)) == 24, "MOD-230 the 24 belt textures")
     check(sum(n.startswith("textures/windowTint") for n in set(names)) == 3, "MOD-230 the three tint textures")
     check({"sounds/tiger6S.xml", "sounds/tiger6S_loop.gls"} <= set(names), "MOD-230 the sound XML and engine loop")
-    check(sum(n.endswith(".lua") for n in names) == 4, "MOD-230 the four scripts")
+    check(sum(n.endswith(".lua") for n in names) == 5 and COMPAT in names,
+          "MOD-230 the five scripts: four specializations and the extra source file")
+
+
+def git_files():
+    import subprocess
+    out = subprocess.run(["git", "ls-files", "-z"], cwd=PROJ, capture_output=True, check=True).stdout
+    return [f for f in out.decode("utf-8").split("\0") if f]
+
+
+DEV_DIRS = (".github/", "docs/", "tests/", "previews/", "modhub/", "screenshots/", "source/", "tools/")
+GAME_EXT = (".xml", ".lua", ".i3d", ".shapes", ".anim", ".dds", ".ogg", ".wav", ".gls", ".gdm", ".grle")
+
+
+def test_no_spaces():
+    files = [f for f in git_files() if not f.startswith(DEV_DIRS) and f.endswith(GAME_EXT) and shipped(f)]
+    check(len(files) > 50, "MOD-240 the shipped files were found (%d)" % len(files))
+    spaced = [f for f in files if " " in f]
+    check(spaced == [], "MOD-240 no shipped file has a space in its path: %s" % spaced)
+    check(not any(f.startswith("RRXL9 MK2/") for f in git_files()),
+          "MOD-240 the MK2 folder is rrXL9MK2/, not 'RRXL9 MK2/'")
+
+
+# ------------------------------------------------------------------------------------------------------ MK2
+def same_xml(a, b):
+    def norm(e):
+        if e is None:
+            return None
+        return e.tag, tuple(sorted(e.attrib.items())), (e.text or "").strip(), tuple(norm(c) for c in e)
+    return a is not None and norm(a) == norm(b)
+
+
+def test_mk2():
+    s = store(MK2)
+    check(s.findtext("name") == "RRXL9 MK2" and s.findtext("brand") == "ROPA"
+          and s.findtext("category") == "beetHarvesterCutters", "MK2-010 RRXL9 MK2, ROPA, beetHarvesterCutters")
+    check([f.text for f in s.iter("function")] == ["$l10n_function_cutter"]
+          and MK2.findtext("base/typeDesc") == "$l10n_typeDesc_cutter", "MK2-010 the game's cutter texts")
+    check(s.findtext("price") == "139000" and s.findtext("lifetime") == "600"
+          and s.findtext("specs/workingWidth") == "9.45", "MK2-010 139,000, lifetime 600, 9.45 m")
+    check([c.get("xmlFilename") for c in s.findall("specs/combination")] == ["tiger6S.xml"],
+          "MK2-010 the shop suggests the Tiger")
+    img = s.findtext("image")
+    check(img == "rrXL9MK2/store_rrXL9_MK2.dds" and shipped(img) and dds(img) == (512, 512, 0, b"DXT5"),
+          "MK2-020 the shop image rrXL9MK2/store_rrXL9_MK2.dds, shipped, 512x512 DXT5 without mipmaps")
+    base = MK2.find("base")
+    i3d = base.findtext("filename")
+    check(MK2.get("type") == "ropaHeaderPro" and base.find("mapHotspot").get("type") == "CUTTER"
+          and base.find("schemaOverlay").get("name") == "CUTTER" and i3d == "rrXL9MK2/rrXL9_MK2.i3d"
+          and base.find("speedLimit").get("value") == "15", "MK2-030 a ropaHeaderPro CUTTER from rrXL9_MK2.i3d, 15 km/h")
+    root = ET.parse(path(i3d)).getroot()
+    refs = [f.get("filename") for f in root.iter("File")]
+    check(shipped(i3d) and refs and all(f.startswith("$data/") for f in refs),
+          "MK2-030 the i3d is shipped and names only game files")
+    shapes = "rrXL9MK2/" + root.find("Shapes").get("externalShapesFile")
+    check(shipped(shapes), "MK2-030 the shapes file %s is shipped" % shapes)
+    check(MK2.find("cutter").get("fruitTypes") == HDR.find("cutter").get("fruitTypes") == CROPS,
+          "MK2-040 the same ten cutter crops as the header")
+    check(MK2.find("fruitPreparer").get("fruitTypes") == HDR.find("fruitPreparer").get("fruitTypes")
+          == "sugarBeet beetroot potato sugarCane", "MK2-040 the same four topped crops as the header")
+    for block in ("baseColorConfigurations", "designColorConfigurations", "proPaint", "proBeltMaterials", "wearable",
+                  "washable", "turnOnVehicle"):
+        check(same_xml(MK2.find(block), HDR.find(block)), "MK2-050 the %s block is the header's" % block)
+    confs = MK2.findall("foldable/foldingConfigurations/foldingConfiguration")
+    parts = confs[0].find("foldingParts") if confs else None
+    check(len(confs) == 1 and [p.get("animationName") for p in parts.findall("foldingPart")] == ["folding"]
+          and anim(MK2, "folding") is not None, "MK2-060 one folding configuration with the animation folding")
+    check(attrs(parts) is not None and parts.get("turnOnFoldMinLimit") == parts.get("turnOnFoldMaxLimit") == "0"
+          and parts.get("loweringMinLimit") == parts.get("loweringMaxLimit") == "0"
+          and parts.get("detachingMinLimit") == "0" and parts.get("detachingMaxLimit") == "0.01",
+          "MK2-060 turned on and lowered only at folding 0, detached only at 0 to 0.01")
+    work = ["rrXL9.xml", "rrXL9.i3d", "rrXL9.i3d.shapes", "rrXL9_MK2_motion.xml", "rrXL9_normal.dds", "rrXL9_vmask.dds",
+            "rrXL9Additional_normal.dds", "rrXL9Additional_vmask.dds", "rrXL9Decals_diffuse.dds", "store_rrXL9.dds"]
+    for f in work:
+        check(os.path.isfile(path("rrXL9MK2", f)) and not shipped("rrXL9MK2/" + f), "MK2-070 rrXL9MK2/%s is left out" % f)
+    ships = sorted(f for f in git_files() if f.startswith("rrXL9MK2/") and shipped(f))
+    check(ships == sorted(["rrXL9MK2/rrXL9_MK2.xml", "rrXL9MK2/rrXL9_MK2.i3d", "rrXL9MK2/rrXL9_MK2.i3d.shapes",
+                           "rrXL9MK2/store_rrXL9_MK2.dds"]),
+          "MK2-070 the zip ships only the MK2's XML, i3d, shapes and shop image (got %s)" % ships)
 
 
 # ------------------------------------------------------------------------------------------------------ STORE

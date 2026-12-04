@@ -4,13 +4,21 @@
 HANDOFF.md
 source/**
 previews/**
-RRXL9 MK2/*.blend*
-RRXL9 MK2/*.json
-RRXL9 MK2/*.py
-RRXL9 MK2/rrXL9.xml
-RRXL9 MK2/rrXL9.i3d
-RRXL9 MK2/rrXL9.i3d.shapes
-RRXL9 MK2/rrXL9_MK2_motion.xml
+rrXL9MK2/*.blend*
+rrXL9MK2/*.json
+rrXL9MK2/*.py
+rrXL9MK2/rrXL9.xml
+rrXL9MK2/rrXL9.i3d
+rrXL9MK2/rrXL9.i3d.shapes
+rrXL9MK2/rrXL9_MK2_motion.xml
+# MK2 work copies of the game's RR-XL 9x45 textures and the regular header's shop image: the MK2's i3d
+# loads the textures from $data and it has its own shop image (TestRunner reports these as unused files)
+rrXL9MK2/rrXL9_normal.dds
+rrXL9MK2/rrXL9_vmask.dds
+rrXL9MK2/rrXL9Additional_normal.dds
+rrXL9MK2/rrXL9Additional_vmask.dds
+rrXL9MK2/rrXL9Decals_diffuse.dds
+rrXL9MK2/store_rrXL9.dds
 
 # unused: nothing in the mod references these
 tiger6DecalsInterior_normal.dds

@@ -25,6 +25,8 @@ from the mod's belt textures.
   first shape without children found below the vehicle's root node (or of the first shape, its children removed),
   under one invisible node `proBeltMaterialHolder` in the scene root, made once and made again if it was deleted.
   When the vehicle has no shape, the script logs a warning and the crop gets no material.
+- **BELT-145** The shape that will hold a new material is looked for before the material is copied: when the vehicle
+  has none, no texture is loaded and no copy is made at all (before 1.3.1.1 the copy was made and left unheld).
 - **BELT-150** The new material is registered with the game's material manager for the crop, the type and material
   index 1, so the belts pick it up like a game material, and the script logs which crop, type and texture it
   registered.

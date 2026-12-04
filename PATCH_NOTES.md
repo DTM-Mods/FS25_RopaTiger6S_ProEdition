@@ -4,9 +4,20 @@
 
 # Patch notes
 
+## 1.3.1.1 - 2026-12-04 - RRXL9 MK2 test build
+
+The first build with the RRXL9 MK2 that goes out (1.2.2.0 to 1.3.1.0 below were local builds only). Untested in game.
+
+- New: **RRXL9 MK2**, a 9.45 m header with folding wings and 21 rows, as its own shop item next to the RR-XL 9x45 ProEdition ($139,000, 15 kph, the same ten crops and colors). Its folder is now `rrXL9MK2/` (GIANTS TestRunner can't follow paths with spaces), and the zip leaves out the work copies of the game's textures kept there.
+- The mod list shows the title **Ropa Tiger S PRX**.
+- The zip keeps its released name, `FS25_RopaTiger6S_ProEdition.zip`: savegames know the mod by its zip name, so the rename to `FS25_Ropa_Tiger6S_PRX.zip` planned in 1.2.2.0 is not part of this build. The save compatibility script from 1.2.2.0 ships, but does nothing while the zip has its released name.
+- Belt crops: when a machine has no part to hold a belt texture, no texture copy is made at all.
+- Paint: a paint entry with an empty node list now gives an XML warning instead of silently painting nothing.
+- The description lists the RRXL9 MK2 in GIANTS' ModHub layout, its German price in euros.
+
 ## 1.3.1.0 - 2026-11-21 - MK2 hydraulics and inward crop flow
 
-- Changed both wing crop effects to carry the crop inward to the centre header, while the centre continues feeding into the harvester. Crop fade and travel direction follow that path; structural header parts are unchanged. Untested in game.
+- Changed both wing crop effects to carry the crop inward to the center header, while the center continues feeding into the harvester. Crop fade and travel direction follow that path; structural header parts are unchanged. Untested in game.
 - Fixed both folding hydraulic cylinders separating from their mounts: barrels and rods now follow the pin-to-pin axis and stay joined through folding and lifting.
 - Kept cylinder sizes, hinge placement, other header parts and saved vehicle paths. Existing MK2 headers can use the fix after reloading.
 - Reproduced the old visible barrel error in GIANTS Editor; 1,704 actual barrel/rod checks passed after the fix, including rotated/translated attachment poses. Untested in game.
@@ -30,16 +41,16 @@
 
 ## Unreleased RRXL9 MK2 — 2026-11-21
 
-- Added 9.45 m harvesting/topping coverage, crop effects across the centre and wings, and wider AI markers. Harvesting requires the header to be lowered and fully unfolded. Untested in game.
+- Added 9.45 m harvesting/topping coverage, crop effects across the center and wings, and wider AI markers. Harvesting requires the header to be lowered and fully unfolded. Untested in game.
 - Matched the regular Pro Edition header's crop support exactly: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane, with its existing topping setup and crop belt materials. Untested in game.
-- Added the Tiger attachment and header physics: 15 convex collision shapes follow the centre, wings and support frames. Set an estimated 6,200 kg mass with the centre of gravity moving as the wings fold. Raise the header before folding; unfold before detaching. Native collision/motion and file checks passed; handling and attachment remain untested in game.
+- Added the Tiger attachment and header physics: 15 convex collision shapes follow the center, wings and support frames. Set an estimated 6,200 kg mass with the center of gravity moving as the wings fold. Raise the header before folding; unfold before detaching. Native collision/motion and file checks passed; handling and attachment remain untested in game.
 - Added the native wing-folding and moving-part rig: both wings fold together, the hydraulic rods follow their pins, and the original topper-arm and cleaning-roller bindings are restored. Engine motion checks passed; untested in game.
 - Corrected the finish on a few small metal faces using the original model's material subsets.
-- Completed the game-model asset: approved centre and wings exported as a compiled I3D, with original metal, rubber and paint materials restored. Added UV mapping for the rebuilt tube assembly and fabricated hinge parts, with paint, dirt and wear shader controls. Untested in game; full vehicle/shop integration remains pending.
-- Removed the small loose piece and nearby short plate above the centre section's seven-tube bracket. Preview model only; untested in game.
-- Current centre-section preview: mirrored the right-hand seven-tube assembly and its bracket onto the left. Kept the cut-out area. Untested in game.
+- Completed the game-model asset: approved center and wings exported as a compiled I3D, with original metal, rubber and paint materials restored. Added UV mapping for the rebuilt tube assembly and fabricated hinge parts, with paint, dirt and wear shader controls. Untested in game; full vehicle/shop integration remains pending.
+- Removed the small loose piece and nearby short plate above the center section's seven-tube bracket. Preview model only; untested in game.
+- Current center-section preview: mirrored the right-hand seven-tube assembly and its bracket onto the left. Kept the cut-out area. Untested in game.
 - Added a matching bracket at the opposite end of the left wing's seven lower tubes. Preview model only; untested in game.
-- Centred the seventh lower tube in the left wing's end brackets to match the other six. Updated preview model only; untested in game.
+- Centered the seventh lower tube in the left wing's end brackets to match the other six. Updated preview model only; untested in game.
 
 ## 1.2.1.4
 

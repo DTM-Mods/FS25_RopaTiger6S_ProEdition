@@ -177,6 +177,14 @@ check(logged("xmlWarning", "Invalid colorScale '1 x 0' in 'vehicle.proPaint.pain
 check(#painted(s, s.body, 0) == 0 and one(s, s.body, 1, "baseColor") and #APPLIED == 2,
     "PAINT-110 invalid entries are skipped, the others still paint")
 
+-- PAINT-115 an empty nodes list
+s = paintScene({'<paint nodes=""/>', '<paint colorScale="1 0 0" nodes="  "/>', '<paint colorScale="0 1 0" nodes="body"/>'})
+ProPaint.onLoadFinished(s.vehicle)
+check(logged("xmlWarning", "Empty nodes in 'vehicle.proPaint.paint(0)'") == 1
+    and logged("xmlWarning", "Empty nodes in 'vehicle.proPaint.paint(1)'") == 1 and #LOG == 2,
+    "PAINT-115 an empty or blank nodes list: the XML warning")
+check(#APPLIED == 1 and one(s, s.body, 1, "baseColor"), "PAINT-115 the empty entries are skipped, the others still paint")
+
 -- an entry with nodes and no colorScale matches every color on those shapes
 s = paintScene({'<paint nodes="body"/>'})
 ProPaint.onLoadFinished(s.vehicle)
@@ -361,6 +369,9 @@ ProBeltMaterials.onLoad(s.vehicle)
 check(logged("warning", "ProBeltMaterials: no shape found on 'belt.xml' to hold the belt materials") == 2
     and #callsOf("addMaterial") == 0 and ProBeltMaterials.materials[ft("CARROT")] == nil,
     "BELT-140 no shape: warning, the crop gets no material")
+check(#callsOf("setMaterialDiffuseMapFromFile") == 0 and #callsOf("setMaterialNormalMapFromFile") == 0
+    and #callsOf("setMaterialGlossMapFromFile") == 0 and #callsOf("clone") == 0,
+    "BELT-145 no shape: no texture is loaded and no material copy is made")
 s = beltScene({CARROT})
 ProBeltMaterials.onLoad(s.vehicle)
 holder = ProBeltMaterials.holderNode
