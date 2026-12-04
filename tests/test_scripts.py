@@ -446,6 +446,28 @@ def test_save_compat():
           and int(g.logged("error", "%s: cannot migrate existing Ropa 'rrXL9/rrXL9.xml': replacement store item is "
                                     "unavailable" % new)) == 1,
           "SAVE-040 no store item in the running mod: the error, nothing changed")
+    # SAVE-070 the MK2's old folder 'RRXL9 MK2/' (1.3.1.0, live from 2026-11-22) -> 'rrXL9MK2/'
+    g = compat_runtime(new, ["MODS/%s/rrXL9MK2/rrXL9_MK2.xml" % new]).globals()
+    for saved in ("$moddir$%s/RRXL9 MK2/rrXL9_MK2.xml" % new, "$moddir$%s\\RRXL9 MK2\\rrXL9_MK2.xml" % new):
+        xml, r1, r2 = g.loadSaved(saved)
+        v = xml["values"]
+        check(v["vehicles.vehicle(3)#filename"] == "$moddir$%s/rrXL9MK2/rrXL9_MK2.xml" % new
+              and v["vehicles.vehicle(3)#modName"] == "OLD" and (r1, r2) == ("loaded", "second"),
+              "SAVE-070 %r loads from the MK2's new folder, modName kept (got %s)" % (saved, v["vehicles.vehicle(3)#filename"]))
+    check(int(g.logged("info", "%s: loading existing Ropa 'RRXL9 MK2/rrXL9_MK2.xml' from its new folder "
+                               "'rrXL9MK2/rrXL9_MK2.xml'" % new)) == 2, "SAVE-070 the info line")
+    for other in ("$moddir$%s/RRXL9 MK2/other.xml" % new, "$moddir$FS25_SomeOtherMod/RRXL9 MK2/rrXL9_MK2.xml",
+                  "$moddir$%s/rrXL9MK2/rrXL9_MK2.xml" % new):
+        xml, _, _ = g.loadSaved(other)
+        check(xml["values"]["vehicles.vehicle(3)#filename"] == other, "SAVE-070 %r is left alone" % other)
+    g = compat_runtime(new, []).globals()
+    xml, r1, _ = g.loadSaved("$moddir$%s/RRXL9 MK2/rrXL9_MK2.xml" % new)
+    check(xml["values"]["vehicles.vehicle(3)#filename"] == "$moddir$%s/RRXL9 MK2/rrXL9_MK2.xml" % new and r1 == "loaded"
+          and int(g.logged("error", "%s: cannot move existing Ropa 'RRXL9 MK2/rrXL9_MK2.xml': store item "
+                                    "'rrXL9MK2/rrXL9_MK2.xml' is unavailable" % new)) == 1,
+          "SAVE-070 no MK2 store item: the error, nothing changed")
+    g = compat_runtime(LEGACY, ["MODS/%s/rrXL9MK2/rrXL9_MK2.xml" % LEGACY]).globals()
+    check(g.isOriginal() is True, "SAVE-070 under the old zip name nothing is hooked (SAVE-020)")
     with open(os.path.join(PROJ, EXTRA[0]), encoding="utf-8") as fh:
         code = "\n".join(l.split("--")[0] for l in fh.read().splitlines())
     check(not any(w in code for w in ("saveXMLFile", "saveToXMLFile", "createXMLFile", "io.open", "io.write")),

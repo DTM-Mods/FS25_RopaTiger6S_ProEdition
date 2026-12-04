@@ -4,7 +4,12 @@
 
 # Patch notes
 
-## 1.3.1.2 - 2026-12-04 - released
+## 1.3.1.3 - 2026-12-04 - released
+
+- The server ran 1.3.1.0 with the MK2 in the folder `RRXL9 MK2/`; since 1.3.1.1 it is in `rrXL9MK2/`. An MK2 saved
+  under the old folder now loads from the new one (SAVE-070), so it stays in the savegame.
+
+## 1.3.1.2 - 2026-12-04 - not released (pre-release only)
 
 - The zip is `FS25_Ropa_Tiger6S_PRX.zip` again, the name the DTM server has run since 2026-11-22 (MOD-201); 1.3.1.1
   had gone back to `FS25_RopaTiger6S_ProEdition.zip`, which savegames on the server no longer know. Machines saved
