@@ -414,7 +414,7 @@ def test_mk2():
               if e.get("effectClass") == "MorphPositionEffect"}
     check(set(morphs) == {"C_morphMesh", "L1_morphMesh", "R1_morphMesh"}
           and all(e.get("materialType") == "belt_cropDirt" and e.get("scrollSpeed") == "0.8" for e in morphs.values()),
-          "MK2-065 center and both wing morph meshes use belt_cropDirt with scrollSpeed 0.8")
+          "MK2-066 center and both wing morph meshes use belt_cropDirt with scrollSpeed 0.8")
     work = ["rrXL9.xml", "rrXL9.i3d", "rrXL9.i3d.shapes", "rrXL9_MK2_motion.xml", "rrXL9_normal.dds", "rrXL9_vmask.dds",
             "rrXL9Additional_normal.dds", "rrXL9Additional_vmask.dds", "rrXL9Decals_diffuse.dds", "store_rrXL9.dds"]
     for f in work:

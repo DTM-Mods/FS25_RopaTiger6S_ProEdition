@@ -4,6 +4,11 @@
 
 # Patch notes
 
+## 1.4.1.0 - 2026-12-13 - MK2 wing crop direction
+
+- RRXL9 MK2: in the game the crop on both wing belts ran front to back (seen on the server, 1.4.0.0). The crop picture on each wing belt is turned a quarter turn, the left and right wings in opposite directions, so it runs from the outer edge to the inner edge toward the center (`MK2-067`). Only the two wing belt meshes changed, in `rrXL9_MK2.i3d.shapes`; belt settings unchanged (`MK2-066`, retires `MK2-065`).
+- Untested in game.
+
 ## 1.4.0.0 - 2026-12-12 - Field peas
 
 - Both headers harvest field peas (`PEAS`), separately from standard peas (`PEA`), on maps that supply the crop.

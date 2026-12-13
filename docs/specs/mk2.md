@@ -23,8 +23,15 @@ own; the regular RR-XL 9x45 ProEdition (HDR) stays as it is.
   `turnOnVehicle` blocks hold the same elements and values as in `rrXL9/rrXL9.xml`.
 - **MK2-060** One folding configuration with the animation `folding`: it can be turned on and lowered only fully
   unfolded (folding 0) and detached only unfolded (folding 0 to 0.01).
-- **MK2-065** Both wing crop-effect meshes (`L1_morphMesh`, `R1_morphMesh`) feed inward toward the center with 1:1
-  UV0 texel scale matching `C_morphMesh` (`scrollSpeed="0.8"` on all three `MorphPositionEffect` entries).
+- ~~**MK2-065** Both wing crop-effect meshes (`L1_morphMesh`, `R1_morphMesh`) feed inward toward the center with 1:1
+  UV0 texel scale matching `C_morphMesh` (`scrollSpeed="0.8"` on all three `MorphPositionEffect` entries).~~ Retired
+  in 1.4.1.0, replaced by MK2-066 and MK2-067.
+- **MK2-066** The center and both wing crop belts (`C_morphMesh`, `L1_morphMesh`, `R1_morphMesh`) are
+  `MorphPositionEffect` entries with `materialType="belt_cropDirt"` and `scrollSpeed="0.8"`.
+- **MK2-067** The crop picture (UV0) on each wing crop belt is turned a quarter turn from 1.4.0.0, the left wing
+  (`L1_morphMesh`) and the right wing (`R1_morphMesh`) in opposite directions, at the same size, so that in the game
+  the crop on both wings runs from the outer edge to the inner edge toward the center, never front to back. Only
+  UV0 of those two meshes differs from 1.4.0.0. [manual]
 
 ## Package
 - **MK2-070** The zip ships only the MK2's vehicle XML, i3d, `.shapes` file and shop image from `rrXL9MK2/`; it leaves
