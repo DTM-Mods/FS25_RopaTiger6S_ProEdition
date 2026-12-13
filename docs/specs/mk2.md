@@ -28,10 +28,12 @@ own; the regular RR-XL 9x45 ProEdition (HDR) stays as it is.
   in 1.4.1.0, replaced by MK2-066 and MK2-067.
 - **MK2-066** The center and both wing crop belts (`C_morphMesh`, `L1_morphMesh`, `R1_morphMesh`) are
   `MorphPositionEffect` entries with `materialType="belt_cropDirt"` and `scrollSpeed="0.8"`.
-- **MK2-067** The crop picture (UV0) on each wing crop belt is turned a quarter turn from 1.4.0.0, the left wing
+- ~~**MK2-067** The crop picture (UV0) on each wing crop belt is turned a quarter turn from 1.4.0.0, the left wing
   (`L1_morphMesh`) and the right wing (`R1_morphMesh`) in opposite directions, at the same size, so that in the game
   the crop on both wings runs from the outer edge to the inner edge toward the center, never front to back. Only
-  UV0 of those two meshes differs from 1.4.0.0. [manual]
+  UV0 of those two meshes differs from 1.4.0.0. [manual]~~ Retired in 1.4.1.1, replaced by MK2-068.
+- **MK2-068** The quarter turn of MK2-067 is undone: UV0 of both wing crop belts (`L1_morphMesh`, `R1_morphMesh`)
+  is the same as in 1.4.0.0, and `rrXL9_MK2.i3d.shapes` is byte-identical to the 1.4.0.0 file. [manual]
 
 ## Package
 - **MK2-070** The zip ships only the MK2's vehicle XML, i3d, `.shapes` file and shop image from `rrXL9MK2/`; it leaves

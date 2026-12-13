@@ -4,6 +4,10 @@
 
 # Patch notes
 
+## 1.4.1.1 - 2026-12-13 - MK2 wing crop turn undone
+
+- RRXL9 MK2: the quarter turn of the wing belts' crop picture from 1.4.1.0 is undone; `rrXL9_MK2.i3d.shapes` is back to the 1.4.0.0 file (`MK2-068`, retires `MK2-067`). Belt settings unchanged (`MK2-066`).
+
 ## 1.4.1.0 - 2026-12-13 - MK2 wing crop direction
 
 - RRXL9 MK2: in the game the crop on both wing belts ran front to back (seen on the server, 1.4.0.0). The crop picture on each wing belt is turned a quarter turn, the left and right wings in opposite directions, so it runs from the outer edge to the inner edge toward the center (`MK2-067`). Only the two wing belt meshes changed, in `rrXL9_MK2.i3d.shapes`; belt settings unchanged (`MK2-066`, retires `MK2-065`).

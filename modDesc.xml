@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="116">
     <author>DTM Mods, PropaineX</author>
-    <version>1.4.1.0</version>
+    <version>1.4.1.1</version>
 
     <title>
         <en>Ropa Tiger S PRX</en>
@@ -45,8 +45,8 @@ RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m; it harvests t
 
 Multiplayer: every player needs the mod.
 
-Changelog 1.4.1.0:
-- RRXL9 MK2: the crop on both wing belts now runs from the outer edge to the inner edge toward the center, not front to back.]]></en>
+Changelog 1.4.1.1:
+- RRXL9 MK2: undid the 1.4.1.0 turn of the crop picture on the wing belts; the wings look as they did in 1.4.0.0.]]></en>
         <de><![CDATA[Tiger 6S ProEdition
 Shopkategorie: Rübenroder
 Preis: 699.000 €
@@ -84,8 +84,8 @@ RRXL9 MK2: ein breiteres Schneidwerk mit klappbaren Flügeln, 21 Reihen auf 9,45
 
 Multiplayer: Jeder Spieler braucht den Mod.
 
-Changelog 1.4.1.0:
-- RRXL9 MK2: Das Erntegut auf den Bändern beider Flügel läuft jetzt von der Außenkante zur Innenkante zur Mitte hin, nicht mehr von vorne nach hinten.]]></de>
+Changelog 1.4.1.1:
+- RRXL9 MK2: Die Drehung des Erntegut-Bildes auf den Flügelbändern aus 1.4.1.0 wurde rückgängig gemacht; die Flügel sehen wieder aus wie in 1.4.0.0.]]></de>
     </description>
 
     <iconFilename>icon_tiger6S.dds</iconFilename>
