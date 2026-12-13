@@ -11,7 +11,7 @@ What to enter in the GIANTS ModHub upload form for this mod. Each text box below
 | Title English | Ropa Tiger S PRX |
 | Title German | Ropa Tiger S PRX |
 | Title French | Ropa Tiger S PRX |
-| Version | `1` `3` `1` `3` |
+| Version | `1` `4` `0` `0` |
 | Author | DTM Mods, PropaineX |
 | Manufacturer | Ropa |
 | Category 1 | Rootcrops > Beet Harvesters |
@@ -63,12 +63,12 @@ ProEdition copies of the base-game Ropa Tiger 6S self-propelled beet harvester, 
 
 The models, textures, sounds and settings are the same as the base-game machines. They are listed in the shop next to the originals.
 
-ProEdition: the header harvests, and the Tiger holds, every root crop and vegetable in the base game, plus sugar cane: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane (topped and cut, with the game's cane cutting effects and cane on the belts).
+ProEdition: the header harvests, and the Tiger holds, every root crop and vegetable in the base game, plus sugar cane: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane (topped and cut, with the game's cane cutting effects and cane on the belts). Both headers and all Tiger tanks also support field peas (PEAS) on maps that supply that crop.
 
 Tiger shop options: three tanks (Normal 43 m³, Boosted 57.5 m³, Extreme 63 m³), the 996 hp Tiger ProEdition engine, a cab window tint (Light, Medium or Dark), the side logo and rear logo each on or off, and three colors: a main color theme, a mechanical parts color for the belts and the cleaning section, and a rim color.
 Header and header trailer: the same main color theme and black color group (#1) as the Tiger, so all three machines can be themed to match; the trailer also has a rim color for its rims and hubs.
 
-RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m; it harvests the same ten crops and has the same colors as the RR-XL 9x45 ProEdition.
+RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m; it harvests the same eleven crops and has the same colors as the RR-XL 9x45 ProEdition.
 
 Multiplayer: every player needs the mod.
 ```
@@ -103,12 +103,12 @@ ProEdition-Kopien des selbstfahrenden Rübenroders Ropa Tiger 6S aus dem Grundsp
 
 Modelle, Texturen, Sounds und Einstellungen sind dieselben wie bei den Maschinen aus dem Grundspiel. Im Shop stehen sie neben den Originalen.
 
-ProEdition: Das Schneidwerk erntet und der Tiger fasst jede Hackfrucht und jedes Gemüse aus dem Grundspiel sowie Zuckerrohr: Zuckerrüben, Rote Bete, Kartoffeln, Karotten, Pastinaken, grüne Bohnen, Erbsen, Spinat, Zwiebeln und Zuckerrohr (geköpft und geschnitten, mit den Zuckerrohr-Schneideffekten des Spiels und Zuckerrohr auf den Bändern).
+ProEdition: Das Schneidwerk erntet und der Tiger fasst jede Hackfrucht und jedes Gemüse aus dem Grundspiel sowie Zuckerrohr: Zuckerrüben, Rote Bete, Kartoffeln, Karotten, Pastinaken, grüne Bohnen, Erbsen, Spinat, Zwiebeln und Zuckerrohr (geköpft und geschnitten, mit den Zuckerrohr-Schneideffekten des Spiels und Zuckerrohr auf den Bändern). Beide Schneidwerke und alle Tiger-Bunker unterstützen außerdem Felderbsen (PEAS) auf Karten, die diese Frucht bereitstellen.
 
 Shop-Optionen des Tiger: drei Bunker (Normal 43 m³, Boosted 57,5 m³, Extreme 63 m³), der Tiger-ProEdition-Motor mit 996 PS, eine Scheibentönung der Kabine (Light, Medium oder Dark), Seitenlogo und Hecklogo jeweils an oder aus, und drei Farben: ein Hauptfarbthema, eine Farbe für die mechanischen Teile (Bänder und Reinigungsteil) und eine Felgenfarbe.
 Schneidwerk und Schneidwerkswagen: dasselbe Hauptfarbthema und dieselbe schwarze Farbgruppe (#1) wie der Tiger, sodass alle drei Maschinen farblich zusammenpassen; der Wagen hat außerdem eine Felgenfarbe für Felgen und Naben.
 
-RRXL9 MK2: ein breiteres Schneidwerk mit klappbaren Flügeln, 21 Reihen auf 9,45 m; es erntet dieselben zehn Früchte und hat dieselben Farben wie das RR-XL 9x45 ProEdition.
+RRXL9 MK2: ein breiteres Schneidwerk mit klappbaren Flügeln, 21 Reihen auf 9,45 m; es erntet dieselben elf Früchte und hat dieselben Farben wie das RR-XL 9x45 ProEdition.
 
 Multiplayer: Jeder Spieler braucht den Mod.
 ```

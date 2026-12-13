@@ -228,7 +228,7 @@ function clone(node, a, b, c)
 end
 
 -- ------------------------------------------------------------------ game managers
-FILL_TYPES = {"SUGARBEET", "POTATO", "BEETROOT", "ONION", "CARROT", "PARSNIP", "GREENBEAN", "PEA", "SPINACH", "SUGARCANE"}
+FILL_TYPES = {"SUGARBEET", "POTATO", "BEETROOT", "ONION", "CARROT", "PARSNIP", "GREENBEAN", "PEA", "SPINACH", "SUGARCANE", "PEAS"}
 g_fillTypeManager = {
     getFillTypeIndexByName = function(self, name)
         for i, n in ipairs(FILL_TYPES) do if n == name then return i end end

@@ -58,9 +58,10 @@ its tank with a pipe. It is the base-game Ropa Tiger 6S with the ProEdition tank
   are CFG-100.
 
 ## Tank, bunker and pipe
-- **TIGER-600** The tank (fill unit 1) holds sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas,
+- ~~**TIGER-600** The tank (fill unit 1) holds sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas,
   spinach, onions and sugar cane, the same ten crops the header harvests (HDR-100); its load counts toward the mass
-  of the back component.
+  of the back component.~~ Retired in 1.4.0.0, replaced by TIGER-601.
+- **TIGER-601** Every tank configuration accepts the eleven crops harvested by both headers (HDR-101, MK2-041), including field peas (`peas` / `PEAS`) separately from standard peas (`pea` / `PEA`). The load counts toward the back component mass and uses the existing fill volume and pipe to unload without crop conversion.
 - **TIGER-610** The bunker folds with the animation `foldBunker` (speed scale 0.7); the harvester can be turned on
   only while the bunker is unfolded (folding 0 to 0.02).
 - **TIGER-620** The pipe has two states, unloads in state 2 and moves only with the bunker unfolded; it unloads into

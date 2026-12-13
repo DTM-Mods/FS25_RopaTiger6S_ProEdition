@@ -4,6 +4,13 @@
 
 # Patch notes
 
+## 1.4.0.0 - 2026-12-12 - Field peas
+
+- Both headers harvest field peas (`PEAS`), separately from standard peas (`PEA`), on maps that supply the crop.
+- All three Tiger tanks accept and unload field peas. Header and Tiger belts use the existing pea textures for them.
+- RRXL9 MK2: fixed the wing crop-effect UV scale (`MK2-065`) so both wings match the center's 1:1 texel scale and scroll inward at `scrollSpeed="0.8"`.
+- Untested in game.
+
 ## 1.3.1.3 - 2026-12-04 - released
 
 - The server ran 1.3.1.0 with the MK2 in the folder `RRXL9 MK2/`; since 1.3.1.1 it is in `rrXL9MK2/`. An MK2 saved

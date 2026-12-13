@@ -40,7 +40,7 @@ COMPAT = "scripts/RopaLegacySaveCompatibility.lua"
 I3D = {"tiger": ET.parse(path("tiger6S.i3d")).getroot(),
        "hdr": ET.parse(path("rrXL9", "rrXL9.i3d")).getroot(),
        "trl": ET.parse(path("rrXLTrailer", "rrXLTrailer.i3d")).getroot()}
-CROPS = "sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane"
+CROPS = "sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas"
 ROPA = ["ROPA_YELLOW", "ROPA_BLUE", "ROPA_GRAY", "ROPA_GRAY1", "ROPA_DARKGRAY", "ROPA_BLACK1", "ROPA_BLACK2"]
 
 
@@ -226,7 +226,9 @@ def test_description():
                   "mechanical parts color", "rim color", "black color group (#1)",
                   "the trailer also has a rim color", "every player needs the mod",
                   "RRXL9 MK2: a wider header with folding wings, 21 rows over 9.45 m"):
-        check(words in body, "MOD-120 the English description says '%s'" % words)
+        check(words in body, "MOD-121 the English description says '%s'" % words)
+    check("field peas" in body and "elf Fr" in d_de and "Felderbsen" in d_de,
+          "MOD-121 both descriptions include field peas and eleven crops")
     version = MD.findtext("version")
     for lang, text in (("en", d_en), ("de", d_de)):
         last = text.strip().split("\n\n")[-1]
@@ -394,9 +396,9 @@ def test_mk2():
     shapes = "rrXL9MK2/" + root.find("Shapes").get("externalShapesFile")
     check(shipped(shapes), "MK2-030 the shapes file %s is shipped" % shapes)
     check(MK2.find("cutter").get("fruitTypes") == HDR.find("cutter").get("fruitTypes") == CROPS,
-          "MK2-040 the same ten cutter crops as the header")
+          "MK2-041 the same eleven cutter crops as the header")
     check(MK2.find("fruitPreparer").get("fruitTypes") == HDR.find("fruitPreparer").get("fruitTypes")
-          == "sugarBeet beetroot potato sugarCane", "MK2-040 the same four topped crops as the header")
+          == "sugarBeet beetroot potato sugarCane", "MK2-041 the same four topped crops as the header")
     for block in ("baseColorConfigurations", "designColorConfigurations", "proPaint", "proBeltMaterials", "wearable",
                   "washable", "turnOnVehicle"):
         check(same_xml(MK2.find(block), HDR.find(block)), "MK2-050 the %s block is the header's" % block)
@@ -408,6 +410,11 @@ def test_mk2():
           and parts.get("loweringMinLimit") == parts.get("loweringMaxLimit") == "0"
           and parts.get("detachingMinLimit") == "0" and parts.get("detachingMaxLimit") == "0.01",
           "MK2-060 turned on and lowered only at folding 0, detached only at 0 to 0.01")
+    morphs = {e.get("effectNode"): e for e in MK2.findall("cutter/fillEffect/effectNode")
+              if e.get("effectClass") == "MorphPositionEffect"}
+    check(set(morphs) == {"C_morphMesh", "L1_morphMesh", "R1_morphMesh"}
+          and all(e.get("materialType") == "belt_cropDirt" and e.get("scrollSpeed") == "0.8" for e in morphs.values()),
+          "MK2-065 center and both wing morph meshes use belt_cropDirt with scrollSpeed 0.8")
     work = ["rrXL9.xml", "rrXL9.i3d", "rrXL9.i3d.shapes", "rrXL9_MK2_motion.xml", "rrXL9_normal.dds", "rrXL9_vmask.dds",
             "rrXL9Additional_normal.dds", "rrXL9Additional_vmask.dds", "rrXL9Decals_diffuse.dds", "store_rrXL9.dds"]
     for f in work:
@@ -484,13 +491,13 @@ def test_tanks():
     for c in confs:
         units = c.findall("fillUnits/fillUnit")
         check(len(units) == 3 and units[0].get("fillTypes") == CROPS and units[0].get("shopDisplayUnit") == "CUBICMETER",
-              "CFG-020 %s: fill unit 1 holds the ten crops, shown in m3" % c.get("name"))
+              "CFG-021 %s: fill unit 1 holds the eleven crops, shown in m3" % c.get("name"))
         check(units[1].get("fillTypes") == "diesel" and units[1].get("capacity") == "1320"
               and units[1].get("showInShop") == "false" and units[1].get("showOnHud") == "false",
-              "CFG-020 %s: 1,320 l diesel, not in shop or HUD" % c.get("name"))
+              "CFG-021 %s: 1,320 l diesel, not in shop or HUD" % c.get("name"))
         check(units[2].get("fillTypes") == "def" and units[2].get("capacity") == "95"
               and units[2].get("showInShop") == "false" and units[2].get("showOnHud") == "false",
-              "CFG-020 %s: 95 l DEF, not in shop or HUD" % c.get("name"))
+              "CFG-021 %s: 95 l DEF, not in shop or HUD" % c.get("name"))
 
 
 def peak_hp(motor):
@@ -759,9 +766,9 @@ def test_tiger_tank():
         u = c.find("fillUnits/fillUnit")
         check(u.get("fillTypes") == CROPS and u.get("updateMass") == "true"
               and u.find("fillMassNode").get("node") == "tiger6_back_component2",
-              "TIGER-600 %s tank: the ten crops, mass on the back component" % c.get("name"))
+              "TIGER-601 %s tank: the eleven crops, mass on the back component" % c.get("name"))
     check(TIGER.find("fillUnit/fillUnitConfigurations/fillUnitConfiguration/fillUnits/fillUnit").get("fillTypes")
-          == HDR.find("cutter").get("fruitTypes"), "TIGER-600 the tank holds the crops the header harvests")
+          == HDR.find("cutter").get("fruitTypes"), "TIGER-601 the tank holds the crops the header harvests")
     fp = TIGER.find("foldable/foldingConfigurations/foldingConfiguration/foldingParts")
     part = fp.findall("foldingPart")
     check(len(part) == 1 and part[0].get("animationName") == "foldBunker" and part[0].get("speedScale") == "0.7"
@@ -843,7 +850,7 @@ def test_header():
 
 def test_header_harvest():
     c = HDR.find("cutter")
-    check(c.get("fruitTypes") == CROPS, "HDR-100 the header harvests the ten crops")
+    check(c.get("fruitTypes") == CROPS, "HDR-101 the header harvests the eleven crops")
     check(HDR.find("fruitPreparer").get("fruitTypes") == "sugarBeet beetroot potato sugarCane",
           "HDR-110 it tops sugar beet, beetroot, potatoes and sugar cane")
     areas = HDR.findall("workAreas/workArea")
@@ -1069,24 +1076,41 @@ def belt_entries(veh):
     return [attrs(f) for f in veh.findall("proBeltMaterials/fillType")]
 
 
+def test_field_peas():
+    for veh, who in ((HDR, "regular header"), (MK2, "MK2")):
+        check("peas" in veh.find("cutter").get("fruitTypes").split(),
+              "HDR-101 MK2-041 %s harvests field peas separately from PEA" % who)
+        check("peas" not in veh.find("fruitPreparer").get("fruitTypes").split(),
+              "HDR-101 MK2-041 %s does not top field peas" % who)
+    for cfg in TIGER.findall("fillUnit/fillUnitConfigurations/fillUnitConfiguration"):
+        unit = cfg.find("fillUnits/fillUnit")
+        check({"pea", "peas"} <= set(unit.get("fillTypes").split()),
+              "TIGER-601 CFG-021 %s accepts PEA and PEAS" % cfg.get("name"))
+    for veh in (TIGER, HDR, MK2):
+        entries = {e["name"]: e for e in belt_entries(veh)}
+        check("PEAS" in entries and all(entries["PEAS"][k] == entries["PEA"][k]
+              for k in ("dirt", "clean", "normal", "specular")),
+              "BELT-301 field peas reuse the four standard pea textures")
+
+
 def test_belt_data():
     crops = {"CARROT": "carrot", "PARSNIP": "parsnip", "GREENBEAN": "greenbean", "PEA": "pea", "SPINACH": "spinach",
-             "SUGARCANE": "sugarcane"}
-    for veh, who in ((TIGER, "Tiger"), (HDR, "header")):
+             "SUGARCANE": "sugarcane", "PEAS": "pea"}
+    for veh, who in ((TIGER, "Tiger"), (HDR, "header"), (MK2, "MK2")):
         entries = belt_entries(veh)
-        check([e["name"] for e in entries] == list(crops), "BELT-300 the %s lists the six crops" % who)
+        check([e["name"] for e in entries] == list(crops), "BELT-301 the %s lists the seven crops" % who)
         for e in entries:
             d = "effects/belt/%s/" % crops[e["name"]]
             check(all(e[k].startswith(d) for k in ("dirt", "clean", "normal", "specular"))
                   and "Dirt_diffuse" in e["dirt"] and "Clean_diffuse" in e["clean"]
                   and e["normal"].endswith("_normal.dds") and e["specular"].endswith("_specular.dds"),
-                  "BELT-300 %s %s: four textures under %s" % (who, e["name"], d))
-    check(belt_entries(TIGER) == belt_entries(HDR), "BELT-300 the Tiger and the header list the same textures")
+                  "BELT-301 %s %s: four textures under %s" % (who, e["name"], d))
+    check(belt_entries(TIGER) == belt_entries(HDR), "BELT-301 the Tiger and the header list the same textures")
     game = {"sugarBeet", "beetroot", "potato", "onion"}
     ours = {n.lower() for n in crops}
     tank = TIGER.find("fillUnit/fillUnitConfigurations/fillUnitConfiguration/fillUnits/fillUnit").get("fillTypes")
     check({c.lower() for c in tank.split()} == ours | {g.lower() for g in game} and not (ours & {g.lower() for g in game}),
-          "BELT-300 the six plus the game's four are exactly the tank's ten crops")
+          "BELT-301 the seven plus the game's four are exactly the tank's eleven crops")
     for e in belt_entries(TIGER):
         for k in ("dirt", "clean", "normal", "specular"):
             w, h, mips, fourcc = dds(e[k])

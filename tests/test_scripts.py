@@ -319,11 +319,11 @@ def test_belts_real():
     tiger = Machine(lua, "tiger6S.xml", "tiger6S.i3d", {})
     g.ProBeltMaterials.onLoad(tiger.vehicle)
     adds = [(g.FILL_TYPES[int(c.args[1])], c.args[2]) for c in g.CALLS.values() if c.fn == "addMaterial"]
-    crops = ["CARROT", "PARSNIP", "GREENBEAN", "PEA", "SPINACH", "SUGARCANE"]
+    crops = ["CARROT", "PARSNIP", "GREENBEAN", "PEA", "SPINACH", "SUGARCANE", "PEAS"]
     check(adds == [(c, t) for c in crops for t in ("BELT_CROPDIRT", "BELT_CROPCLEAN")],
-          "BELT-300 loading the Tiger registers dirt and clean materials for the six crops")
+          "BELT-301 loading the Tiger registers dirt and clean materials for the seven crops")
     folder = {"CARROT": "carrot/carrot", "PARSNIP": "parsnip/parsnip", "GREENBEAN": "greenbean/greenbean",
-              "PEA": "pea/pea", "SPINACH": "spinach/spinach", "SUGARCANE": "sugarcane/sugarCane"}
+              "PEA": "pea/pea", "SPINACH": "spinach/spinach", "SUGARCANE": "sugarcane/sugarCane", "PEAS": "pea/pea"}
     for c in crops:
         for t, part in (("BELT_CROPDIRT", "Dirt_diffuse"), ("BELT_CROPCLEAN", "Clean_diffuse")):
             mat = g.g_materialManager.getMaterial(g.g_materialManager, g.ft(c), t, 1)
@@ -331,16 +331,21 @@ def test_belts_real():
             check(d.diffuse == "MOD/effects/belt/%s%s.dds" % (folder[c], part)
                   and d.normal == "MOD/effects/belt/%s_normal.dds" % folder[c]
                   and d.gloss == "MOD/effects/belt/%s_specular.dds" % folder[c],
-                  "BELT-300 %s %s has the mod's textures" % (c, t))
-    check(len([1 for l in g.LOG.values() if l.level != "info"]) == 0, "BELT-300 no warnings for the Tiger")
+                  "BELT-301 %s %s has the mod's textures" % (c, t))
+    check(len([1 for l in g.LOG.values() if l.level != "info"]) == 0, "BELT-301 no warnings for the Tiger")
     holder = g.ProBeltMaterials.holderNode
-    check(int(g.getNumOfChildren(holder)) == 12 and all(int(g.getNumOfChildren(g.getChildAt(holder, i))) == 0
-                                                         for i in range(12)),
-          "BELT-140 the Tiger's 12 materials sit on 12 childless hidden shapes")
+    check(int(g.getNumOfChildren(holder)) == 14 and all(int(g.getNumOfChildren(g.getChildAt(holder, i))) == 0
+                                                         for i in range(14)),
+          "BELT-140 the Tiger's 14 materials sit on 14 childless hidden shapes")
     header = Machine(lua, "rrXL9/rrXL9.xml", "rrXL9/rrXL9.i3d", {})
     g.ProBeltMaterials.onLoad(header.vehicle)
     adds2 = [1 for c in g.CALLS.values() if c.fn == "addMaterial"]
-    check(len(adds2) == 12, "BELT-120 BELT-300 loading the header after the Tiger makes nothing new")
+    check(len(adds2) == 14, "BELT-120 BELT-301 loading the header after the Tiger makes nothing new")
+
+    effect = lua.table_from({"node": g.getChildAt(g.ProBeltMaterials.holderNode, 0),
+                             "materialType": "belt_cropClean"})
+    check(g.ProBeltMaterials.applyToEffect(effect, g.ft("PEAS")),
+          "BELT-301 the real material script applies the field pea belt material")
 
 
 def test_no_safety_net():

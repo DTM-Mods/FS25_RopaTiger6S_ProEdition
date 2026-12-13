@@ -639,7 +639,7 @@
       <movingPart node="mk2RamRodStretchR" referencePoint="gmRodPinR" referenceFrame="mk2RamAimR" scaleZ="true" localReferenceDistance="0.973604" />
     </movingParts>
   </cylindered>
-  <cutter fruitTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane">
+  <cutter fruitTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas">
     <animationNodes>
       <animationNode node="C_rotationNode01" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
       <animationNode node="C_rotationNode02" rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2" />
@@ -721,10 +721,10 @@
       <effectNode effectClass="MorphPositionEffect" effectNode="C_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.8" />
       <effectNode effectClass="ParticleEffect" effectNode="C_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
       <effectNode effectClass="ParticleEffect" effectNode="C_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
-      <effectNode effectClass="MorphPositionEffect" effectNode="L1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.392197488" />
+      <effectNode effectClass="MorphPositionEffect" effectNode="L1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.8" />
       <effectNode effectClass="ParticleEffect" effectNode="L1_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
       <effectNode effectClass="ParticleEffect" effectNode="L1_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
-      <effectNode effectClass="MorphPositionEffect" effectNode="R1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.392197488" />
+      <effectNode effectClass="MorphPositionEffect" effectNode="R1_morphMesh" materialType="belt_cropDirt" delay="0" fadeTime="2" scrollLength="2" scrollSpeed="0.8" />
       <effectNode effectClass="ParticleEffect" effectNode="R1_chaffEmitter" particleType="PREPARE_FRUIT" useCuttingWidth="false" />
       <effectNode effectClass="ParticleEffect" effectNode="R1_soilEmitter" particleType="SOIL_HARVESTING" useCuttingWidth="false" />
     </fillEffect>
@@ -1893,6 +1893,7 @@
     <fillType name="PEA" dirt="effects/belt/pea/peaDirt_diffuse.dds" clean="effects/belt/pea/peaClean_diffuse.dds" normal="effects/belt/pea/pea_normal.dds" specular="effects/belt/pea/pea_specular.dds" />
     <fillType name="SPINACH" dirt="effects/belt/spinach/spinachDirt_diffuse.dds" clean="effects/belt/spinach/spinachClean_diffuse.dds" normal="effects/belt/spinach/spinach_normal.dds" specular="effects/belt/spinach/spinach_specular.dds" />
     <fillType name="SUGARCANE" dirt="effects/belt/sugarcane/sugarCaneDirt_diffuse.dds" clean="effects/belt/sugarcane/sugarCaneClean_diffuse.dds" normal="effects/belt/sugarcane/sugarCane_normal.dds" specular="effects/belt/sugarcane/sugarCane_specular.dds" />
+    <fillType name="PEAS" dirt="effects/belt/pea/peaDirt_diffuse.dds" clean="effects/belt/pea/peaClean_diffuse.dds" normal="effects/belt/pea/pea_normal.dds" specular="effects/belt/pea/pea_specular.dds" />
   </proBeltMaterials>
   <ai>
     <areaMarkers leftNode="mk2AreaLeft" rightNode="mk2AreaRight" backNode="mk2AreaBack" />

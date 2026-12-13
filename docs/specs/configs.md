@@ -7,9 +7,10 @@ in multiplayer sees the same. How the colors reach the machines' parts is PAINT.
 ## Tiger: tank
 - **CFG-010** The Tiger offers three tanks, in this order: "Normal" 43,000 l (the default, no extra cost), "Boosted"
   57,500 l (15,000) and "Extreme" 63,000 l (20,000).
-- **CFG-020** Every tank is fill unit 1, holds the same ten crops (see TIGER-600), shows its size in cubic meters in
+- ~~**CFG-020** Every tank is fill unit 1, holds the same ten crops (see TIGER-600), shows its size in cubic meters in
   the shop, and comes with the same 1,320 l diesel tank and 95 l DEF tank, which the shop and the
-  HUD don't list.
+  HUD don't list.~~ Retired in 1.4.0.0, replaced by CFG-021.
+- **CFG-021** Every tank is fill unit 1, holds the same eleven crops (TIGER-601), shows cubic meters in the shop, and retains its existing capacity, price, mass behavior, 1,320 l diesel tank and 95 l DEF tank; fuel tanks stay hidden from shop and HUD.
 
 ## Tiger: engine
 - **CFG-100** The Tiger offers two engines: "Tiger 6 XL", 796 hp, no extra cost (the default), and "Tiger

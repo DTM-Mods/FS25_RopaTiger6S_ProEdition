@@ -43,11 +43,13 @@ from the mod's belt textures.
   MorphPositionEffect.setEffectTypeInfo not found, belt safety net not installed" and installs nothing.
 
 ## The machines' belt crops
-- **BELT-300** The Tiger and the header both list the six crops the game has no belt material for: carrots
+- ~~**BELT-300** The Tiger and the header both list the six crops the game has no belt material for: carrots
   (`CARROT`), parsnips (`PARSNIP`), green beans (`GREENBEAN`), peas (`PEA`), spinach (`SPINACH`) and sugar cane
   (`SUGARCANE`), each with its four textures under `effects/belt/<crop>/`; with the four crops the game has, these are
-  exactly the ten crops the Tiger's tank holds.
+  exactly the ten crops the Tiger's tank holds.~~ Retired in 1.4.0.0, replaced by BELT-301.
+- **BELT-301** The Tiger and both headers list `CARROT`, `PARSNIP`, `GREENBEAN`, `PEA`, `SPINACH`, `SUGARCANE`, and `PEAS` for their belt materials. The existing six crops retain their four textures under `effects/belt/<crop>/`; `PEAS` reuses all four existing `PEA` textures under `effects/belt/pea/`. With the four game belt crops these cover exactly the eleven accepted crops, without new textures or changes to the material script.
 - **BELT-310** The 24 belt textures are 512x512 with 8 mipmap levels: the dirt and clean diffuse maps DXT5, the normal
   and specular maps DXT1.
-- **BELT-320** Harvesting each of the six crops shows that crop on the header's and the Tiger's belts, also after
-  loading another savegame. [manual]
+- ~~**BELT-320** Harvesting each of the six crops shows that crop on the header's and the Tiger's belts, also after
+  loading another savegame. [manual]~~ Retired in 1.4.0.0, replaced by BELT-321.
+- **BELT-321** Harvesting each of the seven configured belt crops shows the crop on both headers and the Tiger, including field peas with the existing pea textures, also after loading another savegame. [manual]

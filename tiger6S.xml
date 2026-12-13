@@ -796,7 +796,7 @@
         <fillUnitConfigurations>
             <fillUnitConfiguration name="Normal" price="0">
                 <fillUnits>
-                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane" capacity="43000" updateMass="true">
+                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas" capacity="43000" updateMass="true">
                         <fillMassNode node="tiger6_back_component2"/>
                         <exactFillRootNode node="exactFillRootNode" />
                     </fillUnit>
@@ -809,7 +809,7 @@
             </fillUnitConfiguration>
             <fillUnitConfiguration name="Boosted" price="15000">
                 <fillUnits>
-                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane" capacity="57500" updateMass="true">
+                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas" capacity="57500" updateMass="true">
                         <fillMassNode node="tiger6_back_component2"/>
                         <exactFillRootNode node="exactFillRootNode" />
                     </fillUnit>
@@ -822,7 +822,7 @@
             </fillUnitConfiguration>
             <fillUnitConfiguration name="Extreme" price="20000">
                 <fillUnits>
-                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane" capacity="63000" updateMass="true">
+                    <fillUnit shopDisplayUnit="CUBICMETER" fillTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas" capacity="63000" updateMass="true">
                         <fillMassNode node="tiger6_back_component2"/>
                         <exactFillRootNode node="exactFillRootNode" />
                     </fillUnit>
@@ -1015,6 +1015,7 @@
         <fillType name="PEA"       dirt="effects/belt/pea/peaDirt_diffuse.dds"             clean="effects/belt/pea/peaClean_diffuse.dds"             normal="effects/belt/pea/pea_normal.dds"             specular="effects/belt/pea/pea_specular.dds"/>
         <fillType name="SPINACH"   dirt="effects/belt/spinach/spinachDirt_diffuse.dds"     clean="effects/belt/spinach/spinachClean_diffuse.dds"     normal="effects/belt/spinach/spinach_normal.dds"     specular="effects/belt/spinach/spinach_specular.dds"/>
         <fillType name="SUGARCANE" dirt="effects/belt/sugarcane/sugarCaneDirt_diffuse.dds" clean="effects/belt/sugarcane/sugarCaneClean_diffuse.dds" normal="effects/belt/sugarcane/sugarCane_normal.dds" specular="effects/belt/sugarcane/sugarCane_specular.dds"/>
+        <fillType name="PEAS"       dirt="effects/belt/pea/peaDirt_diffuse.dds"             clean="effects/belt/pea/peaClean_diffuse.dds"             normal="effects/belt/pea/pea_normal.dds"             specular="effects/belt/pea/pea_specular.dds"/>
     </proBeltMaterials>
 
     <!-- Window tint (scripts/WindowTint.lua): swaps the cab glass texture; the oil sight glass on the back body stays clear -->

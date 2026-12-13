@@ -35,7 +35,7 @@ ProEdition copies of the base-game **Ropa Tiger 6S** self-propelled beet harvest
 
 ### What's different
 
-- The header harvests, and the Tiger holds, **every root crop and vegetable** in the base game, plus **sugar cane**: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane (topped and cut, with the game's cane cutting effects and cane on the belts).
+- The header harvests, and the Tiger holds, **every root crop and vegetable** in the base game, plus **sugar cane**: sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach, onions and sugar cane (topped and cut, with the game's cane cutting effects and cane on the belts). Both headers and all Tiger tanks also support field peas (`PEAS`) on maps that supply that crop.
 - **Tiger shop options:** three tanks (Normal 43 m³, Boosted 57.5 m³, Extreme 63 m³), the 996 hp Tiger ProEdition engine, a cab window tint (Light, Medium or Dark), side and rear logos on or off, and three colors: main color theme, mechanical parts (belts and cleaning section) and rims.
 - **Header and trailer:** the same main color theme and black color group as the Tiger, so all three machines match; the trailer also has a rim color.
 
@@ -45,7 +45,7 @@ Works in multiplayer; every player needs the mod. The unloading and bunker belts
 
 ### RRXL9 MK2
 
-**RRXL9 MK2** is a wider header of its own, in the shop next to the RR-XL 9x45 ProEdition: **9.45 m** and 21 rows, folding wings for transport, **$139,000**, working at up to 15 kph. It harvests the same ten crops and has the same colors as the RR-XL 9x45 ProEdition; its wings feed the crop inward to the center intake. The Tiger, the regular header and the trailer stay as they are.
+**RRXL9 MK2** is a wider header of its own, in the shop next to the RR-XL 9x45 ProEdition: **9.45 m** and 21 rows, folding wings for transport, **$139,000**, working at up to 15 kph. It harvests the same eleven crops and has the same colors as the RR-XL 9x45 ProEdition; its wings feed the crop inward to the center intake. The Tiger, the regular header and the trailer stay as they are.
 
 The MK2 is new in 1.3.1.1 and still needs testing in the game: buying, attaching, folding, harvesting, AI helpers, save and reload, and multiplayer.
 

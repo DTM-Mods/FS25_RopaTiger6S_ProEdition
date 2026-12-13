@@ -38,12 +38,13 @@ script (SAVE) of its own.
   header "Beet Harvester Headers", "$79,000", "5.5 m", "15 kph"; trailer "Beet Harvester Headers", "$9,000"; RRXL9 MK2
   "Beet Harvester Headers", "$139,000", "9.45 m", "15 kph". The German figures are the same numbers in German
   notation ("699.000 €", "796 PS", "5,5 m", "40 km/h"), every price in euros.
-- **MOD-120** The English description names the ten crops (sugar beet, beetroot, potatoes, carrots, parsnips, green
+- ~~**MOD-120** The English description names the ten crops (sugar beet, beetroot, potatoes, carrots, parsnips, green
   beans, peas, spinach, onions and sugar cane), the three tanks with their sizes (Normal 43 m³, Boosted 57.5 m³,
   Extreme 63 m³), the 996 hp Tiger ProEdition engine, the window tint (Light, Medium or Dark), the side and rear
   logo, the three Tiger colors (main color theme, mechanical parts, rim color), the header's and trailer's main
   color theme and black color group (#1), the trailer's rim color, the RRXL9 MK2's folding wings and its 21 rows over
-  9.45 m, and that every player needs the mod.
+  9.45 m, and that every player needs the mod.~~ Retired in 1.4.0.0, replaced by MOD-121.
+- **MOD-121** The English description retains all information from MOD-120 and adds field peas (`PEAS`) supplied by the map, separately from standard peas. Both descriptions and the README describe both headers as supporting eleven crops; the ModHub sheet mirrors the descriptions (MOD-170).
 - **MOD-130** Both descriptions end with the changelog of the current version: the last paragraph starts with
   "Changelog" and the version in modDesc.xml.
 

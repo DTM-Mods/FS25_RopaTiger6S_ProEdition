@@ -268,7 +268,7 @@
         </movingParts>
     </cylindered>
 
-    <cutter fruitTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane">
+    <cutter fruitTypes="sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas">
         <animationNodes>
             <animationNode node="rotationNode01"    rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2"/>
             <animationNode node="rotationNode02"    rotSpeed="-800" rotAxis="1" turnOnFadeTime="2" turnOffFadeTime="2"/>
@@ -389,6 +389,7 @@
         <fillType name="PEA"       dirt="effects/belt/pea/peaDirt_diffuse.dds"             clean="effects/belt/pea/peaClean_diffuse.dds"             normal="effects/belt/pea/pea_normal.dds"             specular="effects/belt/pea/pea_specular.dds"/>
         <fillType name="SPINACH"   dirt="effects/belt/spinach/spinachDirt_diffuse.dds"     clean="effects/belt/spinach/spinachClean_diffuse.dds"     normal="effects/belt/spinach/spinach_normal.dds"     specular="effects/belt/spinach/spinach_specular.dds"/>
         <fillType name="SUGARCANE" dirt="effects/belt/sugarcane/sugarCaneDirt_diffuse.dds" clean="effects/belt/sugarcane/sugarCaneClean_diffuse.dds" normal="effects/belt/sugarcane/sugarCane_normal.dds" specular="effects/belt/sugarcane/sugarCane_specular.dds"/>
+        <fillType name="PEAS"       dirt="effects/belt/pea/peaDirt_diffuse.dds"             clean="effects/belt/pea/peaClean_diffuse.dds"             normal="effects/belt/pea/pea_normal.dds"             specular="effects/belt/pea/pea_specular.dds"/>
     </proBeltMaterials>
 
     <foliageBending>

@@ -14,9 +14,10 @@ shows the game's cane cutting effects.
 - **HDR-040** It has two front lights, six working lights (light type 2) and front turn lights.
 
 ## Harvesting
-- **HDR-100** The header harvests sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach,
+- ~~**HDR-100** The header harvests sugar beet, beetroot, potatoes, carrots, parsnips, green beans, peas, spinach,
   onions and sugar cane (cutter fruit types `sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion
-  sugarCane`).
+  sugarCane`).~~ Retired in 1.4.0.0, replaced by HDR-101.
+- **HDR-101** The header harvests the existing ten crops plus field peas (`peas`, map fill type `PEAS`): cutter fruit types `sugarBeet beetroot potato carrot parsnip greenBean pea spinach onion sugarCane peas`. Field peas are cut directly, without adding them to the fruit preparer.
 - **HDR-110** It tops sugar beet, beetroot, potatoes and sugar cane before cutting them (fruit preparer fruit types).
 - **HDR-120** It has three work areas over the same ground: the fruit preparer (`processFruitPreparerArea`, also
   driving backwards) and the cutter (`processCutterArea`), which work only unfolded (folding 0 to 0.1) and with ground
@@ -31,8 +32,9 @@ shows the game's cane cutting effects.
   (`PREPARE_FRUIT`) and soil (`SOIL_HARVESTING`) particles, and plays the game's `cropCutting` sound.
 - **HDR-150** It is turned on by the Tiger it hangs on, turns off when harvesting isn't allowed, and plays the game's
   Ropa header start, work and stop sounds at volume scale 1.3.
-- **HDR-160** Harvesting each of the ten crops with the header on the Tiger fills the Tiger's tank with that crop,
-  and sugar cane shows the cane effects. [manual]
+- ~~**HDR-160** Harvesting each of the ten crops with the header on the Tiger fills the Tiger's tank with that crop,
+  and sugar cane shows the cane effects. [manual]~~ Retired in 1.4.0.0, replaced by HDR-161.
+- **HDR-161** Harvesting each of the eleven crops with the header on the Tiger fills its tank with that crop; field peas unload as `PEAS` and show on the belts. Sugar cane shows its existing effects. [manual]
 
 ## Folding
 - **HDR-200** One folding configuration with the animation `folding`: the row detector arms swing up and the lifting
